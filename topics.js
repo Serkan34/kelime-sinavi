@@ -793,8 +793,97 @@ globalisation|küreselleşme|Globalisation has connected markets around the worl
 collective memory|toplumsal bellek|The festival is part of the town's collective memory.|Festival, kasabanın toplumsal belleğinin bir parçası.
 marginalisation|toplumsal dışlanma|Poverty often leads to marginalisation.|Yoksulluk çoğu zaman toplumsal dışlanmaya yol açar.
 ` },
-  { id: 'moda', group: 'Moda ve tasarım', name: 'Moda ve dikiş', code: 'Mod', note: 'Kumaş, dikiş, tasarım terimleri', items: `
-fabric|kumaş|This fabric feels soft.|Bu kumaş yumuşak hissettiriyor.
+  { id: 'giysi', group: 'Moda ve tasarım', name: 'Giysiler', code: 'Gys', note: 'Giysi, ayakkabı, şapka türleri; yaka ve kesimler', items: `
+sleeve|kol (giysi)|The sleeve is too short.|Kol fazla kısa.
+collar|yaka|He turned up the collar of his coat.|Paltosunun yakasını kaldırdı.
+cuff|manşet|The cuff of the shirt is worn.|Gömleğin manşeti yıpranmış.
+neckline|yaka dekoltesi|The dress has a low neckline.|Elbisenin dekolte kısmı derin.
+waistband|bel bandı|The waistband is elastic.|Bel bandı lastikli.
+lining|astar (giysi içi)|The coat has a silk lining.|Paltonun ipek bir astarı var.
+pleat|pili|The skirt has deep pleats.|Eteğin derin pileleri var.
+ruffle|farbala|The blouse has a ruffle at the neck.|Bluzun boynunda bir farbala var.
+accessory|aksesuar|A scarf is a simple accessory.|Eşarp basit bir aksesuardır.
+scarf|atkı, eşarp|She wore a red scarf.|Kırmızı bir atkı taktı.
+belt|kemer (giysi)|He tightened his belt by one hole.|Kemerini bir delik sıktı.
+buckle|toka (kemer tokası)|The buckle of my belt broke.|Kemerimin tokası kırıldı.
+glove|eldiven|One glove is missing.|Eldivenin biri eksik.
+bodice|elbisenin üst kısmı|The bodice of the dress is made of lace.|Elbisenin üst kısmı danteldendir.
+hemline|etek boyu|This season the hemline is above the knee.|Bu sezon etek boyu dizin üstünde.
+sleeveless|kolsuz|A sleeveless dress is good for summer.|Kolsuz elbise yaz için uygundur.
+tight-fitting|dar kesim|He prefers tight-fitting jackets.|Dar kesim ceketleri tercih ediyor.
+loose-fitting|bol kesim|A loose-fitting shirt is cool in summer.|Bol kesim gömlek yazın serindir.
+shoulder pad|vatka|Shoulder pads were very popular in the eighties.|Vatkalar seksenlerde çok popülerdi.
+cardigan|hırka|Take a cardigan in case it gets cold.|Hava soğursa diye bir hırka al.
+waistcoat|yelek|He wore a grey waistcoat under his jacket.|Ceketinin altına gri bir yelek giydi.
+blouse|bluz|She wore a white blouse to work.|İşe beyaz bir bluz giydi.
+t-shirt|tişört|He put on a clean t-shirt.|Temiz bir tişört giydi.
+jeans|kot pantolon|These jeans are too long for me.|Bu kot pantolon bana çok uzun.
+shorts|şort|It was hot, so the children wore shorts.|Hava sıcaktı, bu yüzden çocuklar şort giydi.
+sweater|kazak|My grandmother knitted this sweater.|Bu kazağı büyükannem ördü.
+hoodie|kapüşonlu üst|He pulled the hood of his hoodie over his head.|Kapüşonlu üstünün kapüşonunu başına çekti.
+sweatshirt|pamuklu kalın üst (sweatshirt)|She wears a sweatshirt at the gym.|Spor salonunda pamuklu kalın bir üst giyer.
+tracksuit|eşofman takımı|He went running in his tracksuit.|Eşofman takımıyla koşuya çıktı.
+suit|takım elbise|He bought a dark suit for the wedding.|Düğün için koyu renk bir takım elbise aldı.
+tights|külotlu çorap|She wore black tights under her skirt.|Eteğinin altına siyah külotlu çorap giydi.
+pyjamas|pijama|The children were already in their pyjamas.|Çocuklar çoktan pijamalarını giymişti.
+overalls|salopet|The painter's overalls were covered in paint.|Boyacının salopeti boyaya bulanmıştı.
+jumpsuit|tulum (tek parça giysi)|She looked elegant in a green jumpsuit.|Yeşil bir tulumla çok şık görünüyordu.
+raincoat|yağmurluk|Take your raincoat; it's going to rain.|Yağmurluğunu al, yağmur yağacak.
+trench coat|trençkot, pardesü|He wore a long trench coat in autumn.|Sonbaharda uzun bir trençkot giyerdi.
+puffer jacket|şişme mont|A puffer jacket keeps you warm in winter.|Şişme mont kışın insanı sıcak tutar.
+leather jacket|deri ceket|He has had the same leather jacket for years.|Yıllardır aynı deri ceketi giyiyor.
+denim jacket|kot ceket|She tied her denim jacket around her waist.|Kot ceketini beline bağladı.
+cargo trousers|kargo pantolon|Cargo trousers have big pockets on the legs.|Kargo pantolonun bacaklarında büyük cepler olur.
+wide-leg trousers|bol paça pantolon|Wide-leg trousers are comfortable in summer.|Bol paça pantolon yazın rahattır.
+flared trousers|İspanyol paça pantolon|Flared trousers were popular in the seventies.|İspanyol paça pantolonlar yetmişlerde modaydı.
+skinny jeans|dar kesim kot|Skinny jeans are tight from the hips to the ankles.|Dar kesim kot kalçadan bileğe kadar dardır.
+high-waisted|yüksek bel|She prefers high-waisted trousers.|Yüksek bel pantolonları tercih ediyor.
+low-rise|düşük bel|Low-rise jeans sit below the waist.|Düşük bel kotlar belin altında durur.
+crop top|göbeği açık kısa üst|She wore a crop top to the beach.|Plaja göbeği açık kısa bir üst giydi.
+tank top|kolsuz üst, atlet|He trained in a tank top and shorts.|Kolsuz bir üst ve şortla antrenman yaptı.
+polo shirt|polo yaka tişört|The waiters wore blue polo shirts.|Garsonlar mavi polo yaka tişört giymişti.
+turtleneck|balıkçı yaka, tam boğazlı|A black turtleneck keeps your neck warm.|Siyah balıkçı yaka kazak boynunu sıcak tutar.
+mock neck|yarım balıkçı yaka|A mock neck is lower than a turtleneck.|Yarım balıkçı yaka, balıkçı yakadan daha alçaktır.
+crew neck|bisiklet yaka|He likes simple crew neck sweaters.|Sade bisiklet yaka kazakları sever.
+V-neck|V yaka|She chose a V-neck dress for the party.|Parti için V yaka bir elbise seçti.
+stand-up collar|dik yaka|The coat has a high stand-up collar.|Paltonun yüksek, dik bir yakası var.
+mandarin collar|hakim yaka|A mandarin collar has no folded part.|Hakim yakanın kıvrılan kısmı yoktur.
+drop shoulder|düşük omuz (kol düşmesi)|Drop shoulder sweaters look relaxed and loose.|Düşük omuzlu kazaklar rahat ve bol görünür.
+puff sleeve|balon kol|The dress has short puff sleeves.|Elbisenin kısa balon kolları var.
+short-sleeved|kısa kollu|Pack a few short-sleeved shirts for the trip.|Yolculuk için birkaç kısa kollu gömlek koy.
+long-sleeved|uzun kollu|Wear something long-sleeved in the evening.|Akşam uzun kollu bir şey giy.
+apron|önlük|The cook tied her apron.|Aşçı önlüğünü bağladı.
+swimsuit|mayo|Don't forget your swimsuit and towel.|Mayonu ve havlunu unutma.
+dressing gown|sabahlık|He opened the door in his dressing gown.|Kapıyı sabahlıkla açtı.
+slippers|terlik (ev terliği)|Put on your slippers; the floor is cold.|Terliklerini giy, yer soğuk.
+flip-flops|parmak arası terlik|We wore flip-flops at the pool.|Havuzda parmak arası terlik giydik.
+ankle boots|bot (bilek boy)|Ankle boots go well with jeans.|Bilek boy botlar kot pantolona çok yakışır.
+knee-high boots|diz boyu çizme|She wore knee-high boots in the snow.|Karda diz boyu çizme giydi.
+trainers|spor ayakkabı|I need new trainers for running.|Koşu için yeni spor ayakkabıya ihtiyacım var.
+sandals|sandalet|In summer he only wears sandals.|Yazın yalnızca sandalet giyer.
+loafers|makosen|He wore brown loafers without socks.|Çorapsız kahverengi makosen giydi.
+high heels|topuklu ayakkabı|She can't walk far in high heels.|Topuklu ayakkabıyla uzağa yürüyemez.
+platform shoes|apartman topuk ayakkabı|Platform shoes make you much taller.|Apartman topuk ayakkabılar insanı epey uzun gösterir.
+wedge heels|dolgu topuk|Wedge heels are easier to walk in.|Dolgu topukla yürümek daha kolaydır.
+stiletto|ince topuklu ayakkabı (stiletto)|Her stiletto got stuck between the stones.|İnce topuklu ayakkabısı taşların arasına sıkıştı.
+beanie|örgü bere|He pulled his beanie down over his ears.|Örgü beresini kulaklarının üstüne çekti.
+flat cap|kasket|The old farmer always wore a flat cap.|Yaşlı çiftçi hep kasket takardı.
+baseball cap|beyzbol şapkası, kep|He wore his baseball cap backwards.|Beyzbol şapkasını ters taktı.
+fedora|fötr şapka|In old films, detectives often wear a fedora.|Eski filmlerde dedektifler sık sık fötr şapka takar.
+bowler hat|melon şapka|The man in the painting wears a bowler hat.|Tablodaki adam melon şapka takıyor.
+top hat|silindir şapka|The magician pulled a rabbit out of his top hat.|Sihirbaz silindir şapkasından bir tavşan çıkardı.
+straw hat|hasır şapka|She wore a straw hat in the garden.|Bahçede hasır şapka taktı.
+bucket hat|balıkçı şapka|A bucket hat protects your face from the sun.|Balıkçı şapka yüzünü güneşten korur.
+cloche hat|kloş şapka|A cloche hat fits close to the head.|Kloş şapka başı sıkıca sarar.
+mittens|tek parmaklı eldiven|The baby's mittens are tied to her coat.|Bebeğin tek parmaklı eldivenleri montuna bağlı.
+bow tie|papyon|He wore a black bow tie with his suit.|Takım elbisesiyle siyah bir papyon taktı.
+cufflinks|kol düğmesi|His cufflinks were made of silver.|Kol düğmeleri gümüştendi.
+handbag|el çantası|She took her keys out of her handbag.|Anahtarlarını el çantasından çıkardı.
+underwear|iç çamaşırı|Pack enough underwear for a week.|Bir haftaya yetecek kadar iç çamaşırı koy.
+outfit|kıyafet (kombin)|She chose a new outfit for the interview.|Mülakat için yeni bir kıyafet seçti.
+pocket|cep|He put the ticket in his pocket.|Bileti cebine koydu.
+` },
+  { id: 'dikis', group: 'Moda ve tasarım', name: 'Dikiş ve nakış', code: 'Dkş', note: 'Dikiş aletleri, makineler, nakış ve örgü', items: `
 thread|dikiş ipliği|She ran out of thread.|Dikiş ipliği bitti.
 needle|iğne (dikiş)|He pushed the needle through the cloth.|İğneyi kumaştan geçirdi.
 thimble|yüksük|A thimble protects the finger.|Yüksük parmağı korur.
@@ -808,19 +897,77 @@ seam|dikiş yeri|The seam on the sleeve came apart.|Kolun dikiş yeri söküldü
 hem|etek ucu, kenar bastırma|The hem of the dress is too long.|Elbisenin etek ucu fazla uzun.
 stitch|dikiş (ilmik)|Each stitch must be even.|Her dikiş eşit olmalı.
 pattern|kalıp (dikiş)|She cut the cloth from a paper pattern.|Kumaşı bir kâğıt kalıptan kesti.
-sleeve|kol (giysi)|The sleeve is too short.|Kol fazla kısa.
-collar|yaka|He turned up the collar of his coat.|Paltosunun yakasını kaldırdı.
-cuff|manşet|The cuff of the shirt is worn.|Gömleğin manşeti yıpranmış.
-neckline|yaka dekoltesi|The dress has a low neckline.|Elbisenin dekolte kısmı derin.
-waistband|bel bandı|The waistband is elastic.|Bel bandı lastikli.
-lining|astar (giysi içi)|The coat has a silk lining.|Paltonun ipek bir astarı var.
-pleat|pili|The skirt has deep pleats.|Eteğin derin pileleri var.
 dart|pens|A dart gives the dress shape.|Pens elbiseye biçim verir.
-ruffle|farbala|The blouse has a ruffle at the neck.|Bluzun boynunda bir farbala var.
 embroidery|nakış|The embroidery on the scarf took weeks.|Eşarptaki nakış haftalar sürdü.
-lace|dantel|The wedding dress has white lace.|Gelinliğin beyaz danteli var.
 sequin|payet|Sequins shine under the lights.|Payetler ışıkta parlar.
 trim|süs şeridi|The coat has a fur trim.|Paltonun kürk bir süs şeridi var.
+yarn|örgü ipi|She bought yarn to knit a scarf.|Atkı örmek için örgü ipi aldı.
+knit|örmek|She likes to knit in the evening.|Akşamları örgü örmeyi sever.
+weave|dokumak|They weave carpets by hand.|Halıları elle dokurlar.
+tailor|terzi (erkek giyim)|The tailor made a new suit for him.|Terzi ona yeni bir takım elbise dikti.
+seamstress|dikişçi kadın|The seamstress fixed my skirt.|Dikişçi eteğimi onardı.
+alteration|giysi düzeltme|The alteration will be ready on Friday.|Giysi düzeltmesi cuma günü hazır olacak.
+tailoring|terzilik|Tailoring needs patience and skill.|Terzilik sabır ve beceri ister.
+inseam|iç bacak dikişi|Measure the inseam of the trousers.|Pantolonun iç bacak dikişini ölç.
+hand-stitched|elle dikilmiş|The shoes are hand-stitched.|Ayakkabılar elle dikilmiş.
+quilt|kapitone yorgan|The quilt is made of small colourful squares.|Kapitone yorgan küçük renkli karelerden yapılmış.
+patch|yama (kumaş)|She sewed a patch on the knee of his trousers.|Pantolonunun dizine bir yama dikti.
+cutting table|kesim masası|The cloth lies on the cutting table.|Kumaş kesim masasının üstünde duruyor.
+tracing paper|aydınger kâğıdı|Copy the pattern onto tracing paper.|Kalıbı aydınger kâğıdına kopyala.
+chalk|terzi tebeşiri|Mark the line with tailor's chalk.|Çizgiyi terzi tebeşiriyle işaretle.
+measuring tape|mezura|She wrapped the measuring tape around his waist.|Mezurayı beline sardı.
+hook and eye|kopça|The dress closes with a small hook and eye.|Elbise küçük bir kopçayla kapanıyor.
+press stud|çıt çıt|The jacket has press studs instead of buttons.|Ceketin düğme yerine çıt çıtları var.
+bias binding|biye|She finished the edge with red bias binding.|Kenarı kırmızı biyeyle bitirdi.
+pin cushion|iğnelik|Put the pins back in the pin cushion.|İğneleri iğneliğe geri koy.
+safety pin|çengelli iğne|I fixed the broken strap with a safety pin.|Kopan askıyı çengelli iğneyle tutturdum.
+bobbin|masura|Wind the thread onto the bobbin first.|Önce ipliği masuraya sar.
+crochet|tığ işi|My grandmother made this blanket in crochet.|Büyükannem bu battaniyeyi tığ işiyle yaptı.
+knitting needle|örgü şişi|She knits with long wooden knitting needles.|Uzun tahta örgü şişleriyle örüyor.
+seam ripper|dikiş sökücü (söküş bıçağı)|Use a seam ripper to open the wrong stitches.|Yanlış dikişleri açmak için dikiş sökücü kullan.
+embroidery hoop|nakış kasnağı|Stretch the fabric tightly in the embroidery hoop.|Kumaşı nakış kasnağına sıkıca ger.
+overlocker|overlok makinesi|An overlocker finishes the edges of the fabric.|Overlok makinesi kumaşın kenarlarını temizler.
+coverstitch machine|reçme makinesi|T-shirt hems are sewn with a coverstitch machine.|Tişört etekleri reçme makinesiyle dikilir.
+embroidery machine|nakış makinesi|The embroidery machine sewed her name on the towel.|Nakış makinesi havluya adını işledi.
+knitting machine|örgü makinesi|A knitting machine can make a sweater in hours.|Örgü makinesi birkaç saatte bir kazak örebilir.
+loom|dokuma tezgâhı|The carpet was woven on an old wooden loom.|Halı eski, ahşap bir dokuma tezgâhında dokundu.
+spinning wheel|çıkrık (ip eğirme)|She turned wool into yarn on a spinning wheel.|Yünü çıkrıkta eğirip ipliğe çevirdi.
+pinking shears|zikzak makası|Pinking shears stop the edge from fraying.|Zikzak makası kenarın dağılmasını önler.
+rotary cutter|döner bıçak (kumaş kesici)|A rotary cutter cuts several layers at once.|Döner bıçak birkaç katı aynı anda keser.
+cutting mat|kesim altlığı|Always use a rotary cutter on a cutting mat.|Döner bıçağı her zaman kesim altlığının üstünde kullan.
+needle threader|iğne takacağı|A needle threader helps when your eyes are tired.|Gözlerin yorgunken iğne takacağı işini kolaylaştırır.
+spool|makara (iplik makarası)|Put the spool of thread on the machine.|İplik makarasını makineye tak.
+dress form|terzi mankeni|She pinned the fabric onto the dress form.|Kumaşı terzi mankenine iğneledi.
+crochet hook|tığ|She made a small bag with a crochet hook.|Tığla küçük bir çanta ördü.
+cross-stitch|kanaviçe işi|Her grandmother taught her cross-stitch.|Büyükannesi ona kanaviçe işini öğretti.
+chain stitch|zincir işi|The flowers were outlined in chain stitch.|Çiçeklerin kenarları zincir işiyle çizilmişti.
+satin stitch|dolgu işi|She filled the leaves with satin stitch.|Yaprakların içini dolgu işiyle doldurdu.
+basting stitch|teyel|Hold the pieces together with a basting stitch first.|Parçaları önce teyelle birbirine tuttur.
+backstitch|geri iğne|Backstitch makes a strong line by hand.|Geri iğne elle sağlam bir dikiş çizgisi yapar.
+blanket stitch|battaniye dikişi (feston)|She finished the edge of the blanket with blanket stitch.|Battaniyenin kenarını battaniye dikişiyle bitirdi.
+topstitch|çıma (üst dikiş)|Jeans have yellow topstitch along the seams.|Kot pantolonların dikiş yerleri boyunca sarı çıma olur.
+appliqué|aplike|The child's jacket has an appliqué of a bear.|Çocuğun ceketinde ayıcık aplikesi var.
+darn|örerek yamamak|My grandfather used to darn his socks.|Dedem çoraplarını örerek yamardı.
+tatting|mekik oyası|Tatting is made with a small shuttle.|Mekik oyası küçük bir mekikle yapılır.
+needle lace|iğne oyası|The scarf has a border of needle lace.|Yazmanın kenarında iğne oyası var.
+macramé|makrome|She made a plant hanger in macramé.|Makromeden bir saksı askısı yaptı.
+felting|keçe yapımı|Felting turns loose wool into thick cloth.|Keçe yapımı gevşek yünü kalın bir kumaşa dönüştürür.
+beadwork|boncuk işi|The dress was covered in fine beadwork.|Elbise ince boncuk işiyle kaplıydı.
+embroidery floss|nakış ipliği (mulina)|She sorted her embroidery floss by colour.|Nakış ipliklerini renklerine göre ayırdı.
+interfacing|tela|Put interfacing inside the collar to make it stiff.|Yakayı sert yapmak için içine tela koy.
+elastic|lastik (giysi lastiği)|The elastic in my shorts is loose.|Şortumun lastiği gevşemiş.
+eyelet|kuşgözü|Thread the lace through the eyelets.|Bağcığı kuşgözlerinden geçir.
+seam allowance|dikiş payı|Leave a seam allowance of one centimetre.|Bir santimetre dikiş payı bırak.
+selvedge|kumaş kenarı (dokuma kenarı)|The selvedge of the fabric does not fray.|Kumaş kenarı dağılmaz.
+presser foot|baskı ayağı|Lower the presser foot before you start sewing.|Dikmeye başlamadan önce baskı ayağını indir.
+sewing kit|dikiş seti|I always carry a small sewing kit when I travel.|Yolculukta hep küçük bir dikiş seti taşırım.
+haberdashery|tuhafiye|You can buy buttons and ribbons at the haberdashery.|Düğme ve kurdeleyi tuhafiyeden alabilirsin.
+ribbon|kurdele|She tied the gift with a red ribbon.|Hediyeyi kırmızı bir kurdeleyle bağladı.
+bead|boncuk|A bead fell off her necklace.|Kolyesinden bir boncuk düştü.
+` },
+  { id: 'moda', group: 'Moda ve tasarım', name: 'Moda ve kumaş', code: 'Mod', note: 'Kumaş türleri, desenler, moda dünyası', items: `
+fabric|kumaş|This fabric feels soft.|Bu kumaş yumuşak hissettiriyor.
+lace|dantel|The wedding dress has white lace.|Gelinliğin beyaz danteli var.
 silk|ipek|Silk is soft and shiny.|İpek yumuşak ve parlaktır.
 wool|yün|A wool sweater keeps you warm.|Yün bir kazak sıcak tutar.
 cotton|pamuk|Cotton is comfortable in summer.|Pamuk yazın rahattır.
@@ -828,13 +975,8 @@ linen|keten|A linen shirt is cool in summer.|Keten gömlek yazın seridir.
 velvet|kadife|The sofa is covered in blue velvet.|Kanepe mavi kadifeyle kaplı.
 leather|deri|He wore a leather jacket.|Deri bir ceket giyiyordu.
 denim|kot kumaşı|Denim is strong and lasts long.|Kot kumaşı dayanıklıdır ve uzun ömürlüdür.
-yarn|örgü ipi|She bought yarn to knit a scarf.|Atkı örmek için örgü ipi aldı.
-knit|örmek|She likes to knit in the evening.|Akşamları örgü örmeyi sever.
-weave|dokumak|They weave carpets by hand.|Halıları elle dokurlar.
 dye|boyamak (kumaş)|They dye the cloth with natural colours.|Kumaşı doğal renklerle boyarlar.
 print|desen baskısı|The fabric has a flower print.|Kumaşta çiçek desenli baskı var.
-tailor|terzi (erkek giyim)|The tailor made a new suit for him.|Terzi ona yeni bir takım elbise dikti.
-seamstress|dikişçi kadın|The seamstress fixed my skirt.|Dikişçi eteğimi onardı.
 designer|moda tasarımcısı|The designer showed her new collection.|Tasarımcı yeni koleksiyonunu gösterdi.
 collection|koleksiyon (moda)|The spring collection uses light colours.|İlkbahar koleksiyonu açık renkler kullanıyor.
 runway|podyum|The models walked down the runway.|Mankenler podyumda yürüdü.
@@ -847,42 +989,33 @@ trend|moda akımı|Long coats are the trend this winter.|Uzun paltolar bu kış 
 haute couture|yüksek moda|Haute couture is made by hand for one customer.|Yüksek moda tek bir müşteri için elle yapılır.
 ready-to-wear|hazır giyim|Most people buy ready-to-wear clothes.|Çoğu insan hazır giyim alır.
 bespoke|ısmarlama|He wears a bespoke suit.|Ismarlama bir takım elbise giyiyor.
-alteration|giysi düzeltme|The alteration will be ready on Friday.|Giysi düzeltmesi cuma günü hazır olacak.
-accessory|aksesuar|A scarf is a simple accessory.|Eşarp basit bir aksesuardır.
-scarf|atkı, eşarp|She wore a red scarf.|Kırmızı bir atkı taktı.
-belt|kemer (giysi)|He tightened his belt by one hole.|Kemerini bir delik sıktı.
-buckle|toka (kemer tokası)|The buckle of my belt broke.|Kemerimin tokası kırıldı.
-glove|eldiven|One glove is missing.|Eldivenin biri eksik.
-tailoring|terzilik|Tailoring needs patience and skill.|Terzilik sabır ve beceri ister.
-bodice|elbisenin üst kısmı|The bodice of the dress is made of lace.|Elbisenin üst kısmı danteldendir.
-hemline|etek boyu|This season the hemline is above the knee.|Bu sezon etek boyu dizin üstünde.
-inseam|iç bacak dikişi|Measure the inseam of the trousers.|Pantolonun iç bacak dikişini ölç.
 fashion house|moda evi|The fashion house opened a shop in Paris.|Moda evi Paris'te bir mağaza açtı.
 lookbook|stil kataloğu|The lookbook shows the whole new collection.|Stil kataloğu yeni koleksiyonun tamamını gösteriyor.
 mood board|ilham panosu|She pinned colours to the mood board.|İlham panosuna renkler iliştirdi.
 stretch|esneyen kumaş|Jeans with some stretch are more comfortable.|Biraz esneyen kumaşlı kot daha rahattır.
 waterproof|su geçirmez|The coat is waterproof.|Palto su geçirmez.
-sleeveless|kolsuz|A sleeveless dress is good for summer.|Kolsuz elbise yaz için uygundur.
-tight-fitting|dar kesim|He prefers tight-fitting jackets.|Dar kesim ceketleri tercih ediyor.
-loose-fitting|bol kesim|A loose-fitting shirt is cool in summer.|Bol kesim gömlek yazın serindir.
-hand-stitched|elle dikilmiş|The shoes are hand-stitched.|Ayakkabılar elle dikilmiş.
-quilt|kapitone yorgan|The quilt is made of small colourful squares.|Kapitone yorgan küçük renkli karelerden yapılmış.
-patch|yama (kumaş)|She sewed a patch on the knee of his trousers.|Pantolonunun dizine bir yama dikti.
-cutting table|kesim masası|The cloth lies on the cutting table.|Kumaş kesim masasının üstünde duruyor.
-tracing paper|aydınger kâğıdı|Copy the pattern onto tracing paper.|Kalıbı aydınger kâğıdına kopyala.
-chalk|terzi tebeşiri|Mark the line with tailor's chalk.|Çizgiyi terzi tebeşiriyle işaretle.
-measuring tape|mezura|She wrapped the measuring tape around his waist.|Mezurayı beline sardı.
-hook and eye|kopça|The dress closes with a small hook and eye.|Elbise küçük bir kopçayla kapanıyor.
-press stud|çıt çıt|The jacket has press studs instead of buttons.|Ceketin düğme yerine çıt çıtları var.
-shoulder pad|vatka|Shoulder pads were very popular in the eighties.|Vatkalar seksenlerde çok popülerdi.
-bias binding|biye|She finished the edge with red bias binding.|Kenarı kırmızı biyeyle bitirdi.
-pin cushion|iğnelik|Put the pins back in the pin cushion.|İğneleri iğneliğe geri koy.
-safety pin|çengelli iğne|I fixed the broken strap with a safety pin.|Kopan askıyı çengelli iğneyle tutturdum.
-bobbin|masura|Wind the thread onto the bobbin first.|Önce ipliği masuraya sar.
-crochet|tığ işi|My grandmother made this blanket in crochet.|Büyükannem bu battaniyeyi tığ işiyle yaptı.
-knitting needle|örgü şişi|She knits with long wooden knitting needles.|Uzun tahta örgü şişleriyle örüyor.
-cardigan|hırka|Take a cardigan in case it gets cold.|Hava soğursa diye bir hırka al.
-waistcoat|yelek|He wore a grey waistcoat under his jacket.|Ceketinin altına gri bir yelek giydi.
+cashmere|kaşmir|A cashmere scarf is soft and warm.|Kaşmir atkı yumuşak ve sıcaktır.
+suede|süet, güderi|Don't wear suede shoes in the rain.|Yağmurda süet ayakkabı giyme.
+satin|saten|The evening dress was made of satin.|Gece elbisesi satenden yapılmıştı.
+chiffon|şifon|A chiffon scarf is very light.|Şifon eşarp çok hafiftir.
+tweed|tüvit|He wore an old tweed jacket.|Eski bir tüvit ceket giymişti.
+corduroy|fitilli kadife|Corduroy trousers are warm in winter.|Fitilli kadife pantolon kışın sıcak tutar.
+fleece|polar|She zipped up her fleece on the mountain.|Dağda polarının fermuarını çekti.
+tulle|tül|The ballet skirt was made of tulle.|Bale eteği tülden yapılmıştı.
+flannel|pazen|He sleeps in flannel pyjamas in winter.|Kışın pazen pijamayla uyur.
+jersey|penye (örme kumaş)|T-shirts are usually made of cotton jersey.|Tişörtler genellikle pamuklu penyeden yapılır.
+muslin|tülbent|She covered the cheese with a piece of muslin.|Peyniri bir parça tülbentle örttü.
+mohair|tiftik|The mohair sweater was a little itchy.|Tiftik kazak biraz kaşındırıyordu.
+faux leather|suni deri|The bag is made of faux leather.|Çanta suni deriden yapılmış.
+sheepskin|koyun postu|Sheepskin boots are very warm.|Koyun postundan botlar çok sıcak tutar.
+wrinkle-free|ütü istemeyen|Wrinkle-free shirts are good for travel.|Ütü istemeyen gömlekler yolculuk için iyidir.
+breathable|nefes alan (kumaş)|Linen is a breathable fabric for summer.|Keten yaz için nefes alan bir kumaştır.
+shrink|çekmek (kumaş)|Wool can shrink in hot water.|Yün sıcak suda çekebilir.
+striped|çizgili|He wore a blue and white striped shirt.|Mavi beyaz çizgili bir gömlek giydi.
+checked|kareli|She has a checked skirt.|Kareli bir eteği var.
+polka dot|puantiyeli|She wore a red polka dot dress.|Kırmızı puantiyeli bir elbise giydi.
+floral|çiçek desenli|A floral dress is perfect for spring.|Çiçek desenli bir elbise bahar için mükemmeldir.
+plain|düz (desensiz)|I prefer plain shirts to patterned ones.|Desenli gömlekler yerine düz gömlekleri tercih ederim.
 ` },
   { id: 'cografya', group: 'Dünya ve doğa', name: 'Coğrafya', code: 'Cog', note: 'Yer şekilleri, iklim, harita terimleri', items: `
 continent|kıta|Africa is the second largest continent.|Afrika ikinci büyük kıtadır.
@@ -3066,5 +3199,64 @@ salary advance|maaş avansı|She asked her boss for a salary advance.|Patronunda
 exchange office|döviz bürosu|I changed my euros at an exchange office.|Avrolarımı bir döviz bürosunda bozdurdum.
 interest-free|faizsiz|The shop offers interest-free payments for a year.|Mağaza bir yıl boyunca faizsiz ödeme imkânı sunuyor.
 tax return|vergi beyannamesi|You must submit your tax return by March.|Vergi beyannameni marta kadar vermelisin.
+` },
+  { id: 'haber', group: 'Haber ve medya', name: 'Haber dili', code: 'Hbr', note: 'Manşet kelimeleri: axe, vow, probe, slam…', items: `
+axe|kaldırmak, kesmek (manşette)|Council to axe night buses.|Belediye gece otobüslerini kaldıracak.
+back|desteklemek|Parents back new school plan.|Veliler yeni okul planını destekliyor.
+bid|girişim, çaba|Town launches bid to host festival.|Kasaba festivale ev sahipliği yapmak için girişim başlattı.
+blast|patlama|Gas blast damages shop.|Gaz patlaması bir dükkânı hasara uğrattı.
+blaze|büyük yangın|Firefighters tackle factory blaze.|İtfaiyeciler fabrika yangınıyla mücadele ediyor.
+boost|destek, canlandırma|Tourism gets summer boost.|Turizm yazın canlanıyor.
+clash|çatışma, arbede|Fans clash after match.|Taraftarlar maçtan sonra birbirine girdi.
+curb|sınırlamak, frenlemek|City moves to curb traffic noise.|Şehir trafik gürültüsünü sınırlamak için adım atıyor.
+deal|anlaşma|Workers and bosses reach deal.|İşçiler ve yöneticiler anlaşmaya vardı.
+pact|pakt, antlaşma|Neighbouring towns sign water pact.|Komşu kasabalar su antlaşması imzaladı.
+drive|kampanya|Library starts reading drive for children.|Kütüphane çocuklar için okuma kampanyası başlattı.
+ease|hafiflemek, gevşemek|Traffic rules to ease in summer.|Trafik kuralları yazın gevşeyecek.
+envoy|elçi|Envoy arrives for talks.|Elçi görüşmeler için geldi.
+fury|büyük öfke|Fury over new parking fees.|Yeni otopark ücretlerine büyük tepki.
+hike|zam (fiyat artışı)|Bus fare hike angers students.|Otobüs bileti zammı öğrencileri kızdırdı.
+hit|vurmak, sarsmak|Storm hits coast.|Fırtına kıyıyı vurdu.
+jobless|işsiz|Jobless figures fall again.|İşsiz sayısı yine düştü.
+key|kilit, çok önemli|Key bridge to reopen.|Kilit köprü yeniden açılacak.
+loom|kapıda olmak, yaklaşmak (tehlike)|Water shortage looms as rivers dry.|Nehirler kurudukça su kıtlığı kapıda.
+mar|gölgelemek|Rain mars town festival.|Yağmur kasaba festivalini gölgeledi.
+move|adım, hamle|School's move to ban phones in class.|Okulun derste telefonu yasaklama adımı.
+oust|görevden uzaklaştırmak|Club ousts coach after defeats.|Kulüp yenilgilerin ardından teknik direktörü görevden aldı.
+plea|rica, yalvarış|Mother's plea for lost dog.|Bir annenin kayıp köpek için çağrısı.
+pledge|taahhüt|Firm makes green pledge.|Şirket çevre taahhüdünde bulundu.
+poll|anket; seçim|Poll shows most people want more parks.|Anket, insanların çoğunun daha fazla park istediğini gösteriyor.
+probe|soruşturma|Probe into bridge crack.|Köprüdeki çatlakla ilgili soruşturma.
+quit|istifa etmek, bırakmak|Head teacher quits after twenty years.|Okul müdürü yirmi yılın ardından görevi bıraktı.
+quiz|sorgulamak|Police quiz two men over theft.|Polis hırsızlıkla ilgili iki kişiyi sorguladı.
+rap|kınamak, azarlamak|Report raps hospital over long waits.|Rapor uzun bekleme süreleri yüzünden hastaneyi eleştirdi.
+rift|anlaşmazlık, araya soğukluk girmesi|Rift grows between club owners.|Kulüp sahipleri arasındaki ayrılık büyüyor.
+row|tartışma, kavga|Row over new car park.|Yeni otopark yüzünden tartışma.
+slam|sert eleştirmek|Residents slam late trains.|Sakinler geciken trenleri sert dille eleştirdi.
+slash|büyük indirim yapmak|Shops slash prices.|Dükkânlar fiyatlarda büyük indirime gitti.
+soar|fırlamak (fiyat, sayı)|Ice cream sales soar in heatwave.|Sıcak hava dalgasında dondurma satışları fırladı.
+spark|alevlendirmek, tetiklemek|New rule sparks debate.|Yeni kural tartışma başlattı.
+split|bölünme, dağılma|Band split shocks fans.|Grubun dağılması hayranları şaşırttı.
+surge|ani artış|Surge in bike sales.|Bisiklet satışlarında ani artış.
+swoop|baskın|Police swoop on fake goods market.|Polisten sahte ürün pazarına baskın.
+toll|bilanço (ölü, yaralı sayısı)|Flood toll rises.|Selin bilançosu artıyor.
+urge|çağrıda bulunmak|Doctors urge more sleep for teens.|Doktorlar gençlerin daha çok uyuması çağrısında bulunuyor.
+vow|söz vermek, yemin etmek|Mayor vows to fix roads.|Belediye başkanı yolları onarma sözü verdi.
+wed|evlenmek|Couple wed on mountain top.|Çift dağın tepesinde evlendi.
+woe|sıkıntı, dert|Traffic woe for drivers.|Sürücüler için trafik çilesi.
+plunge|sert düşüş; sert düşmek|Temperatures plunge overnight.|Sıcaklıklar bir gecede sert düştü.
+bar|yasaklamak, engellemek|Dogs barred from beach.|Köpeklerin plaja girmesi yasaklandı.
+blow|darbe|Factory closure a blow to town.|Fabrikanın kapanması kasabaya büyük darbe.
+crackdown|sıkı denetim, operasyon|Crackdown on speeding drivers.|Hız yapan sürücülere sıkı denetim.
+eye|gözüne kestirmek|Club eyes young striker.|Kulüp genç forveti gözüne kestirdi.
+go-ahead|onay, izin|Go-ahead for new library.|Yeni kütüphaneye onay çıktı.
+head|başına geçmek|Teacher to head new school.|Öğretmen yeni okulun başına geçecek.
+landmark|dönüm noktası; simge yapı|Landmark ruling for workers.|İşçiler için dönüm noktası niteliğinde karar.
+mull|enine boyuna düşünmek|Council mulls free buses.|Belediye ücretsiz otobüsleri değerlendiriyor.
+ordeal|çile, zorlu deneyim|Climbers' ordeal on mountain.|Dağcıların dağdaki zorlu deneyimi.
+quake|deprem|Small quake shakes island.|Küçük bir deprem adayı salladı.
+rally|toparlanmak; miting|Shares rally after bad week.|Hisseler kötü bir haftanın ardından toparlandı.
+spree|çılgınca harcama; seri suç|Shopping spree before holiday.|Tatil öncesi alışveriş çılgınlığı.
+snub|hiçe saymak, yüzüstü bırakmak|Star snubs award show.|Ünlü isim ödül törenini hiçe saydı.
 ` },
 ];

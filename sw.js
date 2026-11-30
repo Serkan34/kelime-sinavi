@@ -1,5 +1,5 @@
 // Word Deck: internetsiz çalışma. Sayfayı güncellersen VERSION'ı bir artır.
-const VERSION = 'kelime-v48';
+const VERSION = 'kelime-v72';
 const FILES = ['./', './index.html', './data.js', './topics.js', './orig.js', './extra.js', './stories.js', './sound.js', './manifest.webmanifest', './icon-192.png', './icon-512.png', './icon-maskable-512.png'];
 
 self.addEventListener('install', (e) => {
@@ -9,7 +9,7 @@ self.addEventListener('install', (e) => {
 self.addEventListener('activate', (e) => {
   e.waitUntil(
     caches.keys()
-      .then((ks) => Promise.all(ks.filter((k) => k !== VERSION).map((k) => caches.delete(k))))
+      .then((ks) => Promise.all(ks.filter((k) => k !== VERSION && k.indexOf('kelime-audio') !== 0).map((k) => caches.delete(k))))
       .then(() => self.clients.claim())
   );
 });
@@ -34,6 +34,8 @@ self.addEventListener('fetch', (e) => {
   const req = e.request;
   if (req.method !== 'GET') return;
   const url = new URL(req.url);
+  // Doğal ses paketlerini uygulama kendisi saklar
+  if (url.pathname.indexOf('/audio/') >= 0) return;
   if (req.mode === 'navigate') {
     e.respondWith(netFirst(fetchFresh(req.url), req, './index.html'));
     return;
