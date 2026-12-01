@@ -279,6 +279,42 @@ h1, h2, p { margin: 0; }
   .card.leave, .card.enter { animation: none !important; }
 }
 
+/* v78: konu aileleri, okuma ve araçlar */
+:root { --fg-bg: #e2552f; --fg-bd: #b33a18; --fg-tx: #fff; --fg-tx2: #fff1ec; --fg-c: #e2552f; --fg-t: #a8361a;
+  --fm-bg: #2563b8; --fm-bd: #174a8f; --fm-tx: #fff; --fm-tx2: #e8f0ff; --fm-c: #2563b8; --fm-t: #174a8f;
+  --fk-bg: #0e8fa6; --fk-bd: #0a6c7e; --fk-tx: #fff; --fk-tx2: #e3f8fb; --fk-c: #0e8fa6; --fk-t: #0a6474; }
+@media (prefers-color-scheme: dark) { :root:not([data-theme="light"]) { --fg-bg: rgba(240, 110, 70, .14); --fg-bd: rgba(245, 135, 100, .6); --fg-tx: #ffab8e; --fg-tx2: #f3c2b2; --fg-t: #ffab8e;
+  --fm-bg: rgba(80, 140, 240, .15); --fm-bd: rgba(110, 160, 245, .6); --fm-tx: #9cc0ff; --fm-tx2: #bcd2f7; --fm-t: #9cc0ff;
+  --fk-bg: rgba(30, 180, 205, .14); --fk-bd: rgba(70, 200, 220, .6); --fk-tx: #7fdcec; --fk-tx2: #a9e3ec; --fk-t: #7fdcec; } }
+:root[data-theme="dark"] { --fg-bg: rgba(240, 110, 70, .14); --fg-bd: rgba(245, 135, 100, .6); --fg-tx: #ffab8e; --fg-tx2: #f3c2b2; --fg-t: #ffab8e;
+  --fm-bg: rgba(80, 140, 240, .15); --fm-bd: rgba(110, 160, 245, .6); --fm-tx: #9cc0ff; --fm-tx2: #bcd2f7; --fm-t: #9cc0ff;
+  --fk-bg: rgba(30, 180, 205, .14); --fk-bd: rgba(70, 200, 220, .6); --fk-tx: #7fdcec; --fk-tx2: #a9e3ec; --fk-t: #7fdcec; }
+.hcard.fam-gun { background: var(--fg-bg); border: 2px solid var(--fg-bd); color: var(--fg-tx); } .hcard.fam-gun .hc-d { color: var(--fg-tx2); }
+.hcard.fam-mes { background: var(--fm-bg); border: 2px solid var(--fm-bd); color: var(--fm-tx); } .hcard.fam-mes .hc-d { color: var(--fm-tx2); }
+.hcard.fam-kul { background: var(--fk-bg); border: 2px solid var(--fk-bd); color: var(--fk-tx); } .hcard.fam-kul .hc-d { color: var(--fk-tx2); }
+.fam.fam-gun { --fc: var(--fg-c); --fct: var(--fg-t); } .fam.fam-mes { --fc: var(--fm-c); --fct: var(--fm-t); } .fam.fam-kul { --fc: var(--fk-c); --fct: var(--fk-t); }
+#app .fam .levels .lv { border-color: color-mix(in srgb, var(--fc) 45%, var(--line)); background: color-mix(in srgb, var(--fc) 8%, var(--surface)); }
+#app .fam .levels .lv .nm { color: var(--fct); }
+#app .fam .levels .lv[aria-checked="true"] { border-color: var(--fc); background: var(--fc); color: #fff; }
+#app .fam .levels .lv[aria-checked="true"] .nm { color: #fff; }
+.tools2 { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); gap: 10px; margin-bottom: 10px; }
+.tcard { background: var(--surface); border: 1.5px solid var(--line); border-radius: 16px; padding: 14px; display: grid; gap: 6px; align-content: start; text-align: left; font: inherit; color: var(--ink); cursor: pointer; }
+.tcard b { font-size: 17px; font-weight: 700; margin-top: 4px; }
+.tcard > span:not(.tic) { font-size: 13px; color: var(--muted); line-height: 1.35; }
+.tcard small { font-size: 12px; font-weight: 700; color: var(--ink); }
+.tcard .tic { width: 44px; height: 44px; border-radius: 12px; }
+.tcard .tic svg { width: 24px; height: 24px; }
+.tools4 { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 8px; }
+.ttile { position: relative; background: var(--surface); border: 1.5px solid var(--line); border-radius: 14px; padding: 10px 2px 9px; display: grid; justify-items: center; gap: 6px; font: inherit; color: var(--ink); text-align: center; cursor: pointer; min-width: 0; }
+.ttile b { font-size: 12.5px; font-weight: 700; line-height: 1.2; }
+.ttile .tic { width: 38px; height: 38px; border-radius: 11px; }
+.ttile .tic svg { width: 21px; height: 21px; }
+.ttile .tbadge { position: absolute; top: 5px; right: 6px; font-style: normal; font-size: 11px; font-weight: 700; min-width: 18px; height: 18px; padding: 0 5px; border-radius: 9px; background: var(--ink); color: var(--surface); display: grid; place-items: center; }
+.tic { display: grid; place-items: center; color: #fff; flex: none; }
+.c-read { background: #24407a; } .c-lis { background: #d9466f; } .c-stats { background: #1f9254; } .c-note { background: #d48a0c; } .c-flags { background: #d23b3b; } .c-tour { background: #64748b; }
+@media (prefers-color-scheme: dark) { :root:not([data-theme="light"]) .c-read { background: #3d5fa8; } }
+:root[data-theme="dark"] .c-read { background: #3d5fa8; }
+.tcard:active, .ttile:active { transform: scale(.98); }
 /* v77: açılan arama, bordo müfredat */
 :root { --bor-bg: #8c1d3f; --bor-bd: #64102b; --bor-tx: #ffffff; --bor-tx2: #fbe3ea; }
 @media (prefers-color-scheme: dark) { :root:not([data-theme="light"]) { --bor-bg: rgba(210, 70, 110, .14); --bor-bd: rgba(232, 120, 150, .6); --bor-tx: #f5a9bf; --bor-tx2: #f0c3d0; } }
@@ -1481,8 +1517,7 @@ div.goal { cursor: default; }
       goalCard(true) +
       reviewCard() +
       '<section class="hcards">' + curCard() + bigCards() + '<div class="levels sq sm tx">' + qsTiles() + '</div></section>' +
-      '<section><h2 class="label">Okuma ve araçlar</h2><div class="levels sq tx">' + (STORIES.length ? toolRow('read', 'Oku', 'Okuma', STORIES.length + ' metin: destan, masal, öykü') : '') +
-      toolRow('lis', 'Dnl', 'Dinleme', lisCount() + ' diyalog ve metin') + toolRow('stats', '%', 'İlerleme', 'Seri, rozetler, zayıf yanlar') + toolRow('note', 'Df', 'Kelime defterim', Object.keys(NOTE).length ? Object.keys(NOTE).length + ' kelime' : 'Kaydettiğin kelimeler') + flagRow() + toolRow('tour', '?', 'Nasıl kullanılır?', 'Kısa tanıtım turu') + '</div></section>' +
+      toolsHTML() +
       themeHTML() +
       '</div>';
   }
@@ -1498,20 +1533,49 @@ div.goal { cursor: default; }
       '</div>';
   }
   function tileName(n) { return ({ 'Şifalı bitkiler ve bitki çayları': 'Şifalı bitkiler' })[n] || String(n).replace(/\s*\([^)]*\)\s*$/, ''); }
+  var TFAM = [
+    { id: 'gun', name: 'Günlük hayat', desc: 'Evde, sokakta, mutfakta, doktorda lazım olan kelimeler.', ids: ['gunluk', 'evesya', 'aletler', 'giysi', 'yemek', 'spor', 'meyve', 'sebze', 'baharat', 'kuruyemis', 'baklagil', 'sifali', 'saglik', 'acil', 'haber'] },
+    { id: 'mes', name: 'Meslek ve teknik', desc: 'Bir işin dili: atölye, şantiye, ofis, mahkeme.', ids: ['usta', 'elektrik', 'insaat', 'dikis', 'moda', 'bilgisayar', 'hukuk', 'finans', 'akademik', 'askeri', 'kara', 'hava', 'deniz'] },
+    { id: 'kul', name: 'Kültür ve bilgi', desc: 'Genel kültür: tarih, sanat, toplum, inançlar.', ids: ['tarih', 'edebiyat', 'cografya', 'botanik', 'resim', 'muzik', 'sinema', 'psikoloji', 'sosyoloji', 'politika', 'yahudilik', 'hristiyanlik', 'islam', 'ortak-din'] }
+  ];
+  function tfamTopics(f) {
+    var byId = {}; TOPICS.forEach(function (t) { byId[t.id] = t; });
+    var out = f.ids.map(function (id) { return byId[id]; }).filter(Boolean);
+    if (f.id === 'gun') { // listede olmayan yeni bir konu kaybolmasın
+      var all = {}; TFAM.forEach(function (g) { g.ids.forEach(function (id) { all[id] = 1; }); });
+      TOPICS.forEach(function (t) { if (!all[t.id]) out.push(t); });
+    }
+    return out;
+  }
+  function tfamOf(id) { for (var i = 0; i < TFAM.length; i++) if (TFAM[i].ids.indexOf(id) >= 0) return TFAM[i]; return TFAM[0]; }
+  function topicStarted(t) { return (POOL['tp-' + t.id] || []).some(function (it) { var s = stats[it.key]; return s && s.n > 0; }); }
   function renderTopics() {
-    var groups = [];
-    TOPICS.forEach(function (t) { if (groups.indexOf(t.group) < 0) groups.push(t.group); });
-    var body = groups.map(function (g) {
-      var rows = TOPICS.filter(function (t) { return t.group === g; }).map(function (t) { return row('tp-' + t.id, t.code, tileName(t.name), t.note); }).join('');
-      return '<section><h2 class="label">' + esc(g) + '</h2><div class="levels sq sm tx" role="radiogroup" aria-label="' + esc(g) + '">' + rows + '</div></section>';
-    }).join('');
+    var f = null;
+    TFAM.forEach(function (g) { if (g.id === S.tfam) f = g; });
+    if (!f) {
+      var cards = TFAM.map(function (g) {
+        var ts = tfamTopics(g), st = ts.filter(topicStarted).length;
+        return '<button class="hcard fam-' + g.id + '" data-tfam="' + g.id + '"><span class="hc-tx"><b>' + g.name + '</b><span class="hc-d">' + g.desc + '</span><small>' + ts.length + ' konu · ' + st + ' başladı</small></span><span class="hc-ar" aria-hidden="true">›</span></button>';
+      }).join('');
+      app.innerHTML =
+        '<div class="home">' +
+        '<div><div class="toprow"><button class="exit" id="tohome">‹ Geri</button></div><h1 class="title">Konu testleri</h1>' +
+        '<p class="seen">' + TOPICS.length + ' konu · ' + TFAM.length + ' aile. Birini seç, konular açılsın.</p></div>' +
+        '<section class="hcards">' + cards + '</section></div>';
+      return;
+    }
+    var ts = tfamTopics(f);
+    if (S.level && S.level.indexOf('tp-') === 0 && !ts.some(function (t) { return 'tp-' + t.id === S.level; })) S.level = null;
+    var rows = ts.map(function (t) { return row('tp-' + t.id, t.code, tileName(t.name), t.note); }).join('');
     var dr = '<section><h2 class="label">Soru yönü</h2><div class="dirs" role="radiogroup" aria-label="Soru yönü">' +
       '<button class="cnt" role="radio" aria-checked="' + (S.dir === 'tr2en') + '" data-dir="tr2en">Türkçe → İngilizce</button>' +
       '<button class="cnt" role="radio" aria-checked="' + (S.dir === 'en2tr') + '" data-dir="en2tr">İngilizce → Türkçe</button></div></section>';
     app.innerHTML =
       '<div class="home">' +
-      '<div><div class="toprow"><button class="exit" id="tohome">‹ Geri</button></div><h1 class="title">Konu testleri</h1></div>' +
-      body + styleHTML() + (S.style === 'mc' ? dr : '') +
+      '<div><div class="toprow"><button class="exit" data-tfam="0">‹ Konu testleri</button></div><h1 class="title">' + f.name + '</h1>' +
+      '<p class="seen">' + f.desc + '</p></div>' +
+      '<section class="fam fam-' + f.id + '"><div class="levels sq sm tx" role="radiogroup" aria-label="' + esc(f.name) + '">' + rows + '</div></section>' +
+      styleHTML() + (S.style === 'mc' ? dr : '') +
       '<section><h2 class="label">Soru sayısı</h2><div class="counts" role="radiogroup" aria-label="Soru sayısı">' + chipsHTML() + '</div></section>' +
       startBtn(true) +
       '</div>';
@@ -2434,6 +2498,7 @@ div.goal { cursor: default; }
   window.addEventListener('popstate', function () {
     if (skipPop) { skipPop = false; return; }
     if (S.screen === 'home' && S.hs) { hsClose(); return; }
+    if (S.screen === 'topics' && S.tfam) { S.tfam = null; render(); return; }
     if (S.screen === 'home') return;
     if (S.screen === 'story') { if (S.fromUnit && UMAP[S.fromUnit]) { S.unit = S.fromUnit; S.fromUnit = null; S.screen = 'unit'; } else S.screen = 'readcat'; render(); return; }
     if (S.screen === 'readcat') { S.screen = 'read'; render(); return; }
@@ -3610,6 +3675,11 @@ div.goal { cursor: default; }
   function x6Click(t) {
     var d = t.dataset;
     if (hsClick(t)) return true;
+    if (d.tfam !== undefined) {
+      if (d.tfam === '0') S.tfam = null; else { S.tfam = d.tfam; try { history.pushState({ wd: 1 }, ''); } catch (e) {} }
+      render(); try { window.scrollTo(0, 0); } catch (e) {} return true;
+    }
+    if (d.go === 'topics') S.tfam = (S.level && S.level.indexOf('tp-') === 0) ? tfamOf(S.level.slice(3)).id : null;
     if (d.qs) {
       if (d.qs === 'mix') startTest(pickMix(S.count), 'mix', 'mc');
       else { var w = wrongItems(); if (w.length) startTest(pickItems(w, S.count, 'mc'), 'wrong', 'mc'); }
@@ -3672,6 +3742,25 @@ div.goal { cursor: default; }
     var dn = UNITS.filter(function (u) { return uState(u).done; }).length, nx = curNext();
     var sm = dn ? dn + '/' + UNITS.length + ' ünite tamam' + (nx ? ' · Sıradaki: ' + nx.lv + ' · ' + esc(nx.title) : '') : UNITS.length + ' ünite · ' + LEVELS.length + ' seviye';
     return '<button class="hcard bor" data-go="curr"><span class="hc-tx"><b>Müfredat</b><span class="hc-d">Ünite ünite ilerle: kelime, gramer, okuma ve ünite testi. Her ünite ~20 dk.</span><small>' + sm + '</small></span><span class="hc-ar" aria-hidden="true">›</span></button>';
+  }
+
+
+  // ---------- v78: okuma ve araçlar ----------
+  var TIC = {
+    read: '<path d="M4 5.5A2.5 2.5 0 0 1 6.5 3H20v15H6.5A2.5 2.5 0 0 0 4 20.5z"/><path d="M4 20.5A2.5 2.5 0 0 0 6.5 23H20v-5"/>',
+    lis: '<path d="M3 14v-2a9 9 0 0 1 18 0v2"/><path d="M21 15a2 2 0 0 1-2 2h-1v-6h1a2 2 0 0 1 2 2zM3 15a2 2 0 0 0 2 2h1v-6H5a2 2 0 0 0-2 2z"/>',
+    stats: '<path d="M4 20V10M10 20V4M16 20v-7M22 20H2"/>', note: '<path d="M6 3h12v18l-6-4-6 4z"/>',
+    flags: '<path d="M5 21V4"/><path d="M5 4h11l-2 4 2 4H5"/>', tour: '<circle cx="12" cy="12" r="9"/><path d="M9.5 9a2.5 2.5 0 1 1 3.5 2.3c-.7.3-1 .9-1 1.7M12 17h.01"/>'
+  };
+  function tIco(k) { return '<span class="tic c-' + k + '" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">' + TIC[k] + '</svg></span>'; }
+  function toolsHTML() {
+    var big = function (go, name, desc, n) { return '<button class="tcard" data-go="' + go + '">' + tIco(go) + '<b>' + name + '</b><span>' + desc + '</span><small>' + n + '</small></button>'; };
+    var nN = Object.keys(NOTE).length, nF = flagKeys().length;
+    var small = function (go, name, n) { return '<button class="ttile" data-go="' + go + '"' + (n ? ' aria-label="' + name + ', ' + n + '"' : '') + '>' + tIco(go) + (n ? '<i class="tbadge">' + n + '</i>' : '') + '<b>' + name + '</b></button>'; };
+    return '<section><h2 class="label">Okuma ve araçlar</h2><div class="tools2">' +
+      (STORIES.length ? big('read', 'Okuma', 'Destan, masal, öykü; dokun, anlamını gör.', STORIES.length + ' metin') : '') +
+      big('lis', 'Dinleme', 'Diyalog ve metin dinle, soruları cevapla.', lisCount() + ' diyalog ve metin') + '</div>' +
+      '<div class="tools4">' + small('stats', 'İlerleme', 0) + small('note', 'Defterim', nN) + small('flags', 'Hatalar', nF) + small('tour', 'Nasıl?', 0) + '</div></section>';
   }
 
   // ---------- olaylar ----------
