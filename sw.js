@@ -1,5 +1,5 @@
 // Word Deck: internetsiz çalışma. Sayfayı güncellersen VERSION'ı bir artır.
-const VERSION = 'kelime-v81';
+const VERSION = 'kelime-v85';
 const FILES = ['./', './index.html', './data.js', './topics.js', './orig.js', './extra.js', './stories.js', './sound.js', './manifest.webmanifest', './icon-192.png', './icon-512.png', './icon-maskable-512.png'];
 
 self.addEventListener('install', (e) => {
@@ -9,7 +9,7 @@ self.addEventListener('install', (e) => {
 self.addEventListener('activate', (e) => {
   e.waitUntil(
     caches.keys()
-      .then((ks) => Promise.all(ks.filter((k) => k !== VERSION && k.indexOf('kelime-audio') !== 0).map((k) => caches.delete(k))))
+      .then((ks) => Promise.all(ks.filter((k) => k !== VERSION && k.indexOf('kelime-audio') !== 0 && k !== 'kelime-meta').map((k) => caches.delete(k))))
       .then(() => self.clients.claim())
   );
 });
@@ -49,4 +49,24 @@ self.addEventListener('fetch', (e) => {
     if (res && res.ok) { const copy = res.clone(); caches.open(VERSION).then((c) => c.put(req, copy)); }
     return res;
   })));
+});
+// Günlük hatırlatma: telefon izin verdiğinde günde bir kez, o gün hiç çalışılmadıysa
+function dayOf(d) { return d.getFullYear() + '-' + (d.getMonth() + 1) + '-' + d.getDate(); }
+self.addEventListener('periodicsync', (e) => {
+  if (e.tag !== 'kelime-hatir') return;
+  e.waitUntil(caches.open('kelime-meta').then((c) => c.match('./__meta').then((r) => (r ? r.json() : null)).then((m) => {
+    const d = new Date(), day = dayOf(d);
+    if (!m || !m.on || m.day === day || m.shown === day) return;
+    if (d.getHours() < 10 || d.getHours() > 21) return;
+    m.shown = day;
+    return c.put('./__meta', new Response(JSON.stringify(m))).then(() =>
+      self.registration.showNotification('Word Deck', { body: 'Bugünkü hedefin seni bekliyor. Birkaç dakikalık bir test?', icon: './icon-192.png', badge: './icon-192.png', tag: 'kelime-hatir' }));
+  })).catch(() => {}));
+});
+self.addEventListener('notificationclick', (e) => {
+  e.notification.close();
+  e.waitUntil(self.clients.matchAll({ type: 'window', includeUncontrolled: true }).then((cs) => {
+    for (const c of cs) if ('focus' in c) return c.focus();
+    return self.clients.openWindow('./');
+  }));
 });

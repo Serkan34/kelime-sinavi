@@ -300,7 +300,7 @@ fly|uçmak|Birds fly south in winter.|Kuşlar kışın güneye uçar.
 drive|araba sürmek|My father drives to work.|Babam işe arabayla gider.
 ride|binmek (bisiklet, at)|I ride my bike to school.|Okula bisikletimle giderim.
 say|söylemek|What did you say?|Ne söyledin?
-tell|anlatmak|Tell me a story, please.|Lütfen bana bir hikâye anlat.
+tell|anlatmak, söylemek|Tell me a story, please.|Lütfen bana bir hikâye anlat.
 call|telefonla aramak|I will call you tonight.|Bu akşam seni ararım.
 meet|buluşmak, tanışmak|Let us meet at the café.|Kafede buluşalım.
 try|denemek|Try this soup, it is very good.|Bu çorbayı dene, çok güzel.
@@ -2090,7 +2090,7 @@ swing|swung|swung|sallanmak
 take|took|taken|almak, götürmek
 teach|taught|taught|öğretmek
 tear|tore|torn|yırtmak
-tell|told|told|anlatmak
+tell|told|told|anlatmak, söylemek
 think|thought|thought|düşünmek
 throw|threw|thrown|atmak
 understand|understood|understood|anlamak

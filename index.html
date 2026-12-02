@@ -279,6 +279,31 @@ h1, h2, p { margin: 0; }
   .card.leave, .card.enter { animation: none !important; }
 }
 
+/* v84: açılır kapanır seviyeler */
+.acc { margin: 0 0 10px; }
+.acch { display: flex; align-items: center; gap: 12px; width: 100%; background: var(--surface); border: 1.5px solid var(--line); border-radius: 14px; padding: 12px 14px; font: inherit; color: var(--ink); text-align: left; cursor: pointer; }
+.acch .lvb { font-family: var(--font-display); font-weight: 800; font-size: 22px; min-width: 42px; }
+.acch .t { flex: 1; min-width: 0; display: grid; gap: 2px; }
+.acch .t b { font-size: 15.5px; } .acch .t small { font-size: 13px; color: var(--muted); }
+.acch .ch { font-size: 22px; line-height: 1; color: var(--muted); transition: transform .2s; }
+.acc.open .acch { border-color: var(--accent); background: color-mix(in srgb, var(--accent) 7%, var(--surface)); }
+.acc.open .acch .ch { transform: rotate(90deg); color: var(--accent); }
+.acc .accb { margin: 8px 0 0 14px; padding-left: 10px; border-left: 2px solid color-mix(in srgb, var(--accent) 35%, transparent); }
+.primary.wide { width: 100%; margin: 0 0 12px; }
+/* v83: yazı boyutu, dikte, okuma takibi */
+html[data-fs="s"] #app { zoom: .9; }
+html[data-fs="l"] #app { zoom: 1.14; }
+.cnt.fs-s { font-size: 13px; } .cnt.fs-l { font-size: 18px; }
+.dikbox { margin: 6px 0 10px; }
+.snt.on { background: color-mix(in srgb, var(--accent) 24%, transparent); box-shadow: 0 0 0 3px color-mix(in srgb, var(--accent) 24%, transparent); border-radius: 4px; text-decoration: underline; text-decoration-color: var(--accent); text-decoration-thickness: 2px; text-underline-offset: 4px; }
+/* v82: konu ailesi sayfaları kendi renginde */
+.home.pg-gun { --accent: #e2552f; --accent-ink: #ffffff; }
+.home.pg-mes { --accent: #2563b8; --accent-ink: #ffffff; }
+.home.pg-kul { --accent: #0e8fa6; --accent-ink: #ffffff; }
+@media (prefers-color-scheme: dark) { :root:not([data-theme="light"]) .home.pg-gun { --accent: #ff9a78; --accent-ink: #2a0e05; } :root:not([data-theme="light"]) .home.pg-mes { --accent: #8fb6ff; --accent-ink: #0a1a33; } :root:not([data-theme="light"]) .home.pg-kul { --accent: #6fd6e8; --accent-ink: #042a31; } }
+:root[data-theme="dark"] .home.pg-gun { --accent: #ff9a78; --accent-ink: #2a0e05; }
+:root[data-theme="dark"] .home.pg-mes { --accent: #8fb6ff; --accent-ink: #0a1a33; }
+:root[data-theme="dark"] .home.pg-kul { --accent: #6fd6e8; --accent-ink: #042a31; }
 /* v79: sayfa renkleri, ünite tekrarı */
 .home.pg-bor { --accent: #8c1d3f; --accent-ink: #ffffff; }
 .home.pg-emr { --accent: #11806c; --accent-ink: #ffffff; }
@@ -695,11 +720,11 @@ div.goal { cursor: default; }
 <div id="app"></div>
 <script>(function(){try{var t=JSON.parse(localStorage.getItem("kelime-theme"));if(t==="light"||t==="dark")document.documentElement.setAttribute("data-theme",t)}catch(e){}})();</script>
 <script src="sound.js?v=bb59fe1068"></script>
-<script src="data.js?v=29acd2d8ef"></script>
+<script src="data.js?v=b7e4c122a2"></script>
 <script src="topics.js?v=e3316fc5eb"></script>
 <script src="orig.js?v=2ad298141c"></script>
-<script src="extra.js?v=6c36d2eb94"></script>
-<script src="stories.js?v=20f9e1134b"></script>
+<script src="extra.js?v=ea328156ad"></script>
+<script src="stories.js?v=93d07444a3"></script>
 <script>
 (function () {
   'use strict';
@@ -727,7 +752,9 @@ div.goal { cursor: default; }
     { id: 'form', code: 'Tür', name: 'Kelime türleri', note: 'happy → happiness' },
     { id: 'coll', code: 'do', name: 'Kalıp kelimeler', note: 'make, do, take; heavy rain…' },
     { id: 'ukus', code: 'UK', name: 'İngiliz ve Amerikan', note: 'flat / apartment, colour / color' },
-    { id: 'num', code: '12', name: 'Sayı, para, saat', note: 'quarter past, twelve pounds fifty, 21st' }
+    { id: 'num', code: '12', name: 'Sayı, para, saat', note: 'quarter past, twelve pounds fifty, 21st' },
+    { id: 'ff', code: '≠', name: 'Sahte arkadaşlar', note: 'actual ≠ aktüel' },
+    { id: 'def', code: 'Df', name: 'İngilizce tanımlar', note: 'B2–C1: tanımdan kelimeyi bul' }
   ];
   var STYLES = [
     { id: 'mc', name: 'Şıklı' },
@@ -937,7 +964,7 @@ div.goal { cursor: default; }
     var p = s.split('|');
     return { kind: 'phr', key: 'phr|' + p[0], pid: 'phrasal', en: p[0], w: p[0], tr: p[1], ex: p[2], exTr: p[3] };
   });
-  var SENT = { prep: 'Edat', form: 'Kelime türü', coll: 'Kalıp', gram: 'Gramer', ukus: 'İngiliz ve Amerikan', num: 'Sayı, para, saat' };
+  var SENT = { prep: 'Edat', form: 'Kelime türü', coll: 'Kalıp', gram: 'Gramer', ukus: 'İngiliz ve Amerikan', num: 'Sayı, para, saat', ff: 'Sahte arkadaş', def: 'İngilizce tanım' };
   var GRAMS = [
     { id: 'g-tense', src: 'tense', code: 'Zmn', name: 'Zamanlar', note: 'goes, is going, went, has gone, will' },
     { id: 'g-art', src: 'art', code: 'the', name: 'Artikeller', note: 'a, an, the ya da hiçbiri' },
@@ -965,6 +992,15 @@ div.goal { cursor: default; }
       return { kind: id, key: id + '|' + p[0], s: p[0], a: p[1], d: p[2].split(','), trS: p[3], note: p[4] };
     });
   });
+  POOL.ff = lines(EXTRA.ff || '').map(function (s) {
+    var p = s.split('|'), m = /\[([^\]]+)\]/.exec(p[0]);
+    return { kind: 'ff', key: 'ff|' + m[1].toLowerCase(), s: p[0].replace(/[\[\]]/g, ''), w: m[1], a: p[1], d: p[2].split(';'), trS: p[3], note: p[4] };
+  });
+  POOL.def = lines(EXTRA.def || '').map(function (s) {
+    var p = s.split('|');
+    return { kind: 'def', key: 'def|' + p[0], s: p[1], a: p[0], d: p[2].split(','), trS: p[3], note: p[4] + ' · ' + p[3] };
+  });
+  function ffSent(it) { return esc(it.s).replace(new RegExp('\\b' + reEsc(it.w) + '\\b'), '<b>' + esc(it.w) + '</b>'); }
   POOL.ant = [];
   lines(EXTRA.ant).forEach(function (s) {
     var p = s.split('|');
@@ -1451,10 +1487,13 @@ div.goal { cursor: default; }
     return '<button class="primary" id="start">' + startLabel() + ' · ' + S.count + ' soru</button>';
   }
   function themeHTML() {
-    var o = [['auto', 'Otomatik'], ['light', 'Açık'], ['dark', 'Koyu']];
+    var o = [['auto', 'Otomatik'], ['light', 'Açık'], ['dark', 'Koyu']], f = [['s', 'Küçük'], ['m', 'Normal'], ['l', 'Büyük']];
     return '<section><h2 class="label">Görünüm</h2><div class="dirs" role="radiogroup" aria-label="Görünüm">' +
       o.map(function (x) { return '<button class="cnt" role="radio" aria-checked="' + (S.theme === x[0]) + '" data-thm="' + x[0] + '">' + x[1] + '</button>'; }).join('') +
-      '</div></section>';
+      '</div></section>' +
+      '<section><h2 class="label">Yazı boyutu</h2><div class="dirs" role="radiogroup" aria-label="Yazı boyutu">' +
+      f.map(function (x) { return '<button class="cnt fs-' + x[0] + '" role="radio" aria-checked="' + (FS === x[0]) + '" data-fs="' + x[0] + '">' + x[1] + '</button>'; }).join('') +
+      '</div></section>' + remindHTML();
   }
   function startLabel() {
     var x = styleFor(S.level), tail = x !== 'mc' ? ' · ' + STYLE_NAME[x] : '';
@@ -1654,6 +1693,14 @@ div.goal { cursor: default; }
     } else if (q.kind === 'sq') {
       tag = it.st.tr;
       main = '<' + tg + ' class="word sent" lang="en">' + esc(it.q) + '</' + tg + '>' + '<p class="sub2">Hikâyeye göre doğru cevap hangisi?</p>';
+    } else if (q.kind === 'ff') {
+      tag = SENT.ff;
+      main = '<' + tg + ' class="word sent" lang="en">' + ffSent(it) + '</' + tg + '>' +
+        '<p class="sub2">Bu cümlede <b lang="en">' + esc(it.w) + '</b> ne demek?</p>';
+    } else if (q.kind === 'def') {
+      tag = SENT.def + ' · ' + it.note.split(' · ')[0];
+      main = '<' + tg + ' class="word sent" lang="en">' + esc(it.s) + '</' + tg + '>' +
+        '<p class="sub2">Bu tanım hangi kelimenin?</p>';
     } else if (SENT[q.kind]) {
       tag = it.gname || SENT[q.kind];
       main = '<' + tg + ' class="word sent" lang="en">' + blankHTML(it.s) + '</' + tg + '>' +
@@ -1727,7 +1774,7 @@ div.goal { cursor: default; }
       flagBtn('live', q) + '<span class="qcount">' + (S.i + 1) + '/' + n + '</span></header>' +
       sheet +
       '<div class="deck">' + peek2 + peek + '<div class="card front">' + faceHTML(q, true) + '</div></div>' +
-      '<button class="pas" id="pas"' + (q.fb ? ' hidden' : '') + '>Pas geç<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m6 6 6 6-6 6"/><path d="m13 6 6 6-6 6"/></svg></button>' +
+      '<button class="pas" id="pas"' + (q.fb ? ' hidden' : '') + '>Boş bırak<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m6 6 6 6-6 6"/><path d="m13 6 6 6-6 6"/></svg></button>' +
       '</div>';
   }
 
@@ -1898,7 +1945,7 @@ div.goal { cursor: default; }
       '<section><h2 class="label">Konular</h2>' +
       '<p class="hint2">' + (good.length ? 'Güçlü olduğun: ' + esc(good.join(', ')) + '. ' : '') + (weak.length ? 'Çalışman gereken: ' + esc(weak.join(', ')) + '.' : 'Bütün konularda iyisin!') + '</p>' +
       '<ul class="plist">' + rows + '</ul></section>' +
-      (wrong.length ? '<section><h2 class="label">Yanlış ya da boş bıraktıkların</h2><ul class="list">' + wrong.map(function (q) { return entryHTML(q, kindOf(q)); }).join('') + '</ul></section>' : '') +
+      (S.testLevel === 'place' ? placeTabsHTML() : '') +
       '<div class="actions"><button class="ghost" id="plgo">Testi yeniden çöz</button><button class="ghost" id="tohome">Ana ekran</button></div>' +
       '</div>';
   }
@@ -2144,10 +2191,7 @@ div.goal { cursor: default; }
       return;
     }
     if (cat[0] === 'kisa') {
-      var lsecs = PLACE_LV.map(function (lv) {
-        var gl = list.filter(function (st) { return st.level === lv; });
-        return gl.length ? '<section><h2 class="label">' + lv + ' · ' + gl.length + '</h2><div class="levels">' + storyRows(gl) + '</div></section>' : '';
-      }).join('');
+      var lsecs = '<section>' + accGroups('kisa', list, function (st) { return st.level; }, function (gl) { return storyRows(gl); }, function (st) { return !!(readP[st.id] && readP[st.id].done); }, 'metin', 'okudun') + '</section>';
       app.innerHTML =
         '<div class="home">' +
         '<div><div class="toprow"><button class="exit" data-go="read">‹ Okuma</button></div><h1 class="title">' + cat[1] + '</h1>' +
@@ -2388,6 +2432,14 @@ div.goal { cursor: default; }
       top = it.en; sub = it.tr;
       body = '<p class="e-en" lang="en">' + esc(it.ex) + '</p><p class="e-trs">' + esc(it.exTr) + '</p>';
       if (yours) body += '<div class="e-yours">Senin cevabın: <s>' + esc(yours) + '</s></div>';
+    } else if (q.kind === 'ff') {
+      top = it.w + ' = ' + it.a; sub = 'Sahte arkadaş';
+      body = '<p class="e-en" lang="en">' + ffSent(it) + '</p><p class="e-trs">' + esc(it.trS) + '</p><p class="e-note">' + esc(it.note) + '</p>';
+      if (yours) body += '<div class="e-yours">Senin cevabın: <s>' + esc(yours) + '</s></div>';
+    } else if (q.kind === 'def') {
+      top = it.a; sub = it.note;
+      body = '<p class="e-en" lang="en">' + esc(it.s) + '</p>';
+      if (yours) body += '<div class="e-yours">Senin cevabın: <s>' + esc(yours) + '</s></div>';
     } else if (SENT[q.kind]) {
       top = it.a === '–' ? 'Artikel yok' : it.a; sub = it.note;
       body = '<p class="e-en" lang="en">' + fillBlank(it.s, it.a, true) + '</p><p class="e-trs">' + esc(it.trS) + '</p>';
@@ -2449,8 +2501,8 @@ div.goal { cursor: default; }
     };
     var items = S.qs.filter(function (q) { return kindOf(q) === S.tab; });
     var list = items.length ? items.map(function (q) { return entryHTML(q, S.tab); }).join('')
-      : '<li class="empty">' + (S.tab === 'bad' ? 'Hiç yanlışın yok.' : S.tab === 'skip' ? 'Hiç pas geçmedin.' : 'Doğru cevap yok.') + '</li>';
-    var redo = (c.bad + c.skip) > 0 ? '<button class="primary" id="redo">Yanlış ve pasları tekrar sor (' + (c.bad + c.skip) + ')</button>' : '';
+      : '<li class="empty">' + (S.tab === 'bad' ? 'Hiç yanlışın yok.' : S.tab === 'skip' ? 'Hiç boş bırakmadın.' : 'Doğru cevap yok.') + '</li>';
+    var redo = (c.bad + c.skip) > 0 ? '<button class="primary" id="redo">Yanlış ve boşları tekrar sor (' + (c.bad + c.skip) + ')</button>' : '';
     app.innerHTML =
       '<div class="res">' +
       '<p class="kicker">' + esc(LABEL[S.testLevel]) + (S.testStyle !== 'mc' ? ' · ' + STYLE_NAME[S.testStyle] : '') + ' · ' + n + ' soru</p>' +
@@ -2458,7 +2510,7 @@ div.goal { cursor: default; }
       '<circle class="val" cx="60" cy="60" r="52" fill="none" stroke-width="12" stroke-linecap="round" stroke-dasharray="' + (CIRC * pct / 100) + ' ' + CIRC + '"/></svg>' +
       '<div class="pct">%' + pct + '</div></div>' +
       '<div><h1>' + title + '</h1><p class="meta">Tamamlanan ' + c.done + ' / ' + n + ' soru</p></div></div>' +
-      '<div class="stats">' + stat('ok', 'Doğru') + stat('bad', 'Yanlış') + stat('skip', 'Pas') + '</div>' +
+      '<div class="stats">' + stat('ok', 'Doğru') + stat('bad', 'Yanlış') + stat('skip', 'Boş') + '</div>' +
       (S.goalBefore < goal && todayN() >= goal ? '<p class="goaldone">Bugünkü hedefini tamamladın! ' + (streakDays() > 1 ? streakDays() + ' günlük seri.' : '') + '</p>' : '') +
       '<p class="hint">Kartlara dokunarak ayrıntıları ve örnek cümleleri gör.</p>' +
       '<ul class="list">' + list + '</ul>' +
@@ -2514,6 +2566,7 @@ div.goal { cursor: default; }
     if (S.screen === 'home') return;
     if (S.screen === 'story') { if (S.fromUnit && UMAP[S.fromUnit]) { S.unit = S.fromUnit; S.fromUnit = null; S.screen = 'unit'; } else S.screen = 'readcat'; render(); return; }
     if (S.screen === 'readcat') { S.screen = 'read'; render(); return; }
+    if ((S.screen === 'cbq' || S.screen === 'cbres') && S.cb && S.cb.mode === 'dik') { S.screen = 'dik'; try { history.pushState({ wd: 1 }, ''); } catch (e) {} render(); return; }
     if (XBACK[S.screen] && XBACK[S.screen] !== 'home') { S.screen = XBACK[S.screen]; try { history.pushState({ wd: 1 }, ''); } catch (e) {} render(); return; }
     if (S.screen === 'quiz') {
       S.confirm = !S.confirm;
@@ -2535,7 +2588,7 @@ div.goal { cursor: default; }
     }
     curFinish(c);
     S.tab = c.bad > 0 ? 'bad' : (c.skip > 0 ? 'skip' : 'ok');
-    if (S.testLevel === 'place') { S.placeRes = placeCompute(); S.screen = 'placeres'; render(); return; }
+    if (S.testLevel === 'place') { S.ptab = null; S.placeRes = placeCompute(); S.screen = 'placeres'; render(); return; }
     S.screen = 'result';
     render();
   }
@@ -2765,7 +2818,7 @@ div.goal { cursor: default; }
   };
   XBACK.cb = 'home';
   XS.cbq = function () {
-    if (S.cb.mode === 'yaz') { cbqType(); return; }
+    if (S.cb.mode === 'yaz' || S.cb.mode === 'dik') { cbqType(); return; }
     var c = S.cb, q = c.qs[c.i], it = q.it, used = {};
     q.pick.forEach(function (k) { used[k] = 1; });
     var full = q.pick.length === it.w.length;
@@ -2780,7 +2833,7 @@ div.goal { cursor: default; }
     else if (q.res) fb = '<div class="tfb ' + (q.res === 'skip' ? 'skip' : 'bad') + '"><span>Doğrusu: <b lang="en">' + esc(it.en) + '</b></span></div>';
     var acts = q.res
       ? '<div class="cbacts">' + spkBtn(it.en) + '<button class="primary" id="cbnext">' + (c.i + 1 < c.qs.length ? 'Sonraki ›' : 'Sonucu gör') + '</button></div>'
-      : '<div class="cbacts"><button class="ghost" id="cbpas">Pas</button><button class="primary" id="cbchk"' + (full ? '' : ' disabled') + '>Kontrol et</button></div>';
+      : '<div class="cbacts"><button class="ghost" id="cbpas">Boş bırak</button><button class="primary" id="cbchk"' + (full ? '' : ' disabled') + '>Kontrol et</button></div>';
     app.innerHTML = '<div class="home cbq">' +
       '<div class="toprow">' + backBtn('cb', 'Cümle kur') + '<span class="cbn">' + (c.i + 1) + ' / ' + c.qs.length + '</span></div>' +
       '<p class="kicker">Cümle kur · ' + c.lv + '</p>' +
@@ -2802,14 +2855,15 @@ div.goal { cursor: default; }
     var c = S.cb, n = c.qs.length, ok = c.qs.filter(function (q) { return q.res === 'ok'; }).length, pct = Math.round(ok / n * 100);
     var bad = c.qs.filter(function (q) { return q.res !== 'ok'; });
     app.innerHTML = '<div class="res">' +
-      '<p class="kicker">' + (c.mode === 'yaz' ? 'Cümle yaz' : 'Cümle kur') + ' · ' + c.lv + ' · ' + n + ' cümle</p>' +
+      '<p class="kicker">' + (c.mode === 'dik' ? 'Dikte' : c.mode === 'yaz' ? 'Cümle yaz' : 'Cümle kur') + ' · ' + c.lv + ' · ' + n + ' cümle</p>' +
       '<h1 class="title">' + (pct >= 90 ? 'Harika iş!' : pct >= 70 ? 'Çok iyi!' : pct >= 50 ? 'Fena değil.' : 'Biraz daha tekrar.') + '</h1>' +
-      '<p class="seen"><b>' + ok + ' / ' + n + '</b> cümleyi doğru kurdun (%' + pct + ').</p>' +
-      (bad.length ? '<section><h2 class="label">Yanlış ya da pas</h2><ul class="list">' + bad.map(function (q) {
+      '<p class="seen"><b>' + ok + ' / ' + n + '</b> cümleyi doğru ' + (c.mode === 'dik' ? 'yazdın' : 'kurdun') + ' (%' + pct + ').</p>' +
+      (bad.length ? '<section><h2 class="label">Yanlış ya da boş</h2><ul class="list">' + bad.map(function (q) {
         return '<li class="entry k-' + (q.res === 'skip' ? 'skip' : 'bad') + '"><div class="e-top"><span class="e-word cbs" lang="en">' + esc(q.it.en) + '</span>' + spkBtn(q.it.en) + '</div><div class="e-trs">' + esc(q.it.tr) + '</div></li>';
       }).join('') + '</ul></section>' : '') +
-      '<div class="actions">' + (bad.length ? '<button class="primary" id="cbredo">Yanlışları tekrar kur (' + bad.length + ')</button>' : '') +
-      '<button class="ghost" data-cblv="' + c.lv + '">Yeni 10 cümle</button><button class="ghost" data-go="cb">Başka seviye</button><button class="ghost" id="tohome">Ana ekran</button></div></div>';
+      '<div class="actions">' + (bad.length ? '<button class="primary" id="cbredo">' + (c.mode === 'dik' ? 'Yanlışları tekrar dinle' : 'Yanlışları tekrar kur') + ' (' + bad.length + ')</button>' : '') +
+      (c.mode === 'dik' ? '<button class="ghost" data-diklv="' + c.lv + '">Yeni 10 cümle</button><button class="ghost" data-go="dik">Başka seviye</button>'
+        : '<button class="ghost" data-cblv="' + c.lv + '">Yeni 10 cümle</button><button class="ghost" data-go="cb">Başka seviye</button>') + '<button class="ghost" id="tohome">Ana ekran</button></div></div>';
   };
   XBACK.cbres = 'cb';
 
@@ -3216,7 +3270,7 @@ div.goal { cursor: default; }
     return u.map(function (w, k) { return ok[k] ? esc(w) : '<s class="cbx">' + esc(w) + '</s>'; }).join(' ');
   }
   function cbqType() {
-    var c = S.cb, q = c.qs[c.i], it = q.it;
+    var c = S.cb, q = c.qs[c.i], it = q.it, dik = c.mode === 'dik';
     var hint = q.hint ? '<p class="cbhint" lang="en">' + it.w.map(function (w) { return esc(w.charAt(0)) + '<span>' + Array(Math.max(1, w.length - 1)).join('·') + '·</span>'; }).join(' ') + esc(it.end) + '</p>' : '';
     var fb = '';
     if (q.res === 'ok') fb = '<div class="tfb ok"><span>✓ Doğru!' + (q.near ? ' Küçük bir yazım hatası vardı: <s>' + esc(q.near[0]) + '</s> → <b lang="en">' + esc(q.near[1]) + '</b>' : '') + '</span></div>';
@@ -3224,15 +3278,18 @@ div.goal { cursor: default; }
     else if (q.res === 'skip') fb = '<div class="tfb skip"><span>Doğrusu: <b lang="en">' + esc(it.en) + '</b></span></div>';
     var acts = q.res
       ? '<div class="cbacts">' + spkBtn(it.en) + '<button class="primary" id="cbnext">' + (c.i + 1 < c.qs.length ? 'Sonraki ›' : 'Sonucu gör') + '</button></div>'
-      : '<div class="cbacts"><button class="ghost" id="cbpas">Pas</button><button class="primary" id="cbwchk">Kontrol et</button></div>';
+      : '<div class="cbacts"><button class="ghost" id="cbpas">Boş bırak</button><button class="primary" id="cbwchk">Kontrol et</button></div>';
     app.innerHTML = '<div class="home cbq">' +
-      '<div class="toprow">' + backBtn('cb', 'Cümle kur') + '<span class="cbn">' + (c.i + 1) + ' / ' + c.qs.length + '</span></div>' +
-      '<p class="kicker">Cümle yaz · ' + c.lv + '</p>' +
-      '<p class="cbtr">' + esc(it.tr) + '</p>' +
-      '<form class="tform" id="cbwf" autocomplete="off"><textarea id="cbwin" class="tin cbwin" lang="en" rows="2" autocapitalize="sentences" autocorrect="off" spellcheck="false" placeholder="İngilizcesini yaz…" aria-label="İngilizce cümle"' + (q.res ? ' disabled' : '') + '>' + esc(q.typed || '') + '</textarea></form>' +
+      '<div class="toprow">' + (dik ? backBtn('dik', 'Dikte') : backBtn('cb', 'Cümle kur')) + '<span class="cbn">' + (c.i + 1) + ' / ' + c.qs.length + '</span></div>' +
+      '<p class="kicker">' + (dik ? 'Dikte' : 'Cümle yaz') + ' · ' + c.lv + '</p>' +
+      (dik ? '<div class="lisbox dikbox"><button class="bigspk" id="dikplay" aria-label="Cümleyi dinle">' + SPEAKER + '</button><span class="hint2">' + (q.res ? 'Bir daha dinle' : 'Dinle, duyduğunu yaz') + '</span>' +
+        '<button class="pbtn" id="dikslow">Yavaş dinle</button></div>' + (q.res ? '<p class="cbtr">' + esc(it.tr) + '</p>' : '')
+        : '<p class="cbtr">' + esc(it.tr) + '</p>') +
+      '<form class="tform" id="cbwf" autocomplete="off"><textarea id="cbwin" class="tin cbwin" lang="en" rows="2" autocapitalize="sentences" autocorrect="off" spellcheck="false" placeholder="' + (dik ? 'Duyduğunu yaz…' : 'İngilizcesini yaz…') + '" aria-label="İngilizce cümle"' + (q.res ? ' disabled' : '') + '>' + esc(q.typed || '') + '</textarea></form>' +
       (q.res ? '' : '<div class="cbtools"><span class="hint2">' + it.w.length + ' kelime</span>' + (q.hint ? '' : '<button class="pbtn" id="cbhint">İpucu</button>') + '</div>') + hint +
       fb + acts + '</div>';
     if (!q.res) { var inp = document.getElementById('cbwin'); if (inp) try { inp.focus({ preventScroll: true }); var v = inp.value; inp.setSelectionRange(v.length, v.length); } catch (e) {} }
+    if (dik && !q.res && !q.played) { q.played = 1; dikSay(it.en, false); }
   }
   function cbwCheck(skip) {
     var c = S.cb, q = c.qs[c.i]; if (!q || q.res) return;
@@ -3242,8 +3299,8 @@ div.goal { cursor: default; }
     var r = skip ? { ok: false } : cbJudge(val, q.it.en);
     q.res = skip ? 'skip' : r.ok ? 'ok' : 'bad'; q.near = r.near || null;
     if (!skip && !r.ok) q.diff = cbDiffHTML(cbNorm(val).split(' '), r.t);
-    record(q.it, q.res === 'ok', 'cbw');
-    if (S.sound && q.res === 'ok') speak(q.it.en);
+    record(q.it, q.res === 'ok', c.mode === 'dik' ? 'dik' : 'cbw');
+    if (S.sound && q.res === 'ok' && c.mode !== 'dik') speak(q.it.en);
     render();
   }
 
@@ -3280,8 +3337,9 @@ div.goal { cursor: default; }
       '<div><div class="toprow">' + backBtn('home') + '</div><h1 class="title">Dinleme</h1>' +
       '<p class="seen">Metni görmeden dinle, sonra soruları cevapla. Diyaloglarda iki farklı ses konuşur.</p></div>' +
       tipHTML('lis', 'İlk dinleyişte anlamazsan sorun değil: birkaç kez dinle, gerekirse hızı yavaşlat. Metne en son bak.') +
-      '<section><h2 class="label">Diyaloglar · ' + d.length + '</h2><div class="levels">' + lisRows(d) + '</div></section>' +
-      '<section><h2 class="label">Kısa metinler · ' + t.length + '</h2><div class="levels">' + lisRows(t) + '</div></section></div>';
+      '<section><h2 class="label">Dikte</h2><div class="levels"><button class="lv nav" data-go="dik"><span class="code">✎</span><span class="nm">Dikte<small>Cümleyi dinle, duyduğunu yaz · her turda 10 cümle</small></span><span class="meta"><b class="ar">›</b></span></button></div></section>' +
+      '<section><h2 class="label">Diyaloglar · ' + d.length + '</h2>' + accGroups('lisd', d, function (x) { return x.lv; }, lisRows, function (x) { return !!LIS[x.id]; }, 'diyalog', 'dinledin') + '</section>' +
+      '<section><h2 class="label">Kısa metinler · ' + t.length + '</h2>' + accGroups('list', t, function (x) { return x.lv; }, lisRows, function (x) { return !!LIS[x.id]; }, 'metin', 'dinledin') + '</section></div>';
   };
   XBACK.lis = 'home';
   function lisVoices() {
@@ -3474,7 +3532,7 @@ div.goal { cursor: default; }
       case 'lisrate': S.rate = S.rate === 'slow' ? 'normal' : 'slow'; save('kelime-rate', S.rate); var was = S.lisPlaying; render(); if (was) lisPlay(); return true;
       case 'listr': S.lisShow = !S.lisShow; var pl = S.lisPlaying; S.lisPlaying = false; render(); S.lisPlaying = pl; lisUI(); return true;
     }
-    if (t.id === 'cbpas' && S.cb && S.cb.mode === 'yaz') { cbwCheck(true); return true; }
+    if (t.id === 'cbpas' && S.cb && (S.cb.mode === 'yaz' || S.cb.mode === 'dik')) { cbwCheck(true); return true; }
     return false;
   }
   app.addEventListener('submit', function (e) { if (S.screen === 'cbq') { e.preventDefault(); cbwCheck(false); } });
@@ -3645,10 +3703,10 @@ div.goal { cursor: default; }
   var SP_NAME = { syn: 'Yakın anlamlılar', spell: 'Benzer yazılanlar', poly: 'Çok anlamlılar' };
   var SP_DESC = { irreg: 'go → went → gone', syn: 'make mi, create mi?', spell: 'though, through…', orig: 'Kelimenin eski anlamı',
     poly: 'Olmayan anlamı bul', ant: 'hot ↔ cold', simile: 'as … as kalıpları', idiom: 'Kalıplaşmış sözler', phrasal: 'give up, look after…', prep: 'in, on, at',
-    form: 'happy → happiness', coll: 'make, do, take…', ukus: 'flat / apartment', num: 'quarter past, £12.50' };
+    form: 'happy → happiness', coll: 'make, do, take…', ukus: 'flat / apartment', num: 'quarter past, £12.50', ff: 'actual ≠ aktüel', def: 'Tanımdan kelimeyi bul' };
   var SP_GROUPS = [
     ['Gramer ve yapı', ['@grammar', 'irreg', 'prep', 'form', 'phrasal', 'coll', '@cb']],
-    ['Kelime ve anlam', ['syn', 'ant', 'poly', 'spell']],
+    ['Kelime ve anlam', ['syn', 'ant', 'poly', 'spell', 'ff', 'def']],
     ['Deyim ve söz', ['idiom', 'simile']],
     ['Dil ve kültür', ['orig', 'ukus', 'num']]];
   function spTile(id) {
@@ -3715,6 +3773,14 @@ div.goal { cursor: default; }
   function x6Click(t) {
     var d = t.dataset;
     if (hsClick(t)) return true;
+    if (d.acc) { var y0 = window.scrollY || 0, k0 = d.acc, el = t.closest('.acc'); ACC[k0] = !(el && el.classList.contains('open')); save('kelime-acc', ACC); render(); try { window.scrollTo(0, y0); } catch (e) {} return true; }
+    if (d.ptab) { var y1 = window.scrollY || 0; S.ptab = d.ptab; render(); try { window.scrollTo(0, y1); } catch (e) {} return true; }
+    if (t.id === 'plfix') { var fx = S.qs.filter(function (q) { var k = kindOf(q); return k === 'bad' || k === 'skip'; }).map(function (q) { return q.it; }); S.ptab = null; if (fx.length) startTest(fx, 'placefix', 'mc'); return true; }
+    if (d.fs) { FS = d.fs; save('kelime-fs', FS); fsApply(); render(); return true; }
+    if (d.rem) { remSet(d.rem === '1'); return true; }
+    if (d.diklv) { startDik(d.diklv); return true; }
+    if (t.id === 'dikplay' || t.id === 'dikslow') { var dq = S.cb && S.cb.qs[S.cb.i]; if (dq) dikSay(dq.it.en, t.id === 'dikslow'); return true; }
+    if (t.id === 'cbredo' && S.cb && S.cb.mode === 'dik') { startDik(S.cb.lv, S.cb.qs.filter(function (q) { return q.res !== 'ok'; }).map(function (q) { return q.it; })); return true; }
     if (d.tfam !== undefined) {
       if (d.tfam === '0') S.tfam = null; else { S.tfam = d.tfam; try { history.pushState({ wd: 1 }, ''); } catch (e) {} }
       render(); try { window.scrollTo(0, 0); } catch (e) {} return true;
@@ -3850,8 +3916,119 @@ div.goal { cursor: default; }
   render = function () {
     _render79.apply(this, arguments);
     var h = app.querySelector('.home'), cl = PG_CLS[S.screen];
+    if (S.screen === 'topics' && S.tfam) cl = 'pg-' + S.tfam;
     if (h && cl) h.classList.add(cl);
   };
+
+
+  // ---------- v83: dikte ----------
+  function dikSay(text, slow) {
+    var tts = function () {
+      try {
+        var ss = window.speechSynthesis; if (!ss) return;
+        if (!VOICE) pickVoice();
+        ss.cancel();
+        var u = new SpeechSynthesisUtterance(text);
+        u.lang = VOICE ? VOICE.lang : 'en-US'; if (VOICE) u.voice = VOICE;
+        u.rate = slow ? 0.62 : 0.9;
+        setTimeout(function () { ss.speak(u); }, 60);
+      } catch (e) {}
+    };
+    try { audStop(); } catch (e) {}
+    if (typeof audHas === 'function' && audHas(text, 'a')) audPlay(text, 'a', slow ? 0.72 : 1, null, tts); else tts();
+  }
+  function startDik(lv, items) {
+    S.cb = { lv: lv, mode: 'dik', qs: (items || pickItems(cbPool(lv), 10, 'dik')).map(cbItem), i: 0 };
+    S.screen = 'cbq'; render();
+  }
+  XS.dik = function () {
+    var rows = LEVELS.map(function (l) {
+      var p = cbPool(l.id), seen = 0, ok = 0;
+      p.forEach(function (it) { var s = stats['dik:' + it.key]; if (s) { seen++; if (streak(s) > 0) ok++; } });
+      return '<button class="lv nav" data-diklv="' + l.id + '"><span class="code">' + l.id + '</span><span class="nm">' + l.name + '<small>' + p.length + ' cümle</small></span>' +
+        '<span class="meta"><b>' + (seen ? ok + ' doğru' : 'Henüz yok') + '</b><i>' + seen + '/' + p.length + ' görüldü</i></span></button>';
+    }).join('');
+    app.innerHTML = '<div class="home">' +
+      '<div><div class="toprow">' + backBtn('lis', 'Dinleme') + '</div><h1 class="title">Dikte</h1>' +
+      '<p class="seen">Cümleyi dinle, duyduğunu yaz. İstediğin kadar tekrar dinleyebilir, yavaşlatabilirsin. Her turda 10 cümle.</p></div>' +
+      tipHTML('dik', 'Büyük harf ve noktalama önemli değil; küçük bir yazım hatası doğru sayılır. Takıldığında İpucu her kelimenin ilk harfini gösterir.') +
+      '<section><div class="levels">' + rows + '</div></section></div>';
+  };
+  XBACK.dik = 'lis';
+
+
+  // ---------- v83: yazı boyutu, günlük hatırlatma ----------
+  var FS = load('kelime-fs', 'm'); if (['s', 'm', 'l'].indexOf(FS) < 0) FS = 'm';
+  function fsApply() { try { if (FS === 'm') document.documentElement.removeAttribute('data-fs'); else document.documentElement.setAttribute('data-fs', FS); } catch (e) {} }
+  fsApply();
+  var REM = load('kelime-remind', { on: false });
+  if (!REM || typeof REM !== 'object') REM = { on: false };
+  function remSupported() {
+    try { return 'serviceWorker' in navigator && 'Notification' in window && typeof ServiceWorkerRegistration !== 'undefined' && 'periodicSync' in ServiceWorkerRegistration.prototype; } catch (e) { return false; }
+  }
+  function remDay() { var d = new Date(); return d.getFullYear() + '-' + (d.getMonth() + 1) + '-' + d.getDate(); }
+  var remLast = null;
+  function remDayOf(t) { var d = new Date(t); return d.getFullYear() + '-' + (d.getMonth() + 1) + '-' + d.getDate(); }
+  function remMeta(day) {
+    if (!REM.on || !window.caches || day === remLast) return;
+    remLast = day;
+    try { caches.open('kelime-meta').then(function (c) { return c.put('./__meta', new Response(JSON.stringify({ on: true, day: day }))); }).catch(function () {}); } catch (e) {}
+  }
+  function remToday() { var t = remDay(); return Object.keys(stats).some(function (k) { return stats[k] && stats[k].t && remDayOf(stats[k].t) === t; }) ? t : ''; }
+  function remindHTML() {
+    if (!remSupported()) return '';
+    return '<section><h2 class="label">Günlük hatırlatma</h2><div class="dirs" role="radiogroup" aria-label="Günlük hatırlatma">' +
+      '<button class="cnt" role="radio" aria-checked="' + !!REM.on + '" data-rem="1">Açık</button><button class="cnt" role="radio" aria-checked="' + !REM.on + '" data-rem="0">Kapalı</button></div>' +
+      '<p class="hint2">' + (REM.msg ? esc(REM.msg) : 'O gün hiç çalışmadıysan gün içinde bir kez hatırlatır. Saati telefon belirler, biraz gecikebilir.') + '</p></section>';
+  }
+  function remSet(on) {
+    REM.msg = '';
+    if (!on) {
+      REM.on = false; save('kelime-remind', REM);
+      try { navigator.serviceWorker.ready.then(function (r) { return r.periodicSync.unregister('kelime-hatir'); }).catch(function () {}); } catch (e) {}
+      try { caches.open('kelime-meta').then(function (c) { return c.put('./__meta', new Response(JSON.stringify({ on: false }))); }); } catch (e) {}
+      render(); return;
+    }
+    var fail = function (m) { REM.on = false; REM.msg = m; save('kelime-remind', REM); render(); };
+    Promise.resolve(Notification.permission === 'granted' ? 'granted' : Notification.requestPermission()).then(function (p) {
+      if (p !== 'granted') { fail('Bildirim izni verilmedi. Telefonun ayarlarından Word Deck için bildirimlere izin verebilirsin.'); return; }
+      var to = new Promise(function (_, rej) { setTimeout(function () { rej(new Error('t')); }, 5000); });
+      return Promise.race([navigator.serviceWorker.ready, to]).then(function (r) { return r.periodicSync.register('kelime-hatir', { minInterval: 6 * 3600 * 1000 }); }).then(function () {
+        REM.on = true; save('kelime-remind', REM); remLast = null; remMeta(remToday()); render();
+      });
+    }).catch(function () { fail('Bu telefon arka planda hatırlatmaya izin vermiyor.'); });
+  }
+  var _record83 = record;
+  record = function (it, ok, style) { _record83(it, ok, style); remMeta(remDay()); };
+
+
+  // ---------- v84: açılır kapanır seviyeler, seviye testi sonuç sekmeleri ----------
+  var ACC = load('kelime-acc', {}); if (!ACC || typeof ACC !== 'object') ACC = {};
+  function myLv() { var p = placeSaved(); return p ? (p.beg ? 'A1' : p.lv) : 'A1'; }
+  function accGroups(key, list, lvOf, rowsFn, doneFn, noun, verb) {
+    var mine = myLv();
+    return PLACE_LV.map(function (lv) {
+      var gl = list.filter(function (x) { return lvOf(x) === lv; });
+      if (!gl.length) return '';
+      var k = key + '-' + lv, open = ACC[k] != null ? !!ACC[k] : lv === mine, dn = gl.filter(doneFn).length;
+      return '<div class="acc' + (open ? ' open' : '') + '"><button class="acch" data-acc="' + k + '" aria-expanded="' + open + '">' +
+        '<span class="lvb">' + lv + '</span><span class="t"><b>' + gl.length + ' ' + noun + '</b><small>' + (dn ? (dn === gl.length ? 'Hepsini ' + verb + ' ✓' : dn + ' tanesini ' + verb) : 'Henüz başlamadın') + '</small></span>' +
+        '<span class="ch" aria-hidden="true">›</span></button>' + (open ? '<div class="accb levels">' + rowsFn(gl) + '</div>' : '') + '</div>';
+    }).join('');
+  }
+  S.ptab = null;
+  LABEL.placefix = 'Seviye testindeki yanlışların';
+  function placeTabsHTML() {
+    var c = { ok: 0, bad: 0, skip: 0 };
+    S.qs.forEach(function (q) { var k = kindOf(q); if (c[k] != null) c[k]++; });
+    var tab = S.ptab || (c.bad ? 'bad' : c.skip ? 'skip' : 'ok');
+    var st = function (k, l) { return '<button class="stat ' + k + '" data-ptab="' + k + '" aria-pressed="' + (tab === k) + '"><b>' + c[k] + '</b><span>' + l + '</span></button>'; };
+    var items = S.qs.filter(function (q) { return kindOf(q) === tab; });
+    return '<section><h2 class="label">Cevapların</h2><div class="stats">' + st('ok', 'Doğru') + st('bad', 'Yanlış') + st('skip', 'Boş') + '</div>' +
+      (c.bad + c.skip ? '<button class="primary wide" id="plfix">Yanlış ve boşları çalış (' + (c.bad + c.skip) + ')</button>' : '') +
+      '<ul class="list">' + (items.length ? items.map(function (q) { return entryHTML(q, tab); }).join('')
+        : '<li class="empty">' + (tab === 'bad' ? 'Hiç yanlışın yok.' : tab === 'skip' ? 'Hiç boş bırakmadın.' : 'Doğru cevap yok.') + '</li>') + '</ul></section>';
+  }
 
   // ---------- olaylar ----------
   app.addEventListener('click', function (e) {

@@ -1439,6 +1439,89 @@ He spoke ___ about his plans.|openly|open,opening,openness|Planlarından açık�
 The ___ of the new library is next week.|opening|open,openly,openness|Yeni kütüphanenin açılışı gelecek hafta.|İsim: opening (açılış)
 I need some ___ to think.|silence|silent,silently,silencer|Düşünmek için biraz sessizliğe ihtiyacım var.|İsim: silence (sessizlik)
 They walked ___ out of the room.|silently|silent,silence,silencer|Odadan sessizce çıktılar.|Zarf: silently
+Japan is a highly ___ country.|developed|develop,development,developer|Japonya çok gelişmiş bir ülkedir.|Sıfat: developed (gelişmiş)
+There has been a big ___ in your English.|improvement|improve,improved,improving|İngilizcende büyük bir gelişme oldu.|İsim: improvement (gelişme)
+You need to ___ your pronunciation.|improve|improvement,improved,improving|Telaffuzunu geliştirmen gerekiyor.|Fiil: improve (geliştirmek)
+Many people are looking for ___ in this city.|employment|employ,employer,employee|Bu şehirde birçok kişi iş arıyor.|İsim: employment (istihdam, iş)
+The company ___ about 500 people.|employs|employment,employer,employee|Şirket yaklaşık 500 kişi çalıştırıyor.|Fiil: employ (çalıştırmak)
+Good ___ is the key to a strong relationship.|communication|communicate,communicative,communicator|İyi iletişim güçlü bir ilişkinin anahtarıdır.|İsim: communication (iletişim)
+Babies ___ by crying.|communicate|communication,communicative,communicator|Bebekler ağlayarak iletişim kurar.|Fiil: communicate (iletişim kurmak)
+She is a very ___ artist.|creative|create,creation,creativity|Çok yaratıcı bir sanatçı.|Sıfat: creative (yaratıcı)
+Art needs ___.|creativity|create,creative,creatively|Sanat yaratıcılık ister.|İsim: creativity (yaratıcılık)
+Wear sunglasses to ___ your eyes.|protect|protection,protective,protector|Gözlerini korumak için güneş gözlüğü tak.|Fiil: protect (korumak)
+Mothers are very ___ of their children.|protective|protect,protection,protector|Anneler çocuklarına karşı çok korumacıdır.|Sıfat: protective (korumacı)
+Is it ___ to finish by Friday?|possible|possibly,possibility,impossibly|Cuma'ya kadar bitirmek mümkün mü?|Sıfat: possible (mümkün)
+There is a ___ of rain tomorrow.|possibility|possible,possibly,impossible|Yarın yağmur ihtimali var.|İsim: possibility (olasılık)
+Who is ___ for this mess?|responsible|responsibility,responsibly,irresponsibly|Bu dağınıklıktan kim sorumlu?|Sıfat: responsible for (sorumlu)
+Looking after a pet is a big ___.|responsibility|responsible,responsibly,irresponsible|Evcil hayvana bakmak büyük bir sorumluluktur.|İsim: responsibility (sorumluluk)
+She wants to be ___ and live alone.|independent|independence,independently,dependence|Bağımsız olup tek başına yaşamak istiyor.|Sıfat: independent (bağımsız)
+The country gained its ___ in 1960.|independence|independent,independently,depend|Ülke 1960'ta bağımsızlığını kazandı.|İsim: independence (bağımsızlık)
+Children are full of ___.|energy|energetic,energize,energetically|Çocuklar enerji doludur.|İsim: energy (enerji)
+My grandmother is very ___ for her age.|energetic|energy,energize,energetically|Büyükannem yaşına göre çok enerjik.|Sıfat: energetic (enerjik)
+The ___ is growing slowly this year.|economy|economic,economical,economically|Ekonomi bu yıl yavaş büyüyor.|İsim: economy (ekonomi)
+The country has serious ___ problems.|economic|economically,economist,economize|Ülkenin ciddi ekonomik sorunları var.|Sıfat: economic (ekonomiyle ilgili)
+This small car is very ___; it uses little fuel.|economical|economy,economically,economist|Bu küçük araba çok ekonomik, az yakıt harcıyor.|Sıfat: economical (az tüketen, tutumlu)
+We should live in harmony with ___.|nature|natural,naturally,naturalist|Doğayla uyum içinde yaşamalıyız.|İsim: nature (doğa)
+It's ___ to feel nervous before an exam.|natural|nature,naturally,naturalness|Sınavdan önce gergin hissetmek doğaldır.|Sıfat: natural (doğal)
+These shoes are really ___.|comfortable|comfort,comfortably,uncomfortably|Bu ayakkabılar gerçekten rahat.|Sıfat: comfortable (rahat)
+Bright colours ___ insects to flowers.|attract|attraction,attractive,attractively|Parlak renkler böcekleri çiçeklere çeker.|Fiil: attract (çekmek)
+The museum is the city's main tourist ___.|attraction|attract,attractive,attractively|Müze şehrin en önemli turistik mekânıdır.|İsim: attraction (ilgi çeken yer)
+Can you ___ the man you saw?|describe|description,descriptive,descriptively|Gördüğün adamı tarif edebilir misin?|Fiil: describe (tarif etmek)
+The police gave a ___ of the thief.|description|describe,descriptive,described|Polis hırsızın eşkâlini verdi.|İsim: description (tarif, eşkâl)
+It was a very ___ film; everyone cried.|emotional|emotion,emotionally,emote|Çok duygusal bir filmdi, herkes ağladı.|Sıfat: emotional (duygusal)
+She spoke ___ about her childhood.|emotionally|emotion,emotional,emote|Çocukluğunu duygusal bir şekilde anlattı.|Zarf: emotionally
+Everyone wants ___ of speech.|freedom|free,freely,freer|Herkes ifade özgürlüğü ister.|İsim: freedom (özgürlük)
+You can always ___ on me.|rely|reliable,reliability,reliably|Bana her zaman güvenebilirsin.|Fiil: rely on (güvenmek)
+I need a ___ car for long trips.|reliable|rely,reliability,reliably|Uzun yolculuklar için güvenilir bir arabaya ihtiyacım var.|Sıfat: reliable (güvenilir)
+She decided to ___ for the job.|apply|application,applicant,applicable|İşe başvurmaya karar verdi.|Fiil: apply (başvurmak)
+There were 200 ___ for one job.|applicants|application,apply,applicable|Tek bir iş için 200 aday vardı.|İsim (kişi, çoğul): applicants (başvuranlar)
+Which do you ___, tea or coffee?|prefer|preference,preferable,preferably|Hangisini tercih edersin, çay mı kahve mi?|Fiil: prefer (tercih etmek)
+Call me tomorrow, ___ before noon.|preferably|prefer,preference,preferable|Yarın beni ara, tercihen öğleden önce.|Zarf: preferably (tercihen)
+Winning the prize was a great ___.|achievement|achieve,achievable,achieved|Ödülü kazanmak büyük bir başarıydı.|İsim: achievement (başarı)
+The children ___ very well at the party.|behaved|behaviour,behavioural,behaviourally|Çocuklar partide çok uslu durdu.|Fiil (geçmiş): behaved
+His ___ in class is getting worse.|behaviour|behave,behaved,behavioural|Sınıftaki davranışı kötüleşiyor.|İsim: behaviour (davranış)
+We finally reached an ___.|agreement|agree,agreeable,agreed|Sonunda bir anlaşmaya vardık.|İsim: agreement (anlaşma)
+The weather forecast was very ___.|accurate|accuracy,accurately,inaccuracy|Hava tahmini çok isabetliydi.|Sıfat: accurate (doğru, isabetli)
+This medicine is very ___ against headaches.|effective|effect,effectively,effectiveness|Bu ilaç baş ağrısına karşı çok etkili.|Sıfat: effective (etkili)
+The new law had a big ___ on prices.|effect|effective,effectively,effectiveness|Yeni yasanın fiyatlar üzerinde büyük etkisi oldu.|İsim: effect (etki)
+We need a ___ to this problem.|solution|solve,solvable,solved|Bu soruna bir çözüm lazım.|İsim: solution (çözüm)
+Nobody could ___ the puzzle.|solve|solution,solvable,solved|Kimse bulmacayı çözemedi.|Fiil: solve (çözmek)
+This word is Arabic in ___.|origin|original,originally,originate|Bu kelime Arapça kökenlidir.|İsim: origin (köken)
+___, he wanted to be a doctor.|originally|original,origin,originate|Başlangıçta doktor olmak istiyordu.|Zarf: originally (başlangıçta)
+Use your ___!|imagination|imagine,imaginative,imaginary|Hayal gücünü kullan!|İsim: imagination (hayal gücü)
+Dragons are ___ animals.|imaginary|imagine,imagination,imaginatively|Ejderhalar hayalî hayvanlardır.|Sıfat: imaginary (hayalî, gerçek olmayan)
+Cats are very ___ animals.|curious|curiosity,curiously,incuriously|Kediler çok meraklı hayvanlardır.|Sıfat: curious (meraklı)
+He opened the box out of ___.|curiosity|curious,curiously,incurious|Kutuyu meraktan açtı.|İsim: curiosity (merak)
+Thank you, you are very ___.|generous|generosity,generously,ungenerously|Teşekkürler, çok cömertsin.|Sıfat: generous (cömert)
+Can you ___ this text for children?|simplify|simple,simply,simplicity|Bu metni çocuklar için basitleştirebilir misin?|Fiil: simplify (basitleştirmek)
+The ___ of the design makes it beautiful.|simplicity|simple,simply,simplify|Tasarımın sadeliği onu güzel yapıyor.|İsim: simplicity (sadelik)
+Can you ___ this dress a little?|shorten|short,shortly,shortage|Bu elbiseyi biraz kısaltabilir misin?|Fiil: shorten (kısaltmak)
+There is a ___ of water in summer.|shortage|short,shorten,shortly|Yazın su kıtlığı oluyor.|İsim: shortage (kıtlık)
+Do you have any ___ of that?|proof|prove,proven,provable|Bunun bir kanıtı var mı?|İsim: proof (kanıt)
+Can you ___ that you were at home?|prove|proof,proven,provable|Evde olduğunu kanıtlayabilir misin?|Fiil: prove (kanıtlamak)
+You have no ___; you must go.|choice|choose,chosen,choosy|Seçeneğin yok, gitmek zorundasın.|İsim: choice (seçenek)
+Her ___ was a shock to everyone.|death|die,dead,deadly|Ölümü herkes için şok oldu.|İsim: death (ölüm)
+Their goldfish was ___ in the morning.|dead|die,death,died|Japon balıkları sabah ölmüştü.|Sıfat: dead (ölü)
+It is hard to change people's ___.|beliefs|believe,believable,believed|İnsanların inançlarını değiştirmek zor.|İsim (çoğul): beliefs (inançlar)
+Let me give you some ___.|advice|advise,advisor,advisable|Sana bir tavsiye vereyim.|İsim: advice (tavsiye)
+I ___ you to see a doctor.|advise|advice,advisor,advisable|Bir doktora görünmeni tavsiye ederim.|Fiil: advise (tavsiye etmek)
+He was ___ from school yesterday.|absent|absence,absently,absentee|Dün okula gelmedi.|Sıfat: absent (gelmemiş, yok)
+She has the ___ to become a great singer.|ability|able,ably,enable|Harika bir şarkıcı olma yeteneği var.|İsim: ability (yetenek)
+The internet ___ us to work from home.|enables|ability,able,ably|İnternet evden çalışmamızı sağlıyor.|Fiil: enable (olanak sağlamak)
+She is a very ___ speaker.|persuasive|persuade,persuasion,persuasively|Çok ikna edici bir konuşmacı.|Sıfat: persuasive (ikna edici)
+I'm ___ about my exam results.|anxious|anxiety,anxiously,anxiousness|Sınav sonuçlarım konusunda endişeliyim.|Sıfat: anxious (endişeli)
+Exercise helps reduce ___ and stress.|anxiety|anxious,anxiously,unanxious|Egzersiz kaygıyı ve stresi azaltmaya yardım eder.|İsim: anxiety (kaygı)
+We ___ prices before buying.|compare|comparison,comparative,comparatively|Almadan önce fiyatları karşılaştırırız.|Fiil: compare (karşılaştırmak)
+There is no ___ between the two hotels.|comparison|compare,comparative,comparable|İki otel arasında kıyas bile olmaz.|İsim: comparison (karşılaştırma)
+She ___ the room quietly.|entered|entrance,entry,entrant|Odaya sessizce girdi.|Fiil (geçmiş): entered
+The ___ to the museum is free.|entrance|enter,entered,entering|Müzeye giriş ücretsiz.|İsim: entrance (giriş)
+His ___ to help surprised us.|refusal|refuse,refused,refuses|Yardım etmeyi reddetmesi bizi şaşırttı.|İsim: refusal (ret)
+We will never forget your ___ to our family.|kindness|kind,kindly,unkind|Ailemize gösterdiğin iyiliği asla unutmayacağız.|İsim: kindness (nezaket)
+I ___ apologize for the delay.|sincerely|sincere,sincerity,insincere|Gecikme için içtenlikle özür dilerim.|Zarf: sincerely (içtenlikle)
+I'm not ___ with my exam results.|satisfied|satisfy,satisfaction,satisfying|Sınav sonuçlarımdan memnun değilim.|-ed sıfatı: satisfied (memnun)
+Customer ___ is our top priority.|satisfaction|satisfy,satisfied,satisfying|Müşteri memnuniyeti en büyük önceliğimiz.|İsim: satisfaction (memnuniyet)
+She has a strong ___ for music.|passion|passionate,passionately,impassioned|Müziğe karşı güçlü bir tutkusu var.|İsim: passion (tutku)
+He is ___ about football.|passionate|passion,passionately,passions|Futbola tutkuyla bağlı.|Sıfat: passionate (tutkulu)
 `,
 coll: `
 I need to ___ a decision soon.|make|do,give,say|Yakında bir karar vermem gerekiyor.|make a decision (karar vermek)
@@ -1537,6 +1620,51 @@ I'm going to ___ a party on Saturday.|throw|make,do,take|Cumartesi parti verece�
 She ___ a sigh of relief.|breathed|made,did,took|Rahat bir nefes aldı.|breathe a sigh of relief (oh be demek)
 We need to ___ an end to this war.|put|make,do,take|Bu savaşa bir son vermemiz lazım.|put an end to (son vermek)
 Please ___ your mobile phone off.|switch|close,shut,put|Lütfen cep telefonunu kapat.|switch off (düğmeyle kapatmak)
+Can I ___ a suggestion?|make|do,tell,say|Bir öneride bulunabilir miyim?|make a suggestion (öneride bulunmak)
+Please ___ an effort to arrive on time.|make|do,take,set|Lütfen zamanında gelmek için çaba göster.|make an effort (çaba göstermek)
+Don't ___ promises you can't keep.|make|do,take,tell|Tutamayacağın sözler verme.|make a promise (söz vermek)
+He ___ a crime and went to prison.|committed|made,took,gave|Bir suç işledi ve hapse girdi.|commit a crime (suç işlemek)
+We need to ___ action now.|take|make,do,give|Hemen harekete geçmeliyiz.|take action (harekete geçmek)
+I ___ part in the competition.|took|made,did,had|Yarışmaya katıldım.|take part (katılmak)
+She ___ her temper and shouted.|lost|missed,broke,dropped|Kendini kaybedip bağırdı.|lose your temper (sinirlenmek, kendini kaybetmek)
+Can you ___ an eye on my bag?|keep|hold,take,put|Çantama göz kulak olur musun?|keep an eye on (göz kulak olmak)
+I'm going to ___ a shower.|take|make,do,give|Duş alacağım.|take a shower (duş almak)
+Can you ___ me an example?|give|make,do,say|Bana bir örnek verebilir misin?|give an example (örnek vermek)
+Don't ___ your time on that game.|waste|miss,break,drop|O oyunla vaktini boşa harcama.|waste time (zaman kaybetmek)
+He ___ the law and was arrested.|broke|cut,hit,crossed|Yasayı çiğnedi ve tutuklandı.|break the law (yasayı çiğnemek)
+We ___ a lot of fun at the beach.|had|made,did,took|Plajda çok eğlendik.|have fun (eğlenmek)
+She ___ birth to twins.|gave|made,had,took|İkiz doğurdu.|give birth (doğum yapmak)
+Can you ___ the dishes tonight?|do|make,take,have|Bu akşam bulaşıkları yıkar mısın?|do the dishes (bulaşık yıkamak)
+He ___ an apology for being late.|made|did,said,told|Geç kaldığı için özür diledi.|make an apology (özür dilemek)
+She ___ a complaint about the noise.|made|did,said,took|Gürültüden şikâyet etti.|make a complaint (şikâyette bulunmak)
+I ___ the impression that he was lying.|got|made,did,took|Yalan söylediği izlenimine kapıldım.|get the impression (izlenimine kapılmak)
+He ___ a good impression at the interview.|made|did,got,took|Mülakatta iyi bir izlenim bıraktı.|make an impression (izlenim bırakmak)
+We ___ a meeting every Monday.|have|make,give,put|Her pazartesi toplantı yaparız.|have a meeting (toplantı yapmak)
+She ___ a lot of progress this year.|made|did,took,got|Bu yıl çok ilerleme kaydetti.|make progress (ilerleme kaydetmek)
+I ___ my mind; I'll stay at home.|changed|made,turned,moved|Fikrimi değiştirdim, evde kalacağım.|change your mind (fikrini değiştirmek)
+Can you ___ me a lift to the station?|give|make,do,take|Beni istasyona bırakabilir misin?|give someone a lift (arabayla bırakmak)
+Don't ___ a fuss! It's only a small cut.|make|do,take,give|Abartma! Küçük bir kesik sadece.|make a fuss (yaygara koparmak)
+He ___ a fortune in the oil business.|made|did,took,gave|Petrol işinde servet kazandı.|make a fortune (servet kazanmak)
+She ___ a goal in the last minute.|scored|made,did,took|Son dakikada gol attı.|score a goal (gol atmak)
+Can you ___ the phone, please?|answer|reply,respond,speak|Telefona bakar mısın lütfen?|answer the phone (telefona bakmak)
+I always ___ the alarm for 7 o'clock.|set|make,do,take|Alarmı hep saat 7'ye kurarım.|set the alarm (alarm kurmak)
+He ___ an important role in the project.|played|made,did,gave|Projede önemli bir rol oynadı.|play a role (rol oynamak)
+Please ___ your seatbelt.|fasten|tie,close,lock|Lütfen emniyet kemerinizi bağlayın.|fasten your seatbelt (kemer bağlamak)
+The baby ___ his first steps yesterday.|took|made,did,gave|Bebek dün ilk adımlarını attı.|take a step (adım atmak)
+Did you ___ a good night's sleep?|get|make,do,take|İyi bir gece uykusu çekebildin mi?|get a good night's sleep (iyi uyumak)
+He ___ a lie to his parents.|told|said,spoke,made|Ailesine yalan söyledi.|tell a lie (yalan söylemek)
+The company ___ a profit this year.|made|did,took,won|Şirket bu yıl kâr etti.|make a profit (kâr etmek)
+You must ___ the rules of the game.|follow|go,walk,do|Oyunun kurallarına uymalısın.|follow the rules (kurallara uymak)
+Don't ___ the lights on when you go out.|leave|let,stay,hold|Dışarı çıkarken ışıkları açık bırakma.|leave something on (açık bırakmak)
+I'll ___ you a message when I arrive.|send|throw,make,do|Varınca sana mesaj atarım.|send a message (mesaj göndermek)
+She ___ a lot of weight after the illness.|lost|missed,left,threw|Hastalıktan sonra çok kilo verdi.|lose weight (kilo vermek)
+He ___ weight during the holiday.|put on|made on,got on,set on|Tatilde kilo aldı.|put on weight (kilo almak)
+Ayşe is my ___ friend; I tell her everything.|close|near,tight,deep|Ayşe yakın arkadaşım, ona her şeyi anlatırım.|close friend (yakın arkadaş)
+There was ___ snow last night.|heavy|strong,big,hard|Dün gece yoğun kar yağdı.|heavy snow (yoğun kar)
+The shop was busy; there was a ___ queue.|long|tall,high,wide|Dükkân kalabalıktı, uzun bir kuyruk vardı.|long queue (uzun kuyruk)
+This information is ___ secret.|top|high,upper,head|Bu bilgi çok gizli.|top secret (çok gizli)
+He's a ___ driver; he has never had an accident.|safe|secure,sure,saved|Dikkatli bir şoför, hiç kaza yapmadı.|safe driver (güvenli sürücü)
+It was ___ luck that we met.|pure|clean,full,clear|Karşılaşmamız tamamen şanstı.|pure luck (tamamen şans)
 `,
 gram: {"tense": "She ___ to work by bus every day.|goes|go,going,has gone|Her gün işe otobüsle gider.|Geniş zaman (alışkanlık, her gün): he/she/it ile fiile -s eklenir\nWater ___ at 100 degrees.|boils|is boiling,boiled,has boiled|Su 100 derecede kaynar.|Geniş zaman (genel gerçekler): boils\nLook! The baby ___.|is sleeping|sleeps,slept,has slept|Bak! Bebek uyuyor.|Şimdiki zaman (şu an oluyor): am/is/are + fiil-ing\nBe quiet, please. I ___ on the phone.|am talking|talks,is talking,are talking|Sessiz olun lütfen. Telefonda konuşuyorum.|Şimdiki zaman: am/is/are + fiil-ing\nListen! Someone ___ the piano.|is playing|plays,played,has played|Dinle! Biri piyano çalıyor.|Şimdiki zaman: is playing\nI ___ my grandmother last Sunday.|visited|visit,have visited,am visiting|Geçen pazar büyükannemi ziyaret ettim.|Geçmiş zaman (last Sunday): fiil-ed ya da düzensiz V2\nWe ___ to Antalya two years ago.|went|go,have gone,are going|İki yıl önce Antalya'ya gittik.|Geçmiş zaman (ago): went\nShe ___ her keys yesterday.|lost|loses,has lost,is losing|Dün anahtarlarını kaybetti.|Geçmiş zaman (yesterday): lost\nWhen I was a child, I ___ in a village.|lived|live,have lived,am living|Çocukken bir köyde yaşadım.|Geçmiş zaman (when I was a child): lived\nI ___ here since 2015.|have lived|live,lived,am living|2015'ten beri burada yaşıyorum.|Present perfect (since): have/has + V3\nShe ___ in this company for ten years.|has worked|works,worked,is working|On yıldır bu şirkette çalışıyor.|Present perfect (for + süre, hâlâ devam): has worked\nI ___ that film. Let's watch something else.|have already seen|already see,am already seeing,already will see|O filmi zaten gördüm. Başka bir şey izleyelim.|Present perfect (already, sonucu şimdi önemli): have seen\n___ you ever ___ sushi?|Have / eaten|Did / eat,Do / eat,Are / eating|Hiç suşi yedin mi?|Present perfect (ever, hayatında hiç): Have you ever + V3\nHe ___ his homework yet.|hasn't finished|didn't finish,doesn't finish,isn't finishing|Ödevini henüz bitirmedi.|Present perfect (yet, olumsuz): hasn't + V3\nI ___ TV when the phone rang.|was watching|watched,am watching,have watched|Telefon çaldığında televizyon izliyordum.|Geçmişte süren (when + geçmiş): was/were + fiil-ing\nThey ___ dinner at 8 o'clock last night.|were having|have,are having,have had|Dün akşam saat 8'de akşam yemeği yiyorlardı.|Geçmişte süren (belli bir anda devam eden): were having\nWhile she ___, she cut her finger.|was cooking|is cooking,cooks,has cooked|Yemek yaparken parmağını kesti.|Geçmişte süren (while): was cooking\nIt ___ when we left the house.|was raining|is raining,rains,has rained|Evden çıktığımızda yağmur yağıyordu.|Geçmişte süren: was raining\nI've decided. I ___ buy a new car next month.|am going to|will be,go to,am buying to|Karar verdim. Gelecek ay yeni bir araba alacağım.|Gelecek (önceden verilmiş karar): am going to\nThe phone is ringing. I ___ answer it.|will|am going to be,answer,am answering to|Telefon çalıyor. Ben açarım.|Gelecek (o an verilen karar): will\nI think it ___ cold tomorrow.|will be|is,was,has been|Bence yarın hava soğuk olacak.|Gelecek (tahmin, I think): will be\nMy train ___ at 7:15 tomorrow morning.|leaves|left,has left,was leaving|Trenim yarın sabah 7:15'te kalkıyor.|Geniş zaman (tarifeli olaylar, yarın bile olsa): leaves\nHe usually ___ coffee, but today he ___ tea.|drinks / is drinking|is drinking / drinks,drank / drinks,drinks / drank|Genelde kahve içer ama bugün çay içiyor.|usually → geniş zaman; today (şu an) → şimdiki zaman\nI ___ him since we were at school.|have known|know,knew,am knowing|Onu okuldan beri tanıyorum.|know gibi durum fiilleri -ing almaz; since → have known\nI ___ a great book at the moment.|am reading|read,have read,was reading|Şu sıralar harika bir kitap okuyorum.|Şimdiki zaman (at the moment, bu sıralar): am reading\nShakespeare ___ many plays.|wrote|has written,writes,was writing|Shakespeare birçok oyun yazdı.|Ölmüş kişinin bitmiş işi: geçmiş zaman (wrote)\nI can't open the door. I ___ my key.|have lost|lose,am losing,was losing|Kapıyı açamıyorum. Anahtarımı kaybettim.|Present perfect (sonucu şimdi görülüyor): have lost\nWhat ___ you ___ yesterday evening?|did / do|have / done,do / do,are / doing|Dün akşam ne yaptın?|Geçmiş zaman sorusu (yesterday): did + fiil\nHow long ___ you ___ English?|have / studied|is / studying,are / studied,does / study|Ne zamandır İngilizce çalışıyorsun?|How long (hâlâ devam): have you studied\nShe ___ to London three times.|has been|goes,is going,was going|Londra'ya üç kez gitti.|Present perfect (kaç kez, zaman belirsiz): has been\nWe ___ in the garden when it started to snow.|were sitting|are sitting,have sat,sit|Kar yağmaya başladığında bahçede oturuyorduk.|Geçmişte süren: were sitting\nThe sun ___ in the east.|rises|is rising,rose,has risen|Güneş doğudan doğar.|Geniş zaman (genel gerçek): rises\nHurry up! The film ___ in five minutes.|starts|started,has started,was starting|Acele et! Film beş dakika sonra başlıyor.|Tarifeli olay: geniş zaman (starts)\nI ___ a terrible headache this morning, but now I'm fine.|had|have,have had,am having|Bu sabah korkunç bir baş ağrım vardı ama şimdi iyiyim.|Bitmiş bir zaman dilimi (bu sabah, artık bitti): had\n\"Where's Tom?\" \"He ___ to the shop. He'll be back soon.\"|has gone|goes,was going,has been|\"Tom nerede?\" \"Markete gitti. Birazdan döner.\"|has gone: gitti ve hâlâ orada\nPrices ___ every year.|go up|is going up,goes up,has gone up|Fiyatlar her yıl artar.|Geniş zaman (her yıl): go up\nThey ___ married in 2010.|got|get,have got,are getting|2010'da evlendiler.|Geçmiş zaman (yıl belli): got married\nI'm tired because I ___ all day.|have been working|work,will work,had worked|Bütün gün çalıştığım için yorgunum.|Present perfect continuous (az önce biten süreç, etkisi şimdi): have been working\nBy the time we arrived, the film ___.|had started|has started,starts,is starting|Biz vardığımızda film başlamıştı.|Past perfect (geçmişteki bir olaydan önce): had + V3", "art": "I have ___ brother and two sisters.|a|an,the,–|Bir erkek kardeşim ve iki kız kardeşim var.|İlk kez söylenen tekil şey: a (ünsüzle başlayan kelimeden önce)\nShe eats ___ apple every morning.|an|a,the,–|Her sabah bir elma yer.|Ünlü sesle başlayan kelimeden önce: an\nHe is ___ engineer.|an|a,the,–|O bir mühendis.|Meslekler tekilse a/an alır; engineer ünlü sesle başlar: an\nWait for me. I'll be back in ___ hour.|an|a,the,–|Bekle beni. Bir saate dönerim.|hour 'h' okunmaz, ünlü sesle başlar: an hour\nShe goes to ___ university in Ankara.|a|an,the,–|Ankara'da bir üniversiteye gidiyor.|university \"yu\" sesiyle başlar (ünsüz ses): a university\nI bought a shirt and a jacket. ___ shirt was cheap.|The|A,An,–|Bir gömlek ve bir ceket aldım. Gömlek ucuzdu.|Daha önce bahsedilen şey: the\n___ sun is very hot today.|The|A,An,–|Güneş bugün çok sıcak.|Tek olan şeyler: the sun, the moon, the sky\nCan you close ___ door, please?|the|a,an,–|Kapıyı kapatır mısın lütfen?|İkimizin de bildiği belirli şey: the door\nI love ___ music.|–|a,an,the|Müziği severim.|Genel olarak sayılamayan isim: artikel yok\n___ dogs are loyal animals.|–|A,An,The|Köpekler sadık hayvanlardır.|Genel olarak çoğul isim: artikel yok\nShe plays ___ piano very well.|the|a,an,–|Çok iyi piyano çalar.|Çalgı çalmak: play the piano\nWe play ___ football on Saturdays.|–|a,an,the|Cumartesileri futbol oynarız.|Sporlarda artikel yok: play football\nMount Everest is ___ highest mountain in the world.|the|a,an,–|Everest dünyanın en yüksek dağıdır.|En üstünlük (-est, most) önünde: the\nI usually go to ___ bed at eleven.|–|a,an,the|Genelde on birde yatarım.|Kalıp: go to bed (artikel yok)\nThey live in ___ United States.|the|a,an,–|Amerika Birleşik Devletleri'nde yaşıyorlar.|States, Kingdom gibi çoğul/birleşik ülke adları: the\nShe was born in ___ Turkey.|–|a,an,the|Türkiye'de doğdu.|Çoğu ülke adı artikel almaz\nWhat ___ beautiful day!|a|an,the,–|Ne güzel bir gün!|What + a/an + sıfat + tekil isim\nThe Nile is ___ longest river in Africa.|the|a,an,–|Nil Afrika'nın en uzun nehridir.|En üstünlük: the longest\nHe has ___ umbrella in his bag.|an|a,the,–|Çantasında bir şemsiye var.|umbrella ünlü sesle başlar: an\nIt's ___ honour to meet you.|an|a,the,–|Sizinle tanışmak bir onur.|honour 'h' okunmaz: an honour\nI saw ___ interesting film last night.|an|a,the,–|Dün gece ilginç bir film izledim.|Sıfat ünlüyle başlıyorsa: an interesting\nShe is ___ best student in the class.|the|a,an,–|Sınıfın en iyi öğrencisi.|best (en iyi) önünde: the\nWe had ___ lunch at a small café.|–|a,an,the|Küçük bir kafede öğle yemeği yedik.|Öğün adları genelde artikel almaz: have lunch\nCan you play ___ guitar?|the|a,an,–|Gitar çalabilir misin?|Çalgılar: play the guitar\nI'll meet you at ___ station.|the|a,an,–|Seninle istasyonda buluşurum.|İkimizin de bildiği istasyon: the station\n___ life is short.|–|A,An,The|Hayat kısa.|Genel anlamda soyut isim: artikel yok\nShe speaks ___ English and French.|–|a,an,the|İngilizce ve Fransızca konuşuyor.|Dil adları artikel almaz\nThere's ___ cat in the garden.|a|an,the,–|Bahçede bir kedi var.|There is + a/an + tekil isim\nHe works as ___ waiter.|a|an,the,–|Garson olarak çalışıyor.|work as + a/an + meslek", "comp": "My brother is ___ than me.|taller|more tall,tallest,the taller|Ağabeyim benden daha uzun.|Tek heceli sıfat + -er + than: taller than\nThis box is ___ than that one.|heavier|more heavy,heavyer,heaviest|Bu kutu ötekinden daha ağır.|Sonu ünsüz + y olan sıfat: y → ier (heavier)\nToday is ___ than yesterday.|hotter|more hot,hoter,hottest|Bugün dünden daha sıcak.|Tek heceli, ünlü + ünsüzle biterse son harf çiftlenir: hotter\nThis question is ___ than the first one.|more difficult|difficulter,most difficult,the difficult|Bu soru ilkinden daha zor.|Uzun sıfatlarda: more + sıfat (more difficult)\nGold is ___ than silver.|more expensive|expensiver,most expensive,expensivest|Altın gümüşten daha pahalı.|Uzun sıfat: more expensive than\nYour car is ___ than mine.|better|gooder,more good,best|Senin araban benimkinden daha iyi.|Düzensiz: good → better → best\nThe weather today is ___ than last week.|worse|badder,more bad,worst|Bugün hava geçen haftadan daha kötü.|Düzensiz: bad → worse → worst\nEverest is the ___ mountain in the world.|highest|higher,most high,highiest|Everest dünyanın en yüksek dağı.|En üstünlük: the + sıfat-est\nThis is the ___ film I have ever seen.|most boring|boringest,more boring,boringer|Bu şimdiye kadar izlediğim en sıkıcı film.|Uzun sıfat en üstünlük: the most + sıfat\nShe is the ___ student in our class.|best|goodest,better,most good|Sınıfımızın en iyi öğrencisi.|good → better → best\nIt was the ___ day of my life.|worst|baddest,worse,most bad|Hayatımın en kötü günüydü.|bad → worse → worst\nWho is the ___ person in your family?|oldest|older,most old,olderest|Ailendeki en yaşlı kişi kim?|En üstünlük: the oldest\nRussia is ___ than Turkey.|bigger|biger,more big,biggest|Rusya Türkiye'den daha büyük.|big → bigger (son harf çiftlenir)\nA plane is ___ than a train.|faster|more fast,fastest,the faster|Uçak trenden daha hızlı.|Kısa sıfat: faster than\nMy sister is ___ than me.|younger|more young,youngest,the younger|Kız kardeşim benden daha küçük.|young → younger\nThis road is ___ than the old one.|narrower|narrowest,narrowlier,the narrower|Bu yol eskisinden daha dar.|narrow → narrower\nI'm not as tall ___ my father.|as|than,like,that|Babam kadar uzun değilim.|Eşitlik kalıbı: (not) as + sıfat + as\nShe is as clever ___ her sister.|as|than,like,so|Kız kardeşi kadar zeki.|as + sıfat + as\nHe runs ___ than me.|faster|more fast,fastest,fastly|Benden daha hızlı koşar.|fast hem sıfat hem zarf: faster\nCan you speak ___, please? I can't hear you.|more loudly|loudlier,most loudly,loudliest|Daha yüksek sesle konuşabilir misin lütfen? Seni duyamıyorum.|-ly zarflarda karşılaştırma: more + zarf\nThis is ___ than I expected.|easier|more easy,easyer,easiest|Bu beklediğimden daha kolay.|easy → easier (y → ier)\nIstanbul is the ___ city in Turkey.|largest|larger,most large,largeest|İstanbul Türkiye'nin en büyük şehri.|large → largest (sonu e ise sadece -st)\nThe test was ___ than I thought.|harder|more hard,hardest,hardly|Sınav düşündüğümden daha zordu.|hard → harder (hardly = neredeyse hiç, başka kelime)\nMy house is ___ from the school than yours.|farther|farer,more far,farthest|Benim evim okula seninkinden daha uzak.|Düzensiz: far → farther/further → farthest/furthest\nThis is the ___ beautiful place I have ever visited.|most|more,very,much|Burası gördüğüm en güzel yer.|Uzun sıfat en üstünlük: the most beautiful\nThe ___ you study, the better your English will be.|more|most,much,many|Ne kadar çok çalışırsan İngilizcen o kadar iyi olur.|Kalıp: the more ..., the better ...\nThis bag is ___ cheaper than that one.|much|more,very,most|Bu çanta ötekinden çok daha ucuz.|Karşılaştırmayı güçlendirmek: much / far + -er (very kullanılmaz)", "modal": "You ___ smoke here. It's a hospital.|mustn't|don't have to,needn't,don't need|Burada sigara içmemelisin. Burası hastane.|mustn't: yasak (yapmamalısın)\nTomorrow is Sunday, so I ___ get up early.|don't have to|mustn't,can't,shouldn't|Yarın pazar, o yüzden erken kalkmak zorunda değilim.|don't have to: gerek yok (zorunlu değil); mustn't yasak demektir\nYou look tired. You ___ go to bed early.|should|must not,can't,mustn't|Yorgun görünüyorsun. Erken yatmalısın.|should: tavsiye\nI ___ swim when I was five.|could|can,must,should|Beş yaşındayken yüzebiliyordum.|Geçmişte yetenek: could\n___ I open the window? It's hot in here.|Can|Am,Should to,Does|Pencereyi açabilir miyim? Burası sıcak.|İzin istemek: Can I ...? / May I ...?\nYou ___ wear a seat belt in a car. It's the law.|have to|has to,haves to,must to|Arabada emniyet kemeri takmak zorundasın. Bu yasa.|Zorunluluk (kural, yasa): have to / must\nShe ___ work on Saturdays. Her shop is open.|has to|have to,must to,has|Cumartesileri çalışmak zorunda. Dükkânı açık.|he/she/it ile: has to\nTake an umbrella. It ___ rain later.|might|musts,should to,can to|Şemsiye al. Daha sonra yağmur yağabilir.|Olasılık (belki): might / may\nHe ___ be at home. The lights are on.|must|can't,should to,mustn't|Evde olmalı. Işıklar yanıyor.|Güçlü tahmin (eminim): must be\nThat ___ be John. He is in Paris this week.|can't|mustn't,must,should|O John olamaz. Bu hafta Paris'te.|Kesin olumsuz tahmin: can't be\nI ___ speak three languages.|can|cans,can to,am can|Üç dil konuşabilirim.|Yetenek: can + yalın fiil (to almaz, -s almaz)\nYou ___ see a doctor about that cough.|should|should to,shoulds,are should|O öksürük için doktora görünmelisin.|should + yalın fiil (to almaz)\nWe ___ to leave now or we'll miss the train.|have|must,should,can|Şimdi çıkmak zorundayız yoksa treni kaçıracağız.|have to + fiil (must'tan sonra to gelmez)\nStudents ___ use their phones during the exam.|mustn't|don't have to,needn't,haven't to|Öğrenciler sınavda telefon kullanmamalı.|Kural, yasak: mustn't\nYou ___ bring food. There will be lots at the party.|don't need to|mustn't,can't,shouldn't to|Yiyecek getirmene gerek yok. Partide çok olacak.|Gerek yok: don't need to / don't have to\n___ you help me with this box?|Could|Must,Should to,Have|Bu kutuda bana yardım edebilir misin?|Kibar rica: Could you ...?\nI ___ to go to the dentist yesterday.|had|must,have,should|Dün dişçiye gitmek zorundaydım.|must'ın geçmişi yok: had to\nIf you're hungry, you ___ have a sandwich.|can|must to,should to,have|Açsan bir sandviç yiyebilirsin.|İzin / seçenek: can\nI'm not sure, but I ___ come to the party.|may|must,am,should to|Emin değilim ama partiye gelebilirim.|Olasılık: may / might\nYou ___ have told me earlier!|should|must to,can to,have|Bana daha önce söylemeliydin!|Geçmişte yapılmayan şeye eleştiri: should have + V3", "qneg": "___ you like coffee?|Do|Does,Are,Is|Kahve sever misin?|Geniş zaman sorusu (I/you/we/they): Do\n___ she live in Izmir?|Does|Do,Is,Has|İzmir'de mi yaşıyor?|Geniş zaman sorusu (he/she/it): Does\n___ you go to the cinema last night?|Did|Do,Were,Have|Dün akşam sinemaya gittin mi?|Geçmiş zaman sorusu: Did + yalın fiil\nWhere ___ he work?|does|do,is,are|Nerede çalışıyor?|Soru kelimesi + does + he + yalın fiil\nWhat ___ you doing now?|are|do,is,does|Şu an ne yapıyorsun?|Şimdiki zaman sorusu: are you + fiil-ing\nI ___ like fish.|don't|doesn't,am not,not|Balık sevmem.|Olumsuz (I/you/we/they): don't + yalın fiil\nHe ___ eat meat. He's a vegetarian.|doesn't|don't,isn't,not|Et yemiyor. Vejetaryen.|Olumsuz (he/she/it): doesn't + yalın fiil\nShe ___ come to the party yesterday.|didn't|doesn't,wasn't,not|Dün partiye gelmedi.|Geçmiş olumsuz: didn't + yalın fiil\nThey ___ watching TV. They're reading.|aren't|don't,doesn't,isn't|Televizyon izlemiyorlar. Kitap okuyorlar.|Şimdiki zaman olumsuz: aren't + fiil-ing\nDid you ___ my message?|get|got,gets,getting|Mesajımı aldın mı?|Did'den sonra fiil yalın hâlde: get\nDoes he ___ English?|speak|speaks,spoke,speaking|İngilizce konuşuyor mu?|Does'tan sonra fiil -s almaz: speak\nShe didn't ___ the answer.|know|knew,knows,known|Cevabı bilmiyordu.|didn't + yalın fiil: know\nHow many brothers ___ you have?|do|are,have,does|Kaç erkek kardeşin var?|How many ... do you have?\n___ you ever been to Paris?|Have|Did,Are,Do|Hiç Paris'e gittin mi?|Present perfect sorusu: Have you ever been ...?\n___ he finished his homework yet?|Has|Have,Did,Is|Ödevini bitirdi mi?|he/she/it ile present perfect: Has\nI ___ seen that film yet.|haven't|didn't,don't,hasn't|O filmi henüz görmedim.|Present perfect olumsuz (I): haven't + V3\n___ there a bank near here?|Is|Are,Does,Has|Buralarda banka var mı?|Tekil: Is there ...?\n___ there any eggs in the fridge?|Are|Is,Do,Has|Buzdolabında yumurta var mı?|Çoğul: Are there any ...?\nWho ___ this cake? It's delicious.|made|did made,does make,make|Bu pastayı kim yaptı? Çok lezzetli.|Özne soran \"who\" sorusunda did kullanılmaz: Who made ...?\nWhat time ___ the shop open?|does|do,is,are|Dükkân saat kaçta açılıyor?|the shop = it: does\nYou're from Ankara, ___ you?|aren't|don't,isn't,are|Ankaralısın, değil mi?|Soru eki: olumlu cümle + aren't you?\nShe can swim, ___ she?|can't|doesn't,isn't,can|Yüzebiliyor, değil mi?|Soru eki: can → can't she?\nThey went home, ___ they?|didn't|don't,weren't,did|Eve gittiler, değil mi?|Soru eki: geçmiş zaman → didn't they?", "count": "How ___ money do you have?|much|many,lot,few|Ne kadar paran var?|Sayılamayan isim (money): How much\nHow ___ people came to the party?|many|much,lot,little|Partiye kaç kişi geldi?|Sayılabilen çoğul (people): How many\nThere isn't ___ milk in the fridge.|much|many,a few,lots|Buzdolabında fazla süt yok.|Sayılamayan + olumsuz: not much\nI don't have ___ friends here.|many|much,a little,little|Burada çok arkadaşım yok.|Sayılabilen çoğul + olumsuz: not many\nWould you like ___ tea?|some|many,a,few|Biraz çay ister misin?|İkramda (Would you like ...?) some kullanılır\nAre there ___ apples left?|any|little,much,a|Hiç elma kaldı mı?|Soru cümlesinde: any\nI didn't buy ___ bread.|any|some,many,a|Hiç ekmek almadım.|Olumsuz cümlede: any\nThere are ___ books on the table.|some|any,much,a|Masada birkaç kitap var.|Olumlu cümlede: some\nI have ___ money, so I can buy a coffee.|a little|a few,many,little of|Biraz param var, bir kahve alabilirim.|Sayılamayan + biraz (yeter): a little\nShe has ___ friends in Ankara, so she isn't lonely.|a few|a little,much,few of|Ankara'da birkaç arkadaşı var, yalnız değil.|Sayılabilen + birkaç (yeter): a few\nThere is ___ hope. The situation is very bad.|little|few,many,a few|Pek az umut var. Durum çok kötü.|little (a olmadan): çok az, neredeyse yok\n___ students passed the exam. It was very difficult.|Few|Little,Much,A little|Pek az öğrenci sınavı geçti. Çok zordu.|few (a olmadan): çok az (sayılabilen)\nI need some ___ about the hotel.|information|informations,an information,a information|Otel hakkında biraz bilgiye ihtiyacım var.|information sayılamaz: çoğul olmaz, a/an almaz\nCan you give me some ___?|advice|advices,an advice,a advice|Bana biraz tavsiye verebilir misin?|advice sayılamaz: some advice\nWe bought new ___ for the living room.|furniture|furnitures,a furniture,furnitures pieces|Oturma odası için yeni mobilya aldık.|furniture sayılamaz\nHow much ___ do you need?|luggage|luggages,suitcase,bags|Ne kadar bagaja ihtiyacın var?|luggage sayılamaz: How much luggage\nI'd like two ___ of water, please.|bottles|bottle,waters,water|İki şişe su istiyorum lütfen.|Sayılamayanı ölçü ile sayarız: two bottles of water\nThere are a lot of ___ in the park.|children|childs,child,childrens|Parkta çok çocuk var.|Düzensiz çoğul: child → children\nMy ___ hurt after the long walk.|feet|foots,foot,feets|Uzun yürüyüşten sonra ayaklarım ağrıdı.|Düzensiz çoğul: foot → feet\nThree ___ were standing at the bus stop.|women|womans,woman,womens|Otobüs durağında üç kadın bekliyordu.|Düzensiz çoğul: woman → women\nI saw two ___ in the kitchen!|mice|mouses,mouse,mices|Mutfakta iki fare gördüm!|Düzensiz çoğul: mouse → mice\nThere ___ a lot of traffic this morning.|was|were,are,have|Bu sabah çok trafik vardı.|traffic sayılamaz, tekil fiil: there was\nThe news ___ very good today.|is|are,were,have|Bugün haberler çok iyi.|news sayılamaz ve tekil fiil alır: the news is"},
 simile: `
@@ -1620,5 +1748,116 @@ go the extra mile|gereğinden fazla çaba göstermek|fazladan bir mil gitmek|Our
 when pigs fly|balık kavağa çıkınca|domuzlar uçtuğunda|He'll clean his room when pigs fly.|Odasını balık kavağa çıkınca toplar.
 add fuel to the fire|yangına körükle gitmek|ateşe yakıt eklemek|Shouting at him will only add fuel to the fire.|Ona bağırmak sadece yangına körükle gitmek olur.
 throw in the towel|havlu atmak, pes etmek|havluyu içeri atmak|After three tries, he threw in the towel.|Üç denemeden sonra havlu attı.
+`,
+ff: `
+The [actual] price was much higher.|gerçek|aktüel, güncel;eski;indirimli|Gerçek fiyat çok daha yüksekti.|actual = gerçek. "Aktüel, güncel" değil; o anlam için current denir.
+[Actually], I don't like coffee.|aslında|şu anda, güncel olarak;kesinlikle;bazen|Aslında kahveyi sevmem.|actually = aslında. "Şu anda" değil; o anlam için currently denir.
+She was very [sympathetic] when my dog died.|anlayışlı, acıyı paylaşan|sempatik, sevimli;neşeli;kıskanç|Köpeğim öldüğünde bana çok anlayış gösterdi.|sympathetic = anlayışlı, acını paylaşan. "Sempatik" için nice ya da likeable denir.
+He [eventually] found a job.|sonunda|muhtemelen;hemen;asla|Sonunda bir iş buldu.|eventually = sonunda, en nihayet. "Eventüel, muhtemel" anlamı yoktur.
+It was a [sensible] decision.|mantıklı|hassas, duyarlı;aceleci;cesur|Mantıklı bir karardı.|sensible = mantıklı. "Hassas" için sensitive denir.
+The dress is made of a soft [fabric].|kumaş|fabrika;ip;deri|Elbise yumuşak bir kumaştan yapılmış.|fabric = kumaş. "Fabrika" için factory denir.
+I bought a [magazine] at the station.|dergi|mağaza;gazete;bilet|İstasyonda bir dergi aldım.|magazine = dergi. "Mağaza" için shop ya da store denir.
+What is on the [agenda] for today's meeting?|gündem|ajanda, not defteri;ikram;yer|Bugünkü toplantının gündeminde ne var?|agenda = gündem. "Ajanda" için diary ya da planner denir.
+They had an [argument] about money.|kavga, tartışma|argüman, gerekçe;anlaşma;sohbet|Para yüzünden tartıştılar.|have an argument = tartışmak, kavga etmek.
+My grandfather lives on his [pension].|emekli maaşı|pansiyon;bahçe;çiftlik|Dedem emekli maaşıyla geçiniyor.|pension = emekli maaşı. "Pansiyon" için guesthouse denir.
+After high school, she went to [college].|yüksekokul, üniversite|kolej (özel lise);askerlik;yurt dışı|Liseden sonra üniversiteye gitti.|college = yüksekokul, üniversite. Türkiye'deki "kolej" özel lisedir.
+Nobody wanted to watch that [pathetic] film.|acınası, berbat|patetik, aşırı duygusal;uzun;korkunç|Kimse o berbat filmi izlemek istemedi.|pathetic = acınası, berbat. "Patetik, aşırı duygusal" anlamında değil.
+I didn't [realize] that it was so late.|fark etmek|gerçekleştirmek;istemek;unutmak|Bu kadar geç olduğunu fark etmedim.|realize = fark etmek. "Gerçekleştirmek" için carry out ya da achieve denir.
+She got a [promotion] at work.|terfi|promosyon, hediye;ceza;izin|İş yerinde terfi aldı.|promotion = terfi. Hediye anlamındaki "promosyon" için free gift denir.
+The [speaker] at the conference was very funny.|konuşmacı|spiker;dinleyici;yazar|Konferanstaki konuşmacı çok komikti.|speaker = konuşmacı (ya da hoparlör). Haber spikeri için newsreader denir.
+[Smoking] is not allowed here.|sigara içmek|smokin, takım elbise;yemek yemek;koşmak|Burada sigara içmek yasak.|smoking = sigara içmek. "Smokin" için dinner jacket ya da tuxedo denir.
+We had [pasta] for dinner.|makarna|pasta, yaş pasta;çorba;pilav|Akşam yemeğinde makarna yedik.|pasta = makarna. Yaş pasta için cake denir.
+This is my [personal] opinion.|kişisel|personel, çalışan;resmî;genel|Bu benim kişisel fikrim.|personal = kişisel. "Personel" için staff denir.
+This is a nice [spot] for a picnic.|yer, nokta|spot ürün, indirimli mal;mevsim;yemek|Burası piknik için güzel bir yer.|spot = yer, nokta. İndirimli ürün anlamı yoktur.
+Take one [pill] after each meal.|hap|pil, batarya;kaşık;bardak|Her yemekten sonra bir hap alın.|pill = hap. "Pil" için battery denir.
+The baby is sleeping in her [cot].|bebek karyolası|kot pantolon;oda;kucak|Bebek karyolasında uyuyor.|cot = bebek karyolası (İngiliz İngilizcesi). "Kot" için jeans denir.
+Wipe your feet on the [mat].|paspas|mat, parlak olmayan;merdiven;havlu|Ayaklarını paspasa sil.|mat = paspas. "Mat, parlak olmayan" için matte denir.
+Put the soup in a big [pot].|tencere|pot, kumaş kırışığı;tabak;fırın|Çorbayı büyük bir tencereye koy.|pot = tencere, saksı.
+You need a [licence] to sell alcohol.|izin belgesi, ruhsat|lisans, üniversite diploması;dükkân;vergi|Alkol satmak için ruhsat gerekir.|licence = ruhsat, izin belgesi (ehliyet: driving licence). Üniversite lisansı için bachelor's degree denir.
+The [meeting] starts at ten.|toplantı|miting, siyasi kalabalık;yemek;film|Toplantı saat onda başlıyor.|meeting = toplantı. Siyasi miting için rally denir.
+He said it in [jest].|şaka|jest, nazik davranış;öfke;ciddiyet|Bunu şakadan söyledi.|jest = şaka (C1). Türkçedeki "jest" için gesture denir.
+She is too [prim] to laugh at the joke.|aşırı ciddi, ağırbaşlı|prim, ikramiye;yorgun;cahil|Şakaya gülemeyecek kadar ağırbaşlı.|prim = aşırı ciddi, kuralcı (C1). "Prim, ikramiye" için bonus denir.
+The wood began to [rot].|çürümek|rot ayarı yapmak;parlamak;büyümek|Tahta çürümeye başladı.|rot = çürümek. Arabadaki rot ayarı için wheel alignment denir.
+`,
+def: `
+reluctant|not willing to do something|eager,curious,generous|isteksiz|B2
+eager|wanting to do something very much|reluctant,lazy,careless|istekli, hevesli|B2
+obvious|easy to see or understand|complex,secret,unlikely|açık, belli|B2
+rare|not happening or found very often|common,cheap,typical|nadir|B2
+fragile|easily broken or damaged|solid,heavy,flexible|kırılgan|B2
+ancient|very old; from a long time ago|modern,recent,temporary|antik, çok eski|B2
+temporary|lasting only for a short time|permanent,ancient,regular|geçici|B2
+permanent|lasting for a long time or for ever|temporary,occasional,brief|kalıcı|B2
+accurate|correct and exact, without any mistakes|vague,rough,careless|doğru, kesin|B2
+vague|not clear or detailed|precise,obvious,specific|belirsiz|B2
+generous|happy to give money, time or help to others|selfish,greedy,mean|cömert|B2
+stubborn|refusing to change your opinion or behaviour|flexible,polite,curious|inatçı|B2
+humble|not thinking that you are better than other people|proud,arrogant,rude|alçakgönüllü|B2
+abandon|to leave someone or something and never come back|rescue,protect,welcome|terk etmek|B2
+postpone|to move an event to a later time or date|cancel,arrange,attend|ertelemek|B2
+reveal|to make known something that was secret|hide,deny,forget|açığa çıkarmak|B2
+avoid|to stay away from someone or something|approach,seek,welcome|kaçınmak|B2
+persuade|to make someone agree to do something by giving them reasons|force,warn,allow|ikna etmek|B2
+predict|to say what will happen in the future|remember,explain,describe|tahmin etmek|B2
+survive|to continue to live after a dangerous event|suffer,disappear,arrive|hayatta kalmak|B2
+borrow|to take something from someone and give it back later|lend,steal,buy|ödünç almak|B2
+consume|to use or eat something|produce,store,sell|tüketmek|B2
+shortage|a situation when there is not enough of something|surplus,waste,demand|kıtlık|B2
+deadline|the time or date by which something must be done|holiday,reward,meeting|son teslim tarihi|B2
+income|money that you earn from work or investments|expense,debt,loan|gelir|B2
+debt|money that you owe to someone|income,profit,savings|borç|B2
+witness|a person who sees a crime or an accident happen|victim,suspect,judge|tanık|B2
+victim|a person who is hurt or killed in a crime or an accident|witness,criminal,lawyer|kurban, mağdur|B2
+ingredient|one of the foods that are used to make a dish|recipe,meal,flavour|malzeme|B2
+recipe|a set of instructions for cooking a particular dish|ingredient,menu,kitchen|yemek tarifi|B2
+landscape|everything you can see when you look across a large area of land|climate,village,weather|manzara, peyzaj|B2
+habit|something that you do often, almost without thinking|hobby,skill,mistake|alışkanlık|B2
+colleague|a person that you work with|neighbour,relative,customer|iş arkadaşı|B2
+ancestor|a family member who lived a long time before you|descendant,neighbour,stranger|ata|B2
+queue|a line of people who are waiting for something|crowd,team,audience|kuyruk, sıra|B2
+bargain|something bought for a much lower price than usual|receipt,refund,fee|kelepir|B2
+refund|money that is given back when you return something to a shop|receipt,bargain,fee|para iadesi|B2
+fee|money that you pay for a professional service or to join something|salary,debt,profit|ücret|B2
+delay|a situation in which something happens later than planned|accident,arrival,schedule|gecikme|B2
+challenge|something new and difficult that tests your ability|habit,reward,routine|zorluk, meydan okuma|B2
+meticulous|very careful about every small detail|careless,reckless,lazy|titiz|C1
+reckless|doing dangerous things without thinking about the results|cautious,meticulous,modest|pervasız|C1
+cautious|careful to avoid danger or risks|reckless,generous,cheerful|temkinli|C1
+ambiguous|having more than one possible meaning|obvious,explicit,concise|muğlak, iki anlamlı|C1
+concise|giving a lot of information in few words|lengthy,ambiguous,vague|özlü, kısa ve öz|C1
+inevitable|certain to happen and impossible to avoid|unlikely,optional,doubtful|kaçınılmaz|C1
+tedious|boring because it is too long or repeats itself|thrilling,brief,amusing|bıktırıcı, usandırıcı|C1
+resilient|able to recover quickly after something bad happens|fragile,timid,careless|dirençli, çabuk toparlanan|C1
+candid|honest and direct, even when the truth is unpleasant|secretive,arrogant,shy|açık sözlü|C1
+diligent|working hard and carefully|lazy,careless,clumsy|çalışkan, gayretli|C1
+scarce|available only in small amounts and hard to find|plentiful,cheap,common|kıt|C1
+obsolete|no longer used because something newer exists|modern,popular,essential|modası geçmiş, kullanılmayan|C1
+eloquent|able to speak well and in a way that persuades people|clumsy,timid,ignorant|etkili konuşan, belâgatli|C1
+arrogant|believing that you are better or more important than others|humble,modest,shy|kibirli|C1
+hostile|unfriendly and ready to argue or fight|friendly,generous,calm|düşmanca|C1
+vivid|very bright, clear and full of detail|dull,pale,vague|canlı|C1
+trivial|not important or serious|crucial,essential,urgent|önemsiz|C1
+crucial|extremely important|trivial,optional,minor|çok önemli, kritik|C1
+thrive|to grow or develop well and successfully|decline,collapse,struggle|gelişmek, serpilmek|C1
+undermine|to make something gradually weaker|strengthen,support,boost|baltalamak, zayıflatmak|C1
+exaggerate|to make something seem bigger or worse than it really is|underestimate,confirm,ignore|abartmak|C1
+comply|to obey a rule or an order|refuse,resist,complain|uymak|C1
+scrutinise|to examine something very carefully|ignore,skim,abandon|dikkatle incelemek|C1
+alleviate|to make pain or a problem less severe|worsen,cause,ignore|hafifletmek|C1
+hinder|to make it difficult for something to happen or progress|assist,encourage,speed|engel olmak|C1
+advocate|to publicly support an idea or a plan|oppose,ignore,question|savunmak, desteklemek|C1
+dilemma|a situation in which you must choose between two difficult options|solution,routine,celebration|ikilem|C1
+consensus|general agreement among a group of people|conflict,dispute,rumour|uzlaşı, fikir birliği|C1
+setback|a problem that delays progress|breakthrough,reward,bonus|aksilik, engel|C1
+breakthrough|an important new discovery or development|setback,failure,delay|çığır açan buluş|C1
+drawback|a disadvantage or problem|benefit,advantage,bonus|dezavantaj|C1
+hypothesis|an idea that has not been proved yet|fact,proof,result|hipotez, varsayım|C1
+integrity|the quality of being honest and having strong moral principles|corruption,greed,cowardice|dürüstlük|C1
+nostalgia|a happy but sad feeling when you think about the past|anxiety,ambition,curiosity|nostalji, özlem|C1
+procrastinate|to keep delaying something that you should do|hurry,attempt,complete|işi sürekli ertelemek|C1
+ubiquitous|seeming to be everywhere|rare,hidden,unique|her yerde olan|C1
+pragmatic|dealing with problems in a practical way|idealistic,emotional,careless|pratik, gerçekçi|C1
+frugal|careful not to spend much money|wasteful,generous,wealthy|tutumlu|C1
+elusive|difficult to find, catch or achieve|obvious,available,common|ele geçmez, yakalanması zor|C1
 `
 };
