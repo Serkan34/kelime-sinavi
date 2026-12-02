@@ -279,6 +279,17 @@ h1, h2, p { margin: 0; }
   .card.leave, .card.enter { animation: none !important; }
 }
 
+/* v79: sayfa renkleri, ünite tekrarı */
+.home.pg-bor { --accent: #8c1d3f; --accent-ink: #ffffff; }
+.home.pg-emr { --accent: #11806c; --accent-ink: #ffffff; }
+.home.pg-ame { --accent: #6a4bd6; --accent-ink: #ffffff; }
+@media (prefers-color-scheme: dark) { :root:not([data-theme="light"]) .home.pg-bor { --accent: #f08aa8; --accent-ink: #2a0a14; } :root:not([data-theme="light"]) .home.pg-emr { --accent: #4fd8bd; --accent-ink: #06231d; } :root:not([data-theme="light"]) .home.pg-ame { --accent: #b9a6ff; --accent-ink: #160f33; } }
+:root[data-theme="dark"] .home.pg-bor { --accent: #f08aa8; --accent-ink: #2a0a14; }
+:root[data-theme="dark"] .home.pg-emr { --accent: #4fd8bd; --accent-ink: #06231d; }
+:root[data-theme="dark"] .home.pg-ame { --accent: #b9a6ff; --accent-ink: #160f33; }
+.lv.urev { border-color: var(--bor-bd); }
+.lv.urev .code { color: var(--bor-tx); background: var(--bor-bg); border: 2px solid var(--bor-bd); width: 46px; height: 46px; border-radius: 13px; display: grid; place-items: center; font-size: 24px; justify-self: start; }
+.ghost.wide { width: 100%; margin: 4px 0 12px; min-height: 52px; }
 /* v78: konu aileleri, okuma ve araçlar */
 :root { --fg-bg: #e2552f; --fg-bd: #b33a18; --fg-tx: #fff; --fg-tx2: #fff1ec; --fg-c: #e2552f; --fg-t: #a8361a;
   --fm-bg: #2563b8; --fm-bd: #174a8f; --fm-tx: #fff; --fm-tx2: #e8f0ff; --fm-c: #2563b8; --fm-t: #174a8f;
@@ -1515,6 +1526,7 @@ div.goal { cursor: default; }
       placeCard() +
       wotdHTML() +
       goalCard(true) +
+      urevCard() +
       reviewCard() +
       '<section class="hcards">' + curCard() + bigCards() + '<div class="levels sq sm tx">' + qsTiles() + '</div></section>' +
       toolsHTML() +
@@ -2850,12 +2862,12 @@ div.goal { cursor: default; }
 
   // ----- Öğretici: ilk açılışta kısa tur, istenince yeniden -----
   var TOUR = [
-    ['Word Deck’e hoş geldin', 'A1’den C1’e İngilizce kelime, gramer ve okuma. İlerlemen telefonunda kayıtlı kalır.'],
-    ['Önce seviyeni bul', 'Ana ekrandaki <b>Seviye testi</b> 36 soruda seviyeni ve zayıf konularını gösterir. Nereden başlayacağını o söyler.'],
-    ['Müfredatla ilerle', '<b>Müfredat</b> seni ünite ünite götürür: kelimeler, kısa gramer dersi, okuma ve ünite testi. Her ünite yaklaşık 20 dakika. İstediğin üniteden başlayabilirsin.'],
-    ['Testler', '<b>Seviye sınavı</b> o seviyenin kelimelerini sorar. <b>Soru şekli</b>nden şıklı, yazarak, dinleyerek, boşluk doldurarak ya da eşleştirerek çözebilirsin. <b>Özel testler</b>de gramer, konu testleri ve daha fazlası var.'],
-    ['Okuma ve defter', '<b>Okuma</b>da bilmediğin kelimeye dokun, anlamı çıksın. <b>Deftere ekle</b> dersen <b>Kelime defterim</b>e girer, sonra kendi defterinden test olursun. <b>Cümle kur</b>da da kelimeleri sıraya dizersin.'],
-    ['Tekrar ve ilerleme', 'Bildiğin kelimeler 1, 3, 7, 14, 30 ve 60 gün sonra <b>Tekrar zamanı</b>nda yeniden çıkar. <b>Yanlışlarım</b> hatalarını toplar, <b>İlerleme</b> günlük serini gösterir. Hatalı bir kart görürsen ⚑ ile işaretle.']
+    ['Word Deck’e hoş geldin', 'A1’den C1’e kelime, gramer, okuma ve dinleme bir arada. İlerlemen bu telefonda saklanır.'],
+    ['Önce seviyeni bulalım', '<b>36 soruluk test</b> ile zayıf olduğun konuları görebilir, nereden başlaman gerektiği konusunda tavsiye alabilirsin.'],
+    ['Müfredatla ilerle', '<b>Müfredat</b>ta ünite ünite ilerlersin: önce ders, sonra kelimeler, alıştırma, okuma ve ünite testi. Bitirdiğin ünite 1, 3 ve 7 gün sonra kısa bir tekrarla geri gelir, böylece unutmazsın.'],
+    ['Testler', '<b>Seviye sınavları</b> her seviyenin temel kelimelerini sorar. <b>Konu testleri</b> mutfaktan hukuka alan alan kelimeler, <b>Özel testler</b> gramer, deyim ve dilin incelikleri içindir. Şıklı, yazarak, dinleyerek ya da eşleştirerek çözebilirsin.'],
+    ['Okuma ve defter', 'Okurken bilmediğin kelimeye dokun, anlamı çıksın. Yer imiyle kelimeyi <b>Defterim</b>e at, sonra kendi defterinden test ol.'],
+    ['Tekrar ve ilerleme', 'Öğrendiğin kelimeler unutmadan önce yeniden sorulur. <b>Yanlışlarım</b> hatalarını toplar, <b>İlerleme</b> serini gösterir.']
   ];
   function tourShow(k) {
     var el = document.getElementById('tour');
@@ -2934,11 +2946,13 @@ div.goal { cursor: default; }
     LABEL['u-' + u.id + '-v'] = u.title + ' · kelimeler';
     LABEL['u-' + u.id + '-g'] = u.title + ' · gramer';
     LABEL['u-' + u.id + '-t'] = u.title + ' · ünite testi';
+    LABEL['u-' + u.id + '-p'] = u.title + ' · pekiştirme';
+    LABEL['u-' + u.id + '-k'] = u.title + ' · ünite tekrarı';
   });
-  function unitOfTest(id) { var m = /^u-(.+)-([vgt])$/.exec(id || ''); return m ? { u: UMAP[m[1]], step: m[2] } : null; }
+  function unitOfTest(id) { var m = /^u-(.+)-([vgtpk])$/.exec(id || ''); return m ? { u: UMAP[m[1]], step: m[2] } : null; }
   function uState(u) {
     var c = CUR[u.id] || {}, r = c.r != null;
-    var steps = [c.v != null, c.g != null, r, c.t != null && c.t >= CUR_PASS];
+    var steps = [c.l != null || c.g != null, c.v != null, c.g != null, r, c.t != null && c.t >= CUR_PASS];
     return { c: c, r: r, steps: steps, n: steps.filter(Boolean).length, done: c.t != null && c.t >= CUR_PASS };
   }
   function curLevels() { var o = []; UNITS.forEach(function (u) { if (o.indexOf(u.lv) < 0) o.push(u.lv); }); return o; }
@@ -2977,7 +2991,7 @@ div.goal { cursor: default; }
         var st = uState(u);
         return '<button class="lv nav' + (st.done ? ' udone' : '') + '" data-unit="' + u.id + '"><span class="code">' + u.no + '</span>' +
           '<span class="nm">' + esc(u.title) + '<small>' + esc(u.gram.title) + '</small></span>' +
-          '<span class="meta"><b>' + (st.done ? '✓ %' + st.c.t : st.n ? st.n + '/4 adım' : '') + '</b><i>' + (st.done ? 'Tamamlandı' : st.n ? 'Devam ediyor' : '~20 dk') + '</i></span></button>';
+          '<span class="meta"><b>' + (st.done ? '✓ %' + st.c.t : st.n ? st.n + '/5 adım' : '') + '</b><i>' + (st.done ? (urevDue(u) ? 'Tekrar zamanı' : 'Tamamlandı') : st.n ? 'Devam ediyor' : '~20 dk') + '</i></span></button>';
       }).join('') + finRow(lv);
     } else {
       list = (CURR.plan[lv] || []).map(function (t, i) {
@@ -2993,7 +3007,7 @@ div.goal { cursor: default; }
         '<div class="pacts"><button class="primary" data-go="place">Seviye testi</button>' + (nx ? '<button class="ghost" data-unit="' + nx.id + '">A1 · Ünite 1</button>' : '') + '</div></div>';
     app.innerHTML = '<div class="home">' +
       '<div><div class="toprow">' + backBtn('home') + '<span class="cbn">' + dn + ' / ' + all + ' ünite</span></div><h1 class="title">Müfredat</h1>' +
-      '<p class="seen">Her ünite yaklaşık 20 dakika: kelimeler, kısa gramer dersi, okuma ve ünite testi. Sıra serbest, istediğin üniteden başla.</p></div>' +
+      '<p class="seen">Her ünite yaklaşık 20 dakika: ders, kelimeler, alıştırma, okuma ve ünite testi. Sıra serbest, istediğin üniteden başla.</p></div>' +
       head + curWeak() +
       '<section><h2 class="label">Üniteler</h2>' + tabs + '<div class="levels ulist">' + list + '</div></section></div>';
   };
@@ -3001,43 +3015,58 @@ div.goal { cursor: default; }
   XS.unit = function () {
     var u = UMAP[S.unit]; if (!u) { S.screen = 'curr'; render(); return; }
     var st = uState(u), c = st.c, story = storyById(u.story), nv = POOL['u-' + u.id + '-v'].length, ng = POOL['u-' + u.id + '-g'].length;
-    var step = function (k, no, name, note, meta, ok) {
-      return '<button class="lv nav ustep' + (ok ? ' udone' : '') + '" data-ustep="' + k + '"><span class="code">' + (ok ? '✓' : no) + '</span>' +
+    var step = function (k, no, name, note, meta, ok, dis) {
+      return '<button class="lv nav ustep' + (ok ? ' udone' : '') + '" data-ustep="' + k + '"' + (dis ? ' disabled' : '') + '><span class="code">' + (ok ? '✓' : no) + '</span>' +
         '<span class="nm">' + name + '<small>' + note + '</small></span><span class="meta"><b>' + meta + '</b><i>' + (ok ? 'Tamam' : '') + '</i></span></button>';
     };
     var tn = Math.min(6, nv) + Math.min(6, ng) + Math.min(3, (POOL['sq-' + u.story] || []).length);
+    var pek = '';
+    if (st.done) {
+      var rv = urevInfo(u), due = rv && rv.due;
+      pek = '<section><h2 class="label">Pekiştirme</h2><div class="levels">' +
+        step('p', '+', 'Pekiştir', 'Yazarak ve boşluk doldurarak · zorlandıklarından · ' + urevPN(u) + ' soru', c.p != null ? '%' + c.p : '', false) +
+        (rv ? step('k', '↻', 'Ünite tekrarı', rv.txt, rv.done ? '✓' : due ? 'Şimdi' : '', rv.done, !due) : '') +
+        '</div><p class="hint2">Bitirdiğin ünite 1 gün, 3 gün ve 1 hafta sonra kısa bir tekrarla karşına çıkar; unutmazsın.</p></section>';
+    }
     app.innerHTML = '<div class="home">' +
-      '<div><div class="toprow">' + backBtn('curr', 'Müfredat') + '<span class="cbn">' + st.n + ' / 4</span></div>' +
+      '<div><div class="toprow">' + backBtn('curr', 'Müfredat') + '<span class="cbn">' + st.n + ' / 5</span></div>' +
       '<p class="kicker">' + u.lv + ' · Ünite ' + u.no + '</p><h1 class="title">' + esc(u.title) + '</h1><p class="seen">' + esc(u.about) + ' Yaklaşık 20 dakika.</p></div>' +
       '<section><div class="levels">' +
-      step('v', 1, 'Kelimeler', nv + ' kelime · ' + Math.min(15, nv) + ' soru', c.v != null ? '%' + c.v : '', c.v != null) +
-      step('g', 2, 'Gramer', esc(u.gram.title), c.g != null ? '%' + c.g : '', c.g != null) +
-      step('r', 3, 'Okuma', (story ? esc(story.tr) + ' · ' : '') + 'oku, sonra anlama testini çöz', c.r != null ? '%' + c.r : '', st.r) +
-      step('t', 4, 'Ünite testi', tn + ' soru · %' + CUR_PASS + ' ile geçilir', c.t != null ? '%' + c.t : '', st.done) +
+      step('l', 1, 'Ders', esc(u.gram.title) + ' · kuralı oku', '', st.steps[0]) +
+      step('v', 2, 'Kelimeler', nv + ' kelime · ' + Math.min(15, nv) + ' soru', c.v != null ? '%' + c.v : '', c.v != null) +
+      step('g', 3, 'Alıştırma', ng + ' gramer sorusu', c.g != null ? '%' + c.g : '', c.g != null) +
+      step('r', 4, 'Okuma', (story ? esc(story.tr) + ' · ' : '') + 'oku, sonra anlama testini çöz', c.r != null ? '%' + c.r : '', st.r) +
+      step('t', 5, 'Ünite testi', tn + ' soru · %' + CUR_PASS + ' ile geçilir', c.t != null ? '%' + c.t : '', st.done) +
       '</div></section>' +
       (st.done ? '<p class="goaldone">Bu üniteyi bitirdin!</p>' : '<p class="hint2">Adımları sırayla yapman önerilir ama zorunlu değil.</p>') +
-      '</div>';
+      pek + '</div>';
   };
   XBACK.unit = 'curr';
   XS.lesson = function () {
     var u = UMAP[S.unit]; if (!u) { S.screen = 'curr'; render(); return; }
+    var c0 = CUR[u.id] || (CUR[u.id] = {});
+    if (c0.l == null) { c0.l = Date.now(); save('kelime-curr', CUR); }
     var rules = u.gram.rules.map(function (r, i) {
       return '<li class="rule"><span class="rno">' + (i + 1) + '</span><div><p>' + esc(r[0]) + '</p>' +
         (r[1] ? '<p class="rex"><span lang="en">' + esc(r[1]) + '</span>' + spkBtn(r[1].replace(/\([^)]*\)/g, '')) + '</p><p class="rtr">' + esc(r[2]) + '</p>' : '') + '</div></li>';
     }).join('');
     app.innerHTML = '<div class="home">' +
       '<div><div class="toprow">' + backBtn('unit', 'Ünite') + '</div>' +
-      '<p class="kicker">' + u.lv + ' · Ünite ' + u.no + ' · Gramer</p><h1 class="title lessont">' + esc(u.gram.title) + '</h1></div>' +
+      '<p class="kicker">' + u.lv + ' · Ünite ' + u.no + ' · Ders</p><h1 class="title lessont">' + esc(u.gram.title) + '</h1></div>' +
       '<ol class="rules">' + rules + '</ol>' +
-      '<button class="primary" data-ustep="gp">Alıştırmaya başla · ' + POOL['u-' + u.id + '-g'].length + ' soru</button></div>';
+      (c0.v == null ? '<button class="primary" data-ustep="v">Devam: Kelimeler · ' + Math.min(15, POOL['u-' + u.id + '-v'].length) + ' soru</button>' +
+        '<button class="ghost wide" data-ustep="g">Alıştırmaya geç · ' + POOL['u-' + u.id + '-g'].length + ' soru</button>'
+        : '<button class="primary" data-ustep="g">Alıştırmaya başla · ' + POOL['u-' + u.id + '-g'].length + ' soru</button>') + '</div>';
   };
   XBACK.lesson = 'unit';
   function unitStep(k) {
     var u = UMAP[S.unit]; if (!u) return;
     var id = 'u-' + u.id + '-';
     if (k === 'v') { var vp = POOL[id + 'v']; if (vp.length) startTest(pickItems(vp, Math.min(15, vp.length), 'mc'), id + 'v', 'mc'); }
-    else if (k === 'g') { S.screen = 'lesson'; render(); }
-    else if (k === 'gp') startTest(POOL[id + 'g'].slice(), id + 'g', 'mc');
+    else if (k === 'l') { S.screen = 'lesson'; render(); try { window.scrollTo(0, 0); } catch (e) {} }
+    else if (k === 'g' || k === 'gp') startTest(POOL[id + 'g'].slice(), id + 'g', 'mc');
+    else if (k === 'p') urevStart(u, 'p');
+    else if (k === 'k') urevStart(u, 'k');
     else if (k === 'r') {
       var st = storyById(u.story); if (!st) return;
       stopPlay(); S.story = st.id; S.readCat = storyCat(st); S.fromUnit = u.id;
@@ -3058,7 +3087,13 @@ div.goal { cursor: default; }
     }
     var x = unitOfTest(S.testLevel); if (!x || !x.u) return;
     var pct = Math.round(c.ok / S.qs.length * 100), r = CUR[x.u.id] || (CUR[x.u.id] = {});
-    r[x.step] = Math.max(r[x.step] == null ? 0 : r[x.step], pct);
+    if (x.step === 'k') {
+      var inf = urevInfo(x.u), rvn = (r.rv || 0);
+      if (pct >= CUR_PASS) { rvn++; r.rv = rvn; r.rd = rvn < UREV_GAP.length ? Date.now() + UREV_GAP[rvn] * 864e5 : null; }
+      else r.rd = Date.now() + 864e5;
+      r.kl = pct;
+    } else r[x.step] = Math.max(r[x.step] == null ? 0 : r[x.step], pct);
+    if (x.step === 't' && pct >= CUR_PASS && r.rd == null && !r.rv) r.rd = Date.now() + UREV_GAP[0] * 864e5;
     save('kelime-curr', CUR);
     S.unit = x.u.id;
   }
@@ -3069,6 +3104,10 @@ div.goal { cursor: default; }
     if (x.step === 't') {
       var c = counts(), pct = Math.round(c.ok / S.qs.length * 100);
       msg = pct >= CUR_PASS ? '<p class="goaldone">Ünite tamamlandı! ✓</p>' : '<p class="hint2">Üniteyi geçmek için en az %' + CUR_PASS + ' gerekiyor. Yanlışlarına bak, sonra yeniden dene.</p>';
+    } else if (x.step === 'k') {
+      var ck = counts(), pk = Math.round(ck.ok / S.qs.length * 100), ri = urevInfo(x.u);
+      msg = pk >= CUR_PASS ? '<p class="goaldone">Tekrar tamam! ✓ ' + (ri && !ri.done ? esc(ri.txt) : 'Bu ünitenin bütün tekrarlarını bitirdin.') + '</p>'
+        : '<p class="hint2">%' + CUR_PASS + ' altında kaldı. Yanlışlarına bak; bu tekrar yarın yeniden gelecek.</p>';
     }
     return msg + '<button class="primary" data-unit="' + x.u.id + '">‹ Üniteye dön</button>';
   }
@@ -3080,6 +3119,7 @@ div.goal { cursor: default; }
   function curClick(t) {
     var d = t.dataset;
     if (d.unit) { S.unit = d.unit; S.fromUnit = null; S.screen = 'unit'; render(); return true; }
+    if (d.ustart && UMAP[d.ustart]) { S.fromUnit = null; urevStart(UMAP[d.ustart], 'k'); return true; }
     if (d.ustep) { unitStep(d.ustep); return true; }
     if (d.curlv) { S.curLv = d.curlv; render(); return true; }
     if (d.go === 'readcat' && S.screen === 'story' && S.fromUnit) { S.unit = S.fromUnit; S.fromUnit = null; S.screen = 'unit'; render(); return true; }
@@ -3741,7 +3781,7 @@ div.goal { cursor: default; }
     if (!UNITS.length) return '';
     var dn = UNITS.filter(function (u) { return uState(u).done; }).length, nx = curNext();
     var sm = dn ? dn + '/' + UNITS.length + ' ünite tamam' + (nx ? ' · Sıradaki: ' + nx.lv + ' · ' + esc(nx.title) : '') : UNITS.length + ' ünite · ' + LEVELS.length + ' seviye';
-    return '<button class="hcard bor" data-go="curr"><span class="hc-tx"><b>Müfredat</b><span class="hc-d">Ünite ünite ilerle: kelime, gramer, okuma ve ünite testi. Her ünite ~20 dk.</span><small>' + sm + '</small></span><span class="hc-ar" aria-hidden="true">›</span></button>';
+    return '<button class="hcard bor" data-go="curr"><span class="hc-tx"><b>Müfredat</b><span class="hc-d">Ünite ünite ilerle: ders, kelimeler, alıştırma, okuma ve ünite testi. Her ünite ~20 dk.</span><small>' + sm + '</small></span><span class="hc-ar" aria-hidden="true">›</span></button>';
   }
 
 
@@ -3762,6 +3802,56 @@ div.goal { cursor: default; }
       big('lis', 'Dinleme', 'Diyalog ve metin dinle, soruları cevapla.', lisCount() + ' diyalog ve metin') + '</div>' +
       '<div class="tools4">' + small('stats', 'İlerleme', 0) + small('note', 'Defterim', nN) + small('flags', 'Hatalar', nF) + small('tour', 'Nasıl?', 0) + '</div></section>';
   }
+
+
+  // ---------- v79: ünite tekrarı (1, 3, 7. gün), pekiştirme, sayfa renkleri ----------
+  var UREV_GAP = [1, 2, 4]; // bitirdikten 1 gün, sonra 2 gün (3. gün), sonra 4 gün (7. gün)
+  function urevInfo(u) {
+    var st = uState(u); if (!st.done) return null;
+    var c = st.c, rv = c.rv || 0;
+    if (rv >= UREV_GAP.length) return { done: true, due: false, n: rv, txt: '3 tekrarın hepsi tamam' };
+    var rd = c.rd != null ? c.rd : (c.tt || Date.now()) + UREV_GAP[0] * 864e5;
+    var due = rd <= Date.now(), d = Math.ceil((rd - Date.now()) / 864e5);
+    return { done: false, due: due, n: rv, rd: rd, txt: (rv + 1) + '. tekrar · ' + (due ? 'zamanı geldi' : d <= 1 ? 'yarın' : d + ' gün sonra') };
+  }
+  function urevDue(u) { var r = urevInfo(u); return !!(r && r.due); }
+  function urevPN(u) { var nv = POOL['u-' + u.id + '-v'].length, ng = POOL['u-' + u.id + '-g'].length; return Math.min(8, nv) + Math.min(6, ng); }
+  function pekStyle(it) {
+    if (it.kind !== 'vocab' && it.kind !== 'topic') return 'mc';
+    var o = ['type', 'type'];
+    if (cloze3(it)) o.push('fill', 'fill');
+    if (CAN_SPEAK) o.push('listen');
+    return o[Math.floor(Math.random() * o.length)];
+  }
+  function urevStart(u, kind) {
+    var id = 'u-' + u.id + '-', items;
+    if (kind === 'p') {
+      items = pickItems(POOL[id + 'v'], 8, 'type').concat(pickItems(POOL[id + 'g'], 6, 'mc'));
+      startTest(items, id + 'p', 'mc');
+      S.qs = shuffle(items).map(function (it) { return buildQuestion(it, pekStyle(it)); });
+    } else {
+      items = pickItems(POOL[id + 'v'], 6, 'mc').concat(pickItems(POOL[id + 'g'], 4, 'mc'), shuffle(POOL['sq-' + u.story] || []).slice(0, 2));
+      startTest(items, id + 'k', 'mc');
+      S.qs = shuffle(items).map(function (it) { return buildQuestion(it, mixStyle(it)); });
+    }
+    S.unit = u.id;
+    render();
+  }
+  function urevCard() {
+    var due = UNITS.filter(urevDue);
+    if (!due.length) return '';
+    var u = due[0], r = urevInfo(u);
+    return '<section><h2 class="label">Ünite tekrarı</h2><div class="levels">' +
+      '<button class="lv nav urev" data-ustart="' + u.id + '"><span class="code">↻</span><span class="nm">' + u.lv + ' · ' + esc(u.title) +
+      '<small>' + (r.n + 1) + '. tekrar · 12 soru' + (due.length > 1 ? ' · +' + (due.length - 1) + ' ünite daha' : '') + '</small></span><span class="meta"><b class="ar">›</b></span></button></div></section>';
+  }
+  var PG_CLS = { curr: 'pg-bor', unit: 'pg-bor', lesson: 'pg-bor', levels: 'pg-emr', special: 'pg-ame', grammar: 'pg-ame' };
+  var _render79 = render;
+  render = function () {
+    _render79.apply(this, arguments);
+    var h = app.querySelector('.home'), cl = PG_CLS[S.screen];
+    if (h && cl) h.classList.add(cl);
+  };
 
   // ---------- olaylar ----------
   app.addEventListener('click', function (e) {
