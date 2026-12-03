@@ -279,6 +279,69 @@ h1, h2, p { margin: 0; }
   .card.leave, .card.enter { animation: none !important; }
 }
 
+/* v87: okunuş ve telaffuz */
+.ipa { display: inline-block; font-family: "Noto Sans", "Segoe UI", Roboto, system-ui, sans-serif; font-size: 18px; color: var(--muted); letter-spacing: .02em; background: none; border: 0; padding: 2px 4px; margin: 2px 0 0; cursor: pointer; }
+button.ipa { text-decoration: none; }
+.ipa .sy, .sy { color: var(--accent); font-weight: 700; border-bottom: 2px dotted var(--accent); }
+.stage .ipa { font-size: 20px; margin-top: 4px; }
+.entry .ipa, .wcard .ipa, .wpop .ipa { font-size: 16px; padding: 0; margin: 2px 0 4px; }
+.ipasheet { position: fixed; inset: 0; z-index: 60; background: rgba(10, 12, 30, .35); display: flex; align-items: flex-end; justify-content: center; animation: sfade .15s ease-out; }
+.ipa-in { width: 100%; max-width: 560px; max-height: 80vh; overflow-y: auto; background: var(--surface); border-radius: 20px 20px 0 0; padding: 16px 18px calc(18px + env(safe-area-inset-bottom)); box-shadow: 0 -10px 30px rgba(0, 0, 0, .25); }
+.ipa-top { display: flex; align-items: center; gap: 10px; margin-bottom: 10px; flex-wrap: wrap; }
+.ipa-top > b { font-size: 24px; }
+.ipa-top .ipa { font-size: 19px; cursor: default; }
+.ipa-top .spk { margin-left: auto; width: 40px; height: 40px; }
+.ipr { display: flex; gap: 12px; padding: 10px 0; border-top: 1px solid var(--line); }
+.ipr .ips { font-family: "Noto Sans", system-ui, sans-serif; font-size: 28px; color: var(--accent); min-width: 48px; text-align: center; line-height: 1.1; }
+.ipr.easy .ips { color: var(--ink); font-size: 22px; }
+.ipr p { margin: 2px 0 0; font-size: 14.5px; line-height: 1.45; }
+.iplink { background: none; border: 0; padding: 6px 0 0; font: inherit; font-weight: 700; font-size: 14px; color: var(--accent); cursor: pointer; }
+.ipleg { font-size: 13px; color: var(--muted); margin: 10px 0 0; border-top: 1px solid var(--line); padding-top: 10px; }
+.sndrow .code { font-family: "Noto Sans", system-ui, sans-serif; font-size: 24px !important; }
+.sbig { font-family: "Noto Sans", system-ui, sans-serif; font-size: 80px; font-weight: 700; color: var(--accent); line-height: 1.05; margin: 4px 0 2px; }
+.mouth { background: color-mix(in srgb, var(--accent) 8%, var(--surface)); border: 1.5px solid color-mix(in srgb, var(--accent) 35%, var(--line)); border-radius: 14px; padding: 12px 14px; font-size: 15px; line-height: 1.5; margin: 10px 0; }
+.exl { display: grid; gap: 8px; }
+.exr { display: flex; align-items: center; gap: 10px; background: var(--surface); border: 1.5px solid var(--line); border-radius: 12px; padding: 8px 10px; flex-wrap: wrap; }
+.exr b { font-size: 17px; } .exr .i { color: var(--muted); font-family: "Noto Sans", system-ui, sans-serif; }
+.exr .t { margin-left: auto; color: var(--muted); font-size: 13.5px; }
+.exr.pair .t { margin-left: 0; } .exr .vs { margin: 0 auto; color: var(--muted); font-weight: 700; }
+.exr .spk { width: 36px; height: 36px; flex: none; }
+.warn { border-left: 4px solid #e2552f; background: color-mix(in srgb, #e2552f 8%, var(--surface)); border-radius: 10px; padding: 10px 12px; font-size: 14.5px; line-height: 1.45; margin: 12px 0; }
+.sndnav { display: flex; justify-content: space-between; gap: 10px; margin: 6px 0 12px; }
+.sndnav .ghost { width: auto; min-width: 90px; font-family: "Noto Sans", system-ui, sans-serif; }
+.tlq .mp { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); gap: 12px; margin: 6px 0 10px; }
+.tlq .mpo { display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 4px; min-height: 120px; text-align: center; padding: 10px 6px; }
+.tlq .mpo b { font-size: 24px; } .tlq .mpo i { font-style: normal; color: var(--muted); font-family: "Noto Sans", system-ui, sans-serif; font-size: 16px; } .tlq .mpo small { color: var(--muted); font-size: 13px; }
+.tlq .opts { display: grid; gap: 10px; margin: 8px 0; }
+.tlq .opt.right { border-color: var(--good, #1f9254); background: color-mix(in srgb, #1f9254 14%, var(--surface)); }
+.tlq .opt.wrong { border-color: #d23b3b; background: color-mix(in srgb, #d23b3b 12%, var(--surface)); }
+.tlq .opt.dim { opacity: .55; }
+.tlp { text-align: center; margin: 8px 0; }
+.tlw { text-align: center; margin: 12px 0 4px; }
+.ipaw { font-family: "Noto Sans", system-ui, sans-serif; font-size: 40px; font-weight: 600; text-align: center; margin: 10px 0 14px; overflow-wrap: anywhere; }
+.optipa .opt span:last-child { font-family: "Noto Sans", system-ui, sans-serif; font-size: 18px; }
+.ltrs { display: flex; gap: 6px; justify-content: center; flex-wrap: wrap; margin: 14px 0 6px; }
+.ltrs .lt { width: 44px; height: 56px; padding: 0; border-radius: 12px; border: 2px solid var(--line); background: var(--surface); font: inherit; font-size: 28px; font-weight: 700; color: var(--ink); cursor: pointer; }
+.ltrs .lt.sel { border-color: var(--accent); background: color-mix(in srgb, var(--accent) 16%, var(--surface)); }
+.ltrs .lt.right { border-color: #1f9254; background: color-mix(in srgb, #1f9254 16%, var(--surface)); text-decoration: line-through; }
+.ltrs .lt.miss { border-color: #d48a0c; background: color-mix(in srgb, #d48a0c 16%, var(--surface)); text-decoration: line-through; }
+.ltrs .lt.wrong { border-color: #d23b3b; background: color-mix(in srgb, #d23b3b 12%, var(--surface)); }
+.syl { display: flex; gap: 6px; justify-content: center; flex-wrap: wrap; margin: 14px 0 6px; }
+.syl .sy2 { padding: 12px 12px; min-width: 52px; border-radius: 12px; border: 2px solid var(--line); background: var(--surface); font: inherit; font-size: 22px; font-weight: 700; color: var(--ink); cursor: pointer; }
+.syl .sy2.right { border-color: #1f9254; background: color-mix(in srgb, #1f9254 16%, var(--surface)); }
+.syl .sy2.wrong { border-color: #d23b3b; background: color-mix(in srgb, #d23b3b 12%, var(--surface)); }
+.hint3 { text-align: center; color: var(--muted); font-size: 14px; margin: 6px 0; }
+.tlacts { display: grid; gap: 10px; margin-top: 14px; }
+/* v86: yana kaymayı önle */
+html, body { overflow-x: clip; max-width: 100%; }
+#app { overflow-wrap: break-word; }
+.toprow { flex-wrap: wrap; row-gap: 8px; }
+.topbtns { flex-wrap: wrap; justify-content: flex-end; row-gap: 6px; }
+#app .tiles { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+.tiles .tile { min-width: 0; }
+.tiles .tile span { overflow-wrap: anywhere; }
+.lv .nm, .lv .meta { min-width: 0; }
+.lv .meta b, .lv .meta i { overflow-wrap: anywhere; }
 /* v84: açılır kapanır seviyeler */
 .acc { margin: 0 0 10px; }
 .acch { display: flex; align-items: center; gap: 12px; width: 100%; background: var(--surface); border: 1.5px solid var(--line); border-radius: 14px; padding: 12px 14px; font: inherit; color: var(--ink); text-align: left; cursor: pointer; }
@@ -720,11 +783,13 @@ div.goal { cursor: default; }
 <div id="app"></div>
 <script>(function(){try{var t=JSON.parse(localStorage.getItem("kelime-theme"));if(t==="light"||t==="dark")document.documentElement.setAttribute("data-theme",t)}catch(e){}})();</script>
 <script src="sound.js?v=bb59fe1068"></script>
-<script src="data.js?v=b7e4c122a2"></script>
+<script src="data.js?v=ba7627ec3d"></script>
 <script src="topics.js?v=e3316fc5eb"></script>
 <script src="orig.js?v=2ad298141c"></script>
 <script src="extra.js?v=ea328156ad"></script>
 <script src="stories.js?v=93d07444a3"></script>
+<script src="ipa.js"></script>
+<script src="telaffuz.js"></script>
 <script>
 (function () {
   'use strict';
@@ -1493,7 +1558,8 @@ div.goal { cursor: default; }
       '</div></section>' +
       '<section><h2 class="label">Yazı boyutu</h2><div class="dirs" role="radiogroup" aria-label="Yazı boyutu">' +
       f.map(function (x) { return '<button class="cnt fs-' + x[0] + '" role="radio" aria-checked="' + (FS === x[0]) + '" data-fs="' + x[0] + '">' + x[1] + '</button>'; }).join('') +
-      '</div></section>' + remindHTML();
+      '</div></section>' +
+      '<section><h2 class="label">Okunuş (IPA)</h2><div class="dirs" role="radiogroup" aria-label="Okunuş"><button class="cnt" role="radio" aria-checked="' + IPA_ON + '" data-ipaon="1">Göster</button><button class="cnt" role="radio" aria-checked="' + !IPA_ON + '" data-ipaon="0">Gizle</button></div></section>' + remindHTML();
   }
   function startLabel() {
     var x = styleFor(S.level), tail = x !== 'mc' ? ' · ' + STYLE_NAME[x] : '';
@@ -1694,11 +1760,11 @@ div.goal { cursor: default; }
       tag = it.st.tr;
       main = '<' + tg + ' class="word sent" lang="en">' + esc(it.q) + '</' + tg + '>' + '<p class="sub2">Hikâyeye göre doğru cevap hangisi?</p>';
     } else if (q.kind === 'ff') {
-      tag = SENT.ff;
+      tag = SENT.ff; say = it.s;
       main = '<' + tg + ' class="word sent" lang="en">' + ffSent(it) + '</' + tg + '>' +
         '<p class="sub2">Bu cümlede <b lang="en">' + esc(it.w) + '</b> ne demek?</p>';
     } else if (q.kind === 'def') {
-      tag = SENT.def + ' · ' + it.note.split(' · ')[0];
+      tag = SENT.def + ' · ' + it.note.split(' · ')[0]; say = q.chosen != null ? it.a : it.s;
       main = '<' + tg + ' class="word sent" lang="en">' + esc(it.s) + '</' + tg + '>' +
         '<p class="sub2">Bu tanım hangi kelimenin?</p>';
     } else if (SENT[q.kind]) {
@@ -1752,7 +1818,8 @@ div.goal { cursor: default; }
       return '<button class="opt"' + (live ? ' data-opt="' + k + '"' : ' tabindex="-1"') + '><span class="k">' + 'ABCD'[k] + '</span><span>' + esc(t === '–' ? '– (artikel yok)' : t) + '</span></button>';
     }).join('');
     var spk = say ? '<button class="spk"' + (live ? ' data-say="' + esc(say) + '" aria-label="Telaffuzu dinle"' : ' tabindex="-1"') + '>' + SPEAKER + '</button>' : '';
-    return '<main class="stage"><span class="tag">' + tag + '</span>' + main + spk + '</main>' +
+    var ipl = ((q.kind === 'vocab' || q.kind === 'topic' || q.kind === 'phr') && say && say === it.en && (!q.style || q.style === 'mc') && q.dir !== 'tr2en') ? ipaLine(it.en, live) : '';
+    return '<main class="stage"><span class="tag">' + tag + '</span>' + main + ipl + spk + '</main>' +
       '<section class="opts"' + (live ? ' aria-label="Şıklar"' : '') + '>' + o + '</section>';
   }
   function renderQuiz() {
@@ -1997,7 +2064,7 @@ div.goal { cursor: default; }
     var it = w.it;
     return '<section class="wotd"><h2 class="label">Günün kelimesi · ' + (w.src === 'rare' ? 'ilginç kelime' : w.src) + '</h2>' +
       '<div class="wcard"><div class="wtop"><b lang="en">' + esc(it.en) + '</b>' +
-      '<span class="e-btns"><button class="spk" data-say="' + esc(it.en) + '" aria-label="Kelimeyi dinle">' + SPEAKER + '</button>' + noteBtn(noteData(it)) + '</span></div>' +
+      '<span class="e-btns"><button class="spk" data-say="' + esc(it.en) + '" aria-label="Kelimeyi dinle">' + SPEAKER + '</button>' + noteBtn(noteData(it)) + '</span></div>' + ipaLine(it.en) +
       '<div class="wtr">' + esc(it.tr) + '</div>' +
       (it.ex ? '<p class="wex" lang="en">' + esc(it.ex) + '</p>' + (it.exTr ? '<p class="wextr">' + esc(it.exTr) + '</p>' : '') : '') +
       '</div>' + (placeSaved() ? '' : '<p class="hint2">Seviye testini çözersen günün kelimesi seviyene göre seçilir.</p>') + '</section>';
@@ -2109,7 +2176,7 @@ div.goal { cursor: default; }
     if (!r.length) return '<p class="hint2">Sonuç bulunamadı.</p>';
     return '<ul class="list dlist">' + r.map(function (d) {
       var say = d.en.replace(/\([^)]*\)/g, '').split(' / ')[0].trim();
-      return '<li class="entry dentry"><div class="e-top"><span class="e-word" lang="en">' + esc(d.en) + '</span><span class="e-btns">' + spkBtn(say) + noteBtn({ en: d.en, tr: d.tr, ex: d.ex }) + '</span></div>' +
+      return '<li class="entry dentry"><div class="e-top"><span class="e-word" lang="en">' + esc(d.en) + '</span><span class="e-btns">' + spkBtn(say) + noteBtn({ en: d.en, tr: d.tr, ex: d.ex }) + '</span></div>' + ipaLine(d.en) +
         '<div class="e-tr">' + esc(d.tr) + '</div>' +
         (d.ex ? '<p class="e-en" lang="en">' + esc(d.ex) + '</p><p class="e-trs">' + esc(d.exTr) + '</p>' : '') +
         '<p class="dsrc">' + esc(d.src) + (STLBL[d.st] ? ' · <span class="dst ' + d.st + '">' + STLBL[d.st] + '</span>' : '') + '</p></li>';
@@ -2388,7 +2455,7 @@ div.goal { cursor: default; }
       nb = '<button class="pbtn wpnote" id="wpnote" aria-pressed="' + on + '">' + noteBtnHTML(on) + '</button>';
     }
     pop.innerHTML = '<div class="wp-top"><b lang="en">' + esc(t) + '</b>' + (r.length && r[0].en.toLowerCase() !== t.toLowerCase() ? '<span class="wp-l" lang="en">→ ' + esc(r[0].en) + '</span>' : '') +
-      '<span class="e-btns">' + spkBtn(say) + '<button class="wp-x" id="wpx" aria-label="Kapat">✕</button></span></div>' +
+      '<span class="e-btns">' + spkBtn(say) + '<button class="wp-x" id="wpx" aria-label="Kapat">✕</button></span></div>' + ipaLine(say) +
       (r.length ? r.map(function (x) { return '<div class="wp-tr">' + esc(x.tr) + '</div><p class="dsrc">' + esc(x.src) + '</p>'; }).join('') : '<p class="hint2">Bu kelime uygulamanın sözlüğünde yok.</p>') + nb;
     pop.hidden = false; popY = window.scrollY;
     if (S.sound) speak(say);
@@ -2487,8 +2554,8 @@ div.goal { cursor: default; }
         body += '<div class="e-yours">Senin cevabın: <s>' + esc(yours) + '</s>' + (y ? ' (anlamı: ' + esc(y.tr) + ')' : '') + '</div>';
       }
     }
-    var say = q.kind === 'irreg' ? it.v.base : (q.kind === 'syn' ? it.a : (SENT[q.kind]) ? fillBlank(it.s, it.a, false) : q.kind === 'sq' ? it.a : q.kind === 'phr' ? it.en.replace(/\([^)]*\)/g, '').trim() : (q.kind === 'spell' || q.kind === 'orig' || q.kind === 'poly' || q.kind === 'ant' ? it.w : it.en));
-    return '<li class="entry k-' + kind + '"><div class="e-top"><span class="e-word" lang="en">' + esc(top) + '</span><span class="e-btns">' + spkBtn(say) + noteBtn(noteData(it)) + flagBtn('r' + S.qs.indexOf(q), q) + '</span></div>' +
+    var say = q.kind === 'irreg' ? it.v.base : (q.kind === 'syn' || q.kind === 'def' ? it.a : q.kind === 'ff' ? it.s : (SENT[q.kind]) ? fillBlank(it.s, it.a, false) : q.kind === 'sq' ? it.a : q.kind === 'phr' ? it.en.replace(/\([^)]*\)/g, '').trim() : (q.kind === 'spell' || q.kind === 'orig' || q.kind === 'poly' || q.kind === 'ant' ? it.w : it.en));
+    return '<li class="entry k-' + kind + '"><div class="e-top"><span class="e-word" lang="en">' + esc(top) + '</span><span class="e-btns">' + spkBtn(say) + noteBtn(noteData(it)) + flagBtn('r' + S.qs.indexOf(q), q) + '</span></div>' + (q.kind === 'ff' ? '' : ipaLine(q.kind === 'irreg' ? it.v.base : top)) +
       '<div class="e-tr">' + esc(sub) + '</div>' + body + '</li>';
   }
   function renderResult() {
@@ -2566,6 +2633,8 @@ div.goal { cursor: default; }
     if (S.screen === 'home') return;
     if (S.screen === 'story') { if (S.fromUnit && UMAP[S.fromUnit]) { S.unit = S.fromUnit; S.fromUnit = null; S.screen = 'unit'; } else S.screen = 'readcat'; render(); return; }
     if (S.screen === 'readcat') { S.screen = 'read'; render(); return; }
+    if (document.getElementById('ipasheet')) { ipaClose(); try { history.pushState({ wd: 1 }, ''); } catch (e) {} return; }
+    if ((S.screen === 'tlq' || S.screen === 'tlres') && S.tl && S.tl.sid) { S.screen = 'sndc'; try { history.pushState({ wd: 1 }, ''); } catch (e) {} render(); return; }
     if ((S.screen === 'cbq' || S.screen === 'cbres') && S.cb && S.cb.mode === 'dik') { S.screen = 'dik'; try { history.pushState({ wd: 1 }, ''); } catch (e) {} render(); return; }
     if (XBACK[S.screen] && XBACK[S.screen] !== 'home') { S.screen = XBACK[S.screen]; try { history.pushState({ wd: 1 }, ''); } catch (e) {} render(); return; }
     if (S.screen === 'quiz') {
@@ -2622,6 +2691,7 @@ div.goal { cursor: default; }
       else if (idx === k) b.classList.add('wrong');
       else b.classList.add('dim');
     });
+    if (q.kind === 'def') app.querySelectorAll('.card.front [data-say]').forEach(function (b) { b.dataset.say = q.it.a; });
     timer = setTimeout(next, k === q.correct ? 500 : 650);
   }
   function normEn(x) { return String(x).toLowerCase().replace(/\([^)]*\)/g, '').replace(/[’']/g, '').replace(/-/g, ' ').replace(/[^a-z ]/g, '').replace(/\s+/g, ' ').trim(); }
@@ -2789,6 +2859,44 @@ div.goal { cursor: default; }
     }
     return CBP[lv] || [];
   }
+  var CB_CAP = null, CB_LOWS = {};
+  function cbCase() {
+    if (CB_CAP) return;
+    CB_CAP = {};
+    var scan = function (txt) {
+      String(txt || '').split(/(?<=[.!?…])\s+|\n+/).forEach(function (sn) {
+        var ws = sn.split(/\s+/);
+        ws.forEach(function (w, i) {
+          if (i === 0 || /^[“"‘'(\[—–-]/.test(w) || /[:;.!?…"”’)—–-]$/.test(ws[i - 1])) return;
+          w = w.replace(/^[^A-Za-z']+|[^A-Za-z']+$/g, '');
+          if (/^[A-Z][a-z]/.test(w)) CB_CAP[w.replace(/['’]s$/, '')] = 1;
+        });
+      });
+    };
+    Object.keys(POOL).forEach(function (k) { (POOL[k] || []).forEach(function (it) { if (it && it.ex) scan(it.ex); }); });
+    var low = {};
+    Object.keys(POOL).forEach(function (k) { (POOL[k] || []).forEach(function (it) { String(it && it.ex || '').split(/\s+/).forEach(function (w) { w = w.replace(/^[^A-Za-z']+|[^A-Za-z']+$/g, ''); if (/^[a-z]/.test(w)) low[w] = 1; }); }); });
+    Object.keys(POOL).forEach(function (k) { (POOL[k] || []).forEach(function (it) { if (it && typeof it.en === 'string') it.en.split(/[\s\/,()]+/).forEach(function (w) { if (/^[a-z]/.test(w)) low[w.replace(/[^a-z']/g, '')] = 1; }); }); });
+    Object.keys(CB_CAP).forEach(function (w) { if (low[w.toLowerCase()]) delete CB_CAP[w]; });
+    CB_LOWS = low;
+    try { STORIES.forEach(function (st) { Object.keys(st.names || {}).forEach(function (n) { if (!low[n.toLowerCase()]) CB_CAP[n] = 1; }); }); } catch (e) {}
+  }
+  // İlk kelimenin büyük harfi ipucu vermesin: özel ad ve I değilse küçük göster
+  function cbKeepCap(w) {
+    cbCase();
+    var b = w.replace(/['’]s$/, '');
+    if (/^I(['’].*)?$/.test(w) || CB_CAP[b]) return true;
+    if (/^(Sorry|Owls|Dinosaurs|Smartphones|Justice|Pollution)$/.test(b)) return false;
+    var l = b.toLowerCase(), c = [l, l.replace(/s$/, ''), l.replace(/es$/, ''), l.replace(/ies$/, 'y'), l.replace(/ing$/, ''), l.replace(/ing$/, 'e'), l.replace(/([a-z])\1ing$/, '$1'), l.replace(/ed$/, ''), l.replace(/ed$/, 'e'), l.replace(/ion$/, ''), l.replace(/ion$/, 'e'), l.replace(/al$/, '')];
+    for (var i = 0; i < c.length; i++) if (CB_LOWS[c[i]]) return false;
+    return true;
+  }
+  function cbShow(it, k, pos) {
+    var w = it.w[k];
+    if (pos === 0) return w.charAt(0).toUpperCase() + w.slice(1);
+    if (k === 0 && !cbKeepCap(w)) return w.charAt(0).toLowerCase() + w.slice(1);
+    return w;
+  }
   function cbItem(it) {
     var idx = it.w.map(function (_, i) { return i; }), order = idx, tries = 0;
     var same = function (o) { return o.map(function (k) { return it.w[k]; }).join(' ') === it.w.join(' '); };
@@ -2813,7 +2921,7 @@ div.goal { cursor: default; }
     app.innerHTML = '<div class="home">' +
       '<div><div class="toprow">' + backBtn('home') + '</div><h1 class="title">Cümle kur</h1>' +
       '<p class="seen">Türkçe cümleye bak, İngilizcesini kur. Her turda 10 cümle.</p></div>' +
-      tipHTML('cb', 'İlk kelime büyük harfle başlar, nokta ya da soru işareti sonda hazırdır. Yanlış koyduğun kelimeye dokunursan geri gider.') + cbModeHTML() +
+      tipHTML('cb2', 'Başa koyduğun kelime kendiliğinden büyük harfle yazılır; nokta ya da soru işareti sonda hazırdır. Yanlış koyduğun kelimeye dokunursan geri gider.') + cbModeHTML() +
       '<section><div class="levels">' + rows + '</div></section></div>';
   };
   XBACK.cb = 'home';
@@ -2823,10 +2931,10 @@ div.goal { cursor: default; }
     q.pick.forEach(function (k) { used[k] = 1; });
     var full = q.pick.length === it.w.length;
     var line = q.pick.map(function (k, j) {
-      return '<button class="cbw' + (q.res ? (it.w[k] === it.w[j] ? ' ok' : ' bad') : '') + '" data-cbu="' + j + '"' + (q.res ? ' disabled' : '') + ' lang="en">' + esc(it.w[k]) + '</button>';
+      return '<button class="cbw' + (q.res ? (it.w[k].toLowerCase() === it.w[j].toLowerCase() ? ' ok' : ' bad') : '') + '" data-cbu="' + j + '"' + (q.res ? ' disabled' : '') + ' lang="en">' + esc(cbShow(it, k, j)) + '</button>';
     }).join('') + '<span class="cbend">' + esc(it.end) + '</span>';
     var bank = q.order.map(function (k) {
-      return '<button class="cbw" data-cbt="' + k + '" lang="en"' + (used[k] || q.res ? ' disabled' : '') + (used[k] ? ' style="visibility:hidden"' : '') + '>' + esc(it.w[k]) + '</button>';
+      return '<button class="cbw" data-cbt="' + k + '" lang="en"' + (used[k] || q.res ? ' disabled' : '') + (used[k] ? ' style="visibility:hidden"' : '') + '>' + esc(cbShow(it, k, -1)) + '</button>';
     }).join('');
     var fb = '';
     if (q.res === 'ok') fb = '<div class="tfb ok"><span>✓ Doğru!</span></div>';
@@ -2844,7 +2952,7 @@ div.goal { cursor: default; }
   XBACK.cbq = 'cb';
   function cbCheck(skip) {
     var c = S.cb, q = c.qs[c.i]; if (q.res) return;
-    var ok = !skip && q.pick.map(function (k) { return q.it.w[k]; }).join(' ') === q.it.w.join(' ');
+    var ok = !skip && q.pick.map(function (k) { return q.it.w[k]; }).join(' ').toLowerCase() === q.it.w.join(' ').toLowerCase();
     if (skip) q.pick = [];
     q.res = skip ? 'skip' : ok ? 'ok' : 'bad';
     record(q.it, ok, 'cb');
@@ -3705,11 +3813,18 @@ div.goal { cursor: default; }
     poly: 'Olmayan anlamı bul', ant: 'hot ↔ cold', simile: 'as … as kalıpları', idiom: 'Kalıplaşmış sözler', phrasal: 'give up, look after…', prep: 'in, on, at',
     form: 'happy → happiness', coll: 'make, do, take…', ukus: 'flat / apartment', num: 'quarter past, £12.50', ff: 'actual ≠ aktüel', def: 'Tanımdan kelimeyi bul' };
   var SP_GROUPS = [
+    ['Telaffuz', ['@snd', '@tl-mp', '@tl-ipar', '@tl-sil', '@tl-str', '@tl-mis']],
     ['Gramer ve yapı', ['@grammar', 'irreg', 'prep', 'form', 'phrasal', 'coll', '@cb']],
     ['Kelime ve anlam', ['syn', 'ant', 'poly', 'spell', 'ff', 'def']],
     ['Deyim ve söz', ['idiom', 'simile']],
     ['Dil ve kültür', ['orig', 'ukus', 'num']]];
   function spTile(id) {
+    if (id === '@snd') return toolRow('snd', 'θ', 'Sesler', 'θ, æ, ə… ağız nasıl durur');
+    if (id === '@tl-mp') return toolRow('tl-mp', '≈', 'Hangisini duydun?', 'ship / sheep');
+    if (id === '@tl-ipar') return toolRow('tl-ipar', '/ə/', 'IPA okuma', '/θɪŋk/ = ?');
+    if (id === '@tl-sil') return toolRow('tl-sil', 'k̶', 'Sessiz harfler', 'knife, island');
+    if (id === '@tl-str') return toolRow('tl-str', 'ˈ', 'Vurgu', 'PHOto, phoTOgraphy');
+    if (id === '@tl-mis') return toolRow('tl-mis', '!', 'Sık yanlış okunan', 'comfortable, recipe');
     if (id === '@grammar') { var gt = GRAMS.reduce(function (s, g) { return s + POOL[g.id].length; }, 0); return toolRow('grammar', 'Grm', 'Gramer testleri', GRAMS.length + ' test · ' + gt + ' soru'); }
     if (id === '@cb') return toolRow('cb', 'Cüm', 'Cümle kur', 'Kelimeleri diz ya da yaz');
     var m = MODES.filter(function (x) { return x.id === id; })[0];
@@ -3772,6 +3887,7 @@ div.goal { cursor: default; }
   XBACK.levels = 'home';
   function x6Click(t) {
     var d = t.dataset;
+    if (tlClick(t)) return true;
     if (hsClick(t)) return true;
     if (d.acc) { var y0 = window.scrollY || 0, k0 = d.acc, el = t.closest('.acc'); ACC[k0] = !(el && el.classList.contains('open')); save('kelime-acc', ACC); render(); try { window.scrollTo(0, y0); } catch (e) {} return true; }
     if (d.ptab) { var y1 = window.scrollY || 0; S.ptab = d.ptab; render(); try { window.scrollTo(0, y1); } catch (e) {} return true; }
@@ -4028,6 +4144,274 @@ div.goal { cursor: default; }
       (c.bad + c.skip ? '<button class="primary wide" id="plfix">Yanlış ve boşları çalış (' + (c.bad + c.skip) + ')</button>' : '') +
       '<ul class="list">' + (items.length ? items.map(function (q) { return entryHTML(q, tab); }).join('')
         : '<li class="empty">' + (tab === 'bad' ? 'Hiç yanlışın yok.' : tab === 'skip' ? 'Hiç boş bırakmadın.' : 'Doğru cevap yok.') + '</li>') + '</ul></section>';
+  }
+
+
+  // ---------- v87: okunuş (IPA), Sesler dersi, telaffuz testleri ----------
+  var IPA = window.KELIME_IPA || {}, TL = window.KELIME_TL || { sounds: [], silent: [], stress: [], mis: [] };
+  var IPA_ON = load('kelime-ipa', true) !== false;
+  var SNDMAP = {}; TL.sounds.forEach(function (s) { SNDMAP[s.id] = s; });
+  // Türkçeye yabancı sesler (ders kartı olanlar) ve kolay sesler (Türkçede karşılığı olan)
+  var IPA_HARD = [['iː', 'ii'], ['uː', 'uu'], ['ɑː', 'aa'], ['ɝː', 'er'], ['eɪ', 'ei'], ['oʊ', 'ou'], ['ɪ', 'ii'], ['ʊ', 'uu'], ['ɑ', 'aa'], ['ɚ', 'er'],
+    ['θ', 'th'], ['ð', 'dh'], ['æ', 'ae'], ['ʌ', 'uh'], ['ə', 'schwa'], ['ŋ', 'ng'], ['w', 'w'], ['r', 'r']];
+  var IPA_EASY = { 'aɪ': 'Türkçedeki “ay”: my, time', 'aʊ': '“av” değil “au”: now, house', 'ɔɪ': 'Türkçedeki “oy”: boy', 'ɔː': 'Uzun, yuvarlak bir “o”: law, talk',
+    'ʃ': 'Türkçedeki “ş”: she', 'tʃ': 'Türkçedeki “ç”: chair', 'dʒ': 'Türkçedeki “c”: job', 'ʒ': 'Türkçedeki “j”: measure', 'j': 'Türkçedeki “y”: yes', 'e': 'Türkçedeki “e”: bed' };
+  function ipaOf(en) { if (!en) return null; var k = String(en).toLowerCase(); return IPA[k] || IPA[k.replace(/\([^)]*\)/g, '').trim()] || null; }
+  function ipaTokens(ip) {
+    var out = [], i = 0, easy = ['tʃ', 'dʒ', 'aɪ', 'aʊ', 'ɔɪ', 'ɔː'];
+    while (i < ip.length) {
+      var hit = null, k;
+      for (k = 0; k < IPA_HARD.length; k++) if (ip.substr(i, IPA_HARD[k][0].length) === IPA_HARD[k][0]) { hit = { t: IPA_HARD[k][0], id: IPA_HARD[k][1] }; break; }
+      if (!hit) for (k = 0; k < easy.length; k++) if (ip.substr(i, easy[k].length) === easy[k]) { hit = { t: easy[k] }; break; }
+      if (!hit) hit = { t: ip.charAt(i) };
+      // ɝː ve ɚ: ardından r gelmez; “eɪ”, “oʊ” içindeki e/o tek başına sayılmaz
+      out.push(hit); i += hit.t.length;
+    }
+    return out;
+  }
+  function ipaSpan(ip) {
+    return ipaTokens(ip).map(function (t) { return t.id ? '<span class="sy">' + esc(t.t) + '</span>' : esc(t.t); }).join('');
+  }
+  function ipaLine(en, live) {
+    if (!IPA_ON) return '';
+    var ip = ipaOf(en); if (!ip) return '';
+    return live === false ? '<span class="ipa">/' + ipaSpan(ip) + '/</span>'
+      : '<button class="ipa" data-ipa="' + esc(en) + '" aria-label="Okunuş: ' + esc(ip) + '. Seslerin açıklaması için dokun.">/' + ipaSpan(ip) + '/</button>';
+  }
+  function ipaPop(en) {
+    var ip = ipaOf(en); if (!ip) return;
+    ipaClose();
+    var seen = {}, hard = [], easy = [];
+    ipaTokens(ip).forEach(function (t) {
+      if (t.id && SNDMAP[t.id] && !seen[t.id]) { seen[t.id] = 1; hard.push(t); }
+      else if (!t.id && IPA_EASY[t.t] && !seen[t.t]) { seen[t.t] = 1; easy.push(t); }
+    });
+    var inQuiz = S.screen === 'quiz';
+    var rows = hard.map(function (t) {
+      var s = SNDMAP[t.id];
+      return '<div class="ipr"><b class="ips">' + esc(s.sym) + '</b><div><b>' + esc(s.name) + '</b><p>' + esc(s.mouth.split('. ')[0].replace(/\.$/, '')) + '.</p>' +
+        (inQuiz ? '' : '<button class="iplink" data-sndc="' + s.id + '">Sesler dersinde aç ›</button>') + '</div></div>';
+    }).join('') + easy.map(function (t) { return '<div class="ipr easy"><b class="ips">' + esc(t.t) + '</b><div><p>' + esc(IPA_EASY[t.t]) + '</p></div></div>'; }).join('');
+    var d = document.createElement('div');
+    d.className = 'ipasheet'; d.id = 'ipasheet';
+    d.innerHTML = '<div class="ipa-in" role="dialog" aria-label="Okunuş"><div class="ipa-top"><b lang="en">' + esc(en) + '</b><span class="ipa">/' + ipaSpan(ip) + '/</span>' +
+      '<button class="spk" data-say="' + esc(en) + '" aria-label="Dinle">' + SPEAKER + '</button><button class="wp-x" data-ipax="1" aria-label="Kapat">✕</button></div>' +
+      (rows || '<p class="hint2">Bu kelimede Türkçeye yabancı bir ses yok.</p>') +
+      '<p class="ipleg"><b>ˈ</b> sonraki hece vurgulu · <b>ː</b> önceki ses uzun · <span class="sy">mavi</span> sesler Türkçede yok</p></div>';
+    d.addEventListener('click', function (e) {
+      if (e.target === d) { ipaClose(); return; }
+      var b = e.target.closest ? e.target.closest('button') : null; if (!b) return;
+      if (b.dataset.ipax) ipaClose();
+      else if (b.dataset.say) { try { unlockAudio(); } catch (x) {} speak(b.dataset.say); }
+      else if (b.dataset.sndc) { ipaClose(); S.snd = b.dataset.sndc; S.screen = 'sndc'; render(); try { window.scrollTo(0, 0); } catch (x) {} }
+    });
+    document.body.appendChild(d);
+  }
+  function ipaClose() { var x = document.getElementById('ipasheet'); if (x) x.remove(); }
+
+  // ---------- Sesler dersi ----------
+  var TLP = load('kelime-tl', {}); if (!TLP || typeof TLP !== 'object') TLP = {};
+  function tlStat(type, k) { return (TLP[type] || {})[k]; }
+  function sndScore(s) {
+    var n = 0, ok = 0;
+    s.pairs.forEach(function (p) { var st = tlStat('mp', 'mp|' + p[0] + '|' + p[3]); if (st) { n++; if (st.last) ok++; } });
+    return { n: n, ok: ok };
+  }
+  XS.snd = function () {
+    var rows = TL.sounds.map(function (s) {
+      var sc = sndScore(s);
+      return '<button class="lv nav sndrow" data-sndc="' + s.id + '"><span class="code">' + esc(s.sym) + '</span><span class="nm">' + esc(s.name) +
+        '<small>' + s.ex.slice(0, 3).map(function (e) { return e[0]; }).join(', ') + '</small></span>' +
+        '<span class="meta">' + (s.pairs.length ? (sc.n ? '<b>' + sc.ok + '/' + s.pairs.length + '</b><i>çift doğru</i>' : '<i>Henüz yok</i>') : '<i>Ders</i>') + '</span></button>';
+    }).join('');
+    app.innerHTML = '<div class="home"><div><div class="toprow">' + backBtn('special', 'Özel testler') + '</div><h1 class="title">Sesler</h1>' +
+      '<p class="seen">Türkçede olmayan ya da farklı okunan ' + TL.sounds.length + ' ses. Her birinde ağız nasıl durur, örnekler ve Türklerin sık yaptığı hata var.</p></div>' +
+      tipHTML('snd', 'Okunuşlar Amerikan İngilizcesine göre yazıldı; uygulamadaki ses de Amerikan.') +
+      '<section><div class="levels">' + rows + '</div></section></div>';
+  };
+  XBACK.snd = 'special';
+  XS.sndc = function () {
+    var i = 0; TL.sounds.forEach(function (s, k) { if (s.id === S.snd) i = k; });
+    var s = TL.sounds[i]; if (!s) { S.screen = 'snd'; render(); return; }
+    var ex = s.ex.map(function (e) { return '<div class="exr">' + spkBtn(e[0]) + '<b lang="en">' + esc(e[0]) + '</b><span class="i">/' + ipaSpan(e[2]) + '/</span><span class="t">' + esc(e[1]) + '</span></div>'; }).join('');
+    var pr = s.pairs.slice(0, 3).map(function (p) {
+      return '<div class="exr pair">' + spkBtn(p[0]) + '<b lang="en">' + esc(p[0]) + '</b><span class="t">' + esc(p[1]) + '</span><span class="vs">≠</span>' +
+        spkBtn(p[3]) + '<b lang="en">' + esc(p[3]) + '</b><span class="t">' + esc(p[4]) + '</span></div>';
+    }).join('');
+    app.innerHTML = '<div class="home"><div><div class="toprow">' + backBtn('snd', 'Sesler') + '<span class="cbn">' + (i + 1) + ' / ' + TL.sounds.length + '</span></div>' +
+      '<p class="kicker">Ses</p><div class="sbig">' + esc(s.sym) + '</div><h1 class="title" style="margin-top:0">' + esc(s.name) + '</h1></div>' +
+      '<div class="mouth"><b>Ağız nasıl durur?</b><br>' + esc(s.mouth) + '</div>' +
+      '<section><h2 class="label">Örnekler</h2><div class="exl">' + ex + '</div></section>' +
+      '<div class="warn"><b>Türkler genelde:</b> ' + esc(s.warn) + '</div>' +
+      (pr ? '<section><h2 class="label">Karıştırılan çiftler</h2><div class="exl">' + pr + '</div></section>' : '') +
+      (s.pairs.length ? '<button class="primary wide" data-tlgo="mp" data-tls="' + s.id + '">Hangisini duydun? · ' + esc(s.sym) + ' testi</button>' : '') +
+      '<div class="sndnav">' + (i > 0 ? '<button class="ghost" data-sndc="' + TL.sounds[i - 1].id + '">‹ ' + esc(TL.sounds[i - 1].sym) + '</button>' : '<span></span>') +
+      (i < TL.sounds.length - 1 ? '<button class="ghost" data-sndc="' + TL.sounds[i + 1].id + '">' + esc(TL.sounds[i + 1].sym) + ' ›</button>' : '<span></span>') + '</div></div>';
+  };
+  XBACK.sndc = 'snd';
+
+  // ---------- telaffuz testleri ----------
+  var TL_NAME = { mp: 'Hangisini duydun?', ipar: 'IPA okuma', sil: 'Sessiz harfler', str: 'Vurgu', mis: 'Sık yanlış okunan' };
+  function tlWeight(type, k) { var st = tlStat(type, k); return !st ? 2 : st.last ? 0 : 3; }
+  function tlPick(type, list, n, keyOf) {
+    return shuffle(list.slice()).sort(function (a, b) { return tlWeight(type, keyOf(b)) - tlWeight(type, keyOf(a)); }).slice(0, n);
+  }
+  var IPAR_POOL = null;
+  function iparPool() {
+    if (IPAR_POOL) return IPAR_POOL;
+    var seen = {}; IPAR_POOL = [];
+    ['A1', 'A2', 'B1'].forEach(function (lv) {
+      (POOL[lv] || []).forEach(function (it) {
+        var w = it.en; if (!/^[a-z]{3,9}$/.test(w) || seen[w]) return;
+        var ip = ipaOf(w); if (!ip) return;
+        seen[w] = 1; IPAR_POOL.push({ w: w, ip: ip, tr: it.tr });
+      });
+    });
+    return IPAR_POOL;
+  }
+  function tlBuild(type, sid, items) {
+    var qs = [];
+    if (type === 'mp') {
+      var ps = [];
+      TL.sounds.forEach(function (s) { if (!sid || s.id === sid) s.pairs.forEach(function (p) { ps.push({ p: p, s: s }); }); });
+      if (items) ps = items;
+      var pick = tlPick('mp', ps, 10, function (x) { return 'mp|' + x.p[0] + '|' + x.p[3]; });
+      while (pick.length < 10 && ps.length && !items) pick.push(ps[Math.floor(Math.random() * ps.length)]);
+      qs = pick.map(function (x) {
+        var a = [x.p[0], x.p[1], x.p[2]], b = [x.p[3], x.p[4], x.p[5]], t = Math.random() < 0.5 ? 0 : 1, o = Math.random() < 0.5 ? [a, b] : [b, a];
+        var say = t === 0 ? a : b;
+        return { type: 'mp', k: 'mp|' + x.p[0] + '|' + x.p[3], src: x, sym: x.s.sym, say: say[0], opts: o, ans: o[0][0] === say[0] ? 0 : 1 };
+      });
+    } else if (type === 'ipar') {
+      var pool = iparPool();
+      qs = (items || tlPick('ipar', pool, 10, function (x) { return 'ipar|' + x.w; })).map(function (x) {
+        var c = pool.filter(function (y) { return y.w !== x.w && y.w.charAt(0) === x.w.charAt(0) && Math.abs(y.w.length - x.w.length) <= 2 && y.ip !== x.ip; });
+        if (c.length < 3) c = pool.filter(function (y) { return y.w !== x.w && Math.abs(y.w.length - x.w.length) <= 2; });
+        var o = shuffle([x.w].concat(shuffle(c).slice(0, 3).map(function (y) { return y.w; })));
+        return { type: 'ipar', k: 'ipar|' + x.w, src: x, w: x.w, ip: x.ip, tr: x.tr, opts: o, ans: o.indexOf(x.w) };
+      });
+    } else if (type === 'sil') {
+      qs = (items || tlPick('sil', TL.silent, 10, function (x) { return 'sil|' + x[0]; })).map(function (x) {
+        return { type: 'sil', k: 'sil|' + x[0], src: x, w: x[0], ix: x[1], tr: x[2], ip: x[3], sel: [] };
+      });
+    } else if (type === 'str') {
+      qs = (items || tlPick('str', TL.stress, 10, function (x) { return 'str|' + x[0]; })).map(function (x) {
+        return { type: 'str', k: 'str|' + x[0], src: x, w: x[0], syl: x[1], si: x[2], tr: x[3], ip: x[4] };
+      });
+    } else if (type === 'mis') {
+      qs = (items || tlPick('mis', TL.mis, 10, function (x) { return 'mis|' + x[0]; })).map(function (x) {
+        var o = shuffle([x[1]].concat(x[2]));
+        return { type: 'mis', k: 'mis|' + x[0], src: x, w: x[0], ip: x[1], tr: x[3], note: x[4], opts: o, ans: o.indexOf(x[1]) };
+      });
+    }
+    return qs;
+  }
+  function tlStart(type, sid, items) {
+    var qs = tlBuild(type, sid, items);
+    if (!qs.length) return;
+    S.tl = { type: type, sid: sid || '', qs: qs, i: 0 };
+    S.screen = 'tlq';
+    try { history.pushState({ wd: 1 }, ''); } catch (e) {}
+    render();
+  }
+  function tlSay(text, slow) { dikSay(text, slow); }
+  function tlDone(q, ok) {
+    q.res = ok ? 'ok' : 'bad';
+    var m = TLP[q.type] || (TLP[q.type] = {}), st = m[q.k] || (m[q.k] = { n: 0, ok: 0 });
+    st.n++; if (ok) st.ok++; st.last = ok ? 1 : 0; st.t = Date.now();
+    save('kelime-tl', TLP);
+    try { remMeta(remDay()); } catch (e) {}
+    if (q.type !== 'mp' && S.sound) tlSay(q.w, false);
+  }
+  XS.tlq = function () {
+    var c = S.tl; if (!c) { S.screen = 'special'; render(); return; }
+    var q = c.qs[c.i], n = c.qs.length, body = '', fb = '';
+    var back = c.sid ? backBtn('sndc', 'Sesler') : backBtn('special', 'Özel testler');
+    if (q.type === 'mp') {
+      body = '<div class="lisbox dikbox"><button class="bigspk" id="tlplay" aria-label="Kelimeyi dinle">' + SPEAKER + '</button><span class="hint2">' + (q.res ? 'Seçeneklere dokunup ikisini de dinleyebilirsin' : 'Dinle, duyduğun kelimeyi seç') + '</span>' +
+        '<button class="pbtn" id="tlslow">Yavaş dinle</button></div>' +
+        '<div class="mp">' + q.opts.map(function (o, k) {
+          var cls = q.res ? (k === q.ans ? ' right' : k === q.pick ? ' wrong' : ' dim') : '';
+          return '<button class="opt mpo' + cls + '" data-tlo="' + k + '"><b lang="en">' + esc(o[0]) + '</b><i>/' + esc(o[2]) + '/</i><small>' + esc(o[1]) + '</small></button>';
+        }).join('') + '</div>';
+      if (q.res) fb = q.res === 'ok' ? '✓ Doğru! Duyduğun: <b>' + esc(q.say) + '</b>' : '✗ Duyduğun: <b>' + esc(q.say) + '</b> /' + esc(q.opts[q.ans][2]) + '/';
+    } else if (q.type === 'ipar') {
+      body = '<p class="sub2 tlp">Bu okunuş hangi kelimenin?</p><div class="ipaw" lang="en">/' + ipaSpan(q.ip) + '/</div>' +
+        '<section class="opts">' + q.opts.map(function (o, k) {
+          var cls = q.res ? (k === q.ans ? ' right' : k === q.pick ? ' wrong' : ' dim') : '';
+          return '<button class="opt' + cls + '" data-tlo="' + k + '"><span class="k">' + 'ABCD'[k] + '</span><span lang="en">' + esc(o) + '</span></button>';
+        }).join('') + '</section>';
+      if (q.res) fb = (q.res === 'ok' ? '✓ Doğru! ' : '✗ Doğrusu: ') + '<b>' + esc(q.w) + '</b> (' + esc(q.tr) + ')';
+    } else if (q.type === 'sil') {
+      body = '<p class="sub2 tlp">Hangi harf okunmuyor?</p><div class="ltrs" lang="en">' + q.w.split('').map(function (ch, k) {
+        var on = q.sel.indexOf(k) >= 0, cls = on ? ' sel' : '';
+        if (q.res) cls = q.ix.indexOf(k) >= 0 ? (on ? ' right' : ' miss') : (on ? ' wrong' : '');
+        return '<button class="lt' + cls + '" data-tll="' + k + '"' + (q.res ? ' disabled' : '') + '>' + esc(ch) + '</button>';
+      }).join('') + '</div><p class="hint3">' + (q.res ? '/' + ipaSpan(q.ip) + '/ · ' + esc(q.tr) : 'Okunmayan ' + (q.ix.length > 1 ? q.ix.length + ' harfe' : 'harfe') + ' dokun, sonra kontrol et') + '</p>';
+      if (q.res) fb = (q.res === 'ok' ? '✓ Doğru! ' : '✗ ') + 'Okunmayan: <b>' + q.ix.map(function (k) { return q.w.charAt(k); }).join(', ') + '</b>';
+    } else if (q.type === 'str') {
+      body = '<h1 class="word tlw" lang="en">' + esc(q.w) + '</h1><p class="sub2 tlp">Vurgu hangi hecede?</p><div class="syl" lang="en">' + q.syl.map(function (h, k) {
+        var cls = q.res ? (k === q.si ? ' right' : k === q.pick ? ' wrong' : '') : '';
+        return '<button class="sy2' + cls + '" data-tlh="' + k + '"' + (q.res ? ' disabled' : '') + '>' + esc(h) + '</button>';
+      }).join('') + '</div><p class="hint3">' + (q.res ? '/' + ipaSpan(q.ip) + '/ · ' + esc(q.tr) : 'Vurgulu heceye dokun') + '</p>';
+      if (q.res) fb = (q.res === 'ok' ? '✓ Doğru! ' : '✗ ') + 'Vurgu: <b>' + q.syl.map(function (h, k) { return k === q.si ? h.toUpperCase() : h; }).join('-') + '</b>';
+    } else if (q.type === 'mis') {
+      body = '<h1 class="word tlw" lang="en">' + esc(q.w) + '</h1><p class="sub2 tlp">Doğru okunuşu hangisi?</p>' +
+        '<section class="opts optipa">' + q.opts.map(function (o, k) {
+          var cls = q.res ? (k === q.ans ? ' right' : k === q.pick ? ' wrong' : ' dim') : '';
+          return '<button class="opt' + cls + '" data-tlo="' + k + '"><span class="k">' + 'ABCD'[k] + '</span><span>/' + esc(o) + '/</span></button>';
+        }).join('') + '</section>';
+      if (q.res) fb = (q.res === 'ok' ? '✓ Doğru! ' : '✗ ') + esc(q.note);
+    }
+    var acts = q.res ? '<button class="primary" id="tlnext">' + (c.i + 1 < n ? 'Sonraki ›' : 'Sonucu gör') + '</button>'
+      : (q.type === 'sil' ? '<button class="primary" id="tlchk"' + (q.sel.length ? '' : ' disabled') + '>Kontrol et</button>' : '') + '<button class="ghost" id="tlpas">Boş bırak</button>';
+    app.innerHTML = '<div class="home tlq">' +
+      '<div class="toprow">' + back + '<span class="cbn">' + (c.i + 1) + ' / ' + n + '</span></div>' +
+      '<p class="kicker">' + TL_NAME[q.type] + (q.type === 'mp' ? ' · ' + esc(q.sym) : '') + '</p>' + body +
+      (fb ? '<div class="cbfb ' + (q.res === 'ok' ? 'ok' : 'bad') + '">' + fb + '</div>' : '') +
+      '<div class="tlacts">' + acts + '</div></div>';
+    if (q.type === 'mp' && !q.res && !q.played) { q.played = 1; tlSay(q.say, false); }
+  };
+  XBACK.tlq = 'special';
+  XS.tlres = function () {
+    var c = S.tl, ok = c.qs.filter(function (q) { return q.res === 'ok'; }).length, n = c.qs.length, pct = Math.round(ok / n * 100);
+    var bad = c.qs.filter(function (q) { return q.res !== 'ok'; });
+    var line = function (q) {
+      var w = q.type === 'mp' ? q.say : q.w, ip = q.type === 'mp' ? q.opts[q.ans][2] : q.ip;
+      var extra = q.type === 'mp' ? 'diğeri: ' + q.opts[1 - q.ans][0] : q.type === 'str' ? q.syl.map(function (h, k) { return k === q.si ? h.toUpperCase() : h; }).join('-') : q.type === 'sil' ? 'okunmayan: ' + q.ix.map(function (k) { return q.w.charAt(k); }).join(', ') : (q.tr || '');
+      return '<li class="entry k-bad"><div class="e-top"><span class="e-word" lang="en">' + esc(w) + '</span><span class="e-btns">' + spkBtn(w) + '</span></div><div class="e-tr">/' + ipaSpan(ip) + '/</div><p class="e-note">' + esc(extra) + '</p></li>';
+    };
+    app.innerHTML = '<div class="home"><div><div class="toprow">' + (c.sid ? backBtn('sndc', 'Sesler') : backBtn('special', 'Özel testler')) + '</div>' +
+      '<p class="kicker">' + TL_NAME[c.type] + '</p><h1 class="title">%' + pct + '</h1><p class="seen"><b>' + ok + ' / ' + n + '</b> doğru.</p></div>' +
+      (bad.length ? '<section><h2 class="label">Yanlış ya da boş</h2><ul class="list">' + bad.map(line).join('') + '</ul></section>' : '<p class="goaldone">Hepsi doğru! ✓</p>') +
+      '<div class="actions">' + (bad.length ? '<button class="primary" id="tlredo">Yanlış ve boşları tekrar sor (' + bad.length + ')</button>' : '') +
+      '<button class="ghost" data-tlgo="' + c.type + '"' + (c.sid ? ' data-tls="' + c.sid + '"' : '') + '>Yeni sorular</button>' +
+      (c.sid ? '<button class="ghost" data-sndc="' + c.sid + '">Sese dön</button>' : '<button class="ghost" data-go="special">Özel testler</button>') + '</div></div>';
+  };
+  XBACK.tlres = 'special';
+  function tlClick(t) {
+    var d = t.dataset, c = S.tl;
+    if (d.ipa) { ipaPop(d.ipa); return true; }
+    if (d.ipax) { ipaClose(); return true; }
+    if (d.sndc) { ipaClose(); S.snd = d.sndc; S.screen = 'sndc'; render(); try { window.scrollTo(0, 0); } catch (e) {} return true; }
+    if (d.tlgo) { tlStart(d.tlgo, d.tls || ''); return true; }
+    if (d.go && d.go.indexOf('tl-') === 0) { tlStart(d.go.slice(3)); return true; }
+    if (d.ipaon) { IPA_ON = d.ipaon === '1'; save('kelime-ipa', IPA_ON); render(); return true; }
+    if (S.screen === 'tlres' && t.id === 'tlredo') { tlStart(c.type, c.sid, c.qs.filter(function (q) { return q.res !== 'ok'; }).map(function (q) { return q.src; })); return true; }
+    if (S.screen !== 'tlq' || !c) return false;
+    var q = c.qs[c.i];
+    if (t.id === 'tlplay' || t.id === 'tlslow') { tlSay(q.say, t.id === 'tlslow'); return true; }
+    if (t.id === 'tlnext') { if (c.i + 1 < c.qs.length) { c.i++; render(); } else { S.screen = 'tlres'; render(); } try { window.scrollTo(0, 0); } catch (e) {} return true; }
+    if (t.id === 'tlpas' && !q.res) { q.pick = -1; tlDone(q, false); q.res = 'skip'; render(); return true; }
+    if (d.tlo !== undefined && d.tlo !== '') {
+      var k = +d.tlo;
+      if (q.res) { if (q.type === 'mp') tlSay(q.opts[k][0], false); return true; }
+      q.pick = k; tlDone(q, k === q.ans); render(); return true;
+    }
+    if (d.tll !== undefined && d.tll !== '' && !q.res) { var l = +d.tll, ix = q.sel.indexOf(l); if (ix >= 0) q.sel.splice(ix, 1); else q.sel.push(l); render(); return true; }
+    if (t.id === 'tlchk' && !q.res) { var a = q.sel.slice().sort().join(','), b = q.ix.slice().sort().join(','); tlDone(q, a === b); render(); return true; }
+    if (d.tlh !== undefined && d.tlh !== '' && !q.res) { q.pick = +d.tlh; tlDone(q, q.pick === q.si); render(); return true; }
+    return false;
   }
 
   // ---------- olaylar ----------
