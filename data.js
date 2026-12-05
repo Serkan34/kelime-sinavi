@@ -498,7 +498,7 @@ oven|fırın|The cake is in the oven.|Kek fırında.
 recipe|yemek tarifi|This recipe is very easy.|Bu yemek tarifi çok kolay.
 menu|menü|Can I see the menu, please?|Menüyü görebilir miyim lütfen?
 delicious|çok lezzetli|The soup is delicious.|Çorba çok lezzetli.
-healthy|sağlıklı|Fruit is healthy food.|Meyve sağlıklı bir yiyecektir.
+healthy|sağlıklı|Fruit is a healthy food.|Meyve sağlıklı bir yiyecektir.
 snack|atıştırmalık|I eat a snack after school.|Okuldan sonra bir atıştırmalık yerim.
 cough|öksürük|I have a bad cough.|Kötü bir öksürüğüm var.
 pain|ağrı, acı|I have a pain in my back.|Sırtımda bir ağrı var.
@@ -1527,7 +1527,7 @@ sincere|içten|Please accept my sincere apologies.|Lütfen içten özürlerimi k
 spontaneous|kendiliğinden, plansız|The crowd burst into spontaneous applause.|Kalabalık kendiliğinden alkışa boğuldu.
 steady|istikrarlı, sabit|Prices have remained steady this year.|Fiyatlar bu yıl sabit kaldı.
 surplus|fazlalık|The farm sells its surplus milk.|Çiftlik fazla sütünü satıyor.
-tedious|sıkıcı ve yorucu|Filling in the forms was tedious work.|Formları doldurmak sıkıcı ve yorucu bir işti.
+tedious|sıkıcı ve yorucu|Filling in the forms was a tedious job.|Formları doldurmak sıkıcı ve yorucu bir işti.
 tenant|kiracı|The tenant pays the rent on the first of the month.|Kiracı kirayı ayın birinde ödüyor.
 testify|tanıklık etmek|She agreed to testify in court.|Mahkemede tanıklık etmeyi kabul etti.
 tolerate|tahammül etmek|I cannot tolerate rudeness.|Kabalığa tahammül edemem.
