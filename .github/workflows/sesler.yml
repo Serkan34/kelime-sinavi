@@ -1,0 +1,56 @@
+name: Sesleri uret
+on: workflow_dispatch
+permissions:
+  contents: write
+jobs:
+  uret:
+    runs-on: ubuntu-latest
+    timeout-minutes: 300
+    strategy:
+      fail-fast: false
+      matrix:
+        parca: [0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19]
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - name: Araclar
+        run: |
+          sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg espeak-ng
+          pip install -q onnxruntime numpy "misaki[en]" || pip install -q onnxruntime numpy
+          python -m spacy download en_core_web_sm || true
+      - name: Model
+        run: |
+          mkdir -p model
+          wget -q -O model/kokoro-v1.0.int8.onnx https://github.com/thewh1teagle/kokoro-onnx/releases/download/model-files-v1.0/kokoro-v1.0.int8.onnx
+          wget -q -O model/voices-v1.0.bin https://github.com/thewh1teagle/kokoro-onnx/releases/download/model-files-v1.0/voices-v1.0.bin
+          wget -q -O model/config.json https://huggingface.co/hexgrad/Kokoro-82M/resolve/main/config.json
+          wget -q -O model/cmudict.dict https://raw.githubusercontent.com/cmusphinx/cmudict/master/cmudict.dict
+      - name: Sesler
+        run: python sesler_uret.py ${{ matrix.parca }} 20
+      - uses: actions/upload-artifact@v4
+        with:
+          name: parca-${{ matrix.parca }}
+          path: clips/
+          retention-days: 2
+  birlestir:
+    needs: uret
+    if: always()
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/download-artifact@v4
+        with:
+          pattern: parca-*
+          merge-multiple: true
+          path: clips
+      - name: Paketler
+        run: python sesler_birlestir.py
+      - name: Kaydet
+        run: |
+          git config user.name "sesler-bot"
+          git config user.email "sesler-bot@users.noreply.github.com"
+          git add audio
+          git commit -m "Doğal sesler" || echo "değişiklik yok"
+          git push
