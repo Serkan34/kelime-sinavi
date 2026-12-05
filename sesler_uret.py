@@ -25,7 +25,18 @@ except Exception as e:
     import sesler_g2p
     def phon(t): return sesler_g2p.phonemize(t)[0]
 so = ort.SessionOptions(); so.intra_op_num_threads = os.cpu_count() or 2
-S = ort.InferenceSession('model/kokoro-v1.0.int8.onnx', so, providers=['CPUExecutionProvider'])
+# Tam (sıkıştırılmamış) model daha doğal konuşuyor; inmezse küçük int8 modele dönülür.
+MODEL = 'model/kokoro-v1.0.int8.onnx'
+try:
+    import urllib.request
+    full = 'model/kokoro-v1.0.onnx'
+    if not os.path.exists(full):
+        urllib.request.urlretrieve('https://github.com/thewh1teagle/kokoro-onnx/releases/download/model-files-v1.0/kokoro-v1.0.onnx', full)
+    if os.path.getsize(full) > 200 * 1024 * 1024: MODEL = full
+except Exception as e:
+    print('tam model inmedi, int8 kullanılıyor:', e, flush=True)
+print('model:', MODEL, flush=True)
+S = ort.InferenceSession(MODEL, so, providers=['CPUExecutionProvider'])
 VO = np.load('model/voices-v1.0.bin')
 def ids(p): return [VOCAB[c] for c in p if c in VOCAB]
 # Konuşma hızı: 1.0 modelin normal hızı. Öğrenciler için biraz yavaş.
@@ -75,7 +86,7 @@ for n, i in enumerate(mine):
         w = trim(synth(text, VOICES.get(v, 'af_heart')))
         pcm = (np.clip(w, -1, 1) * 32767).astype('<i2').tobytes()
         subprocess.run(['ffmpeg', '-loglevel', 'error', '-y', '-f', 's16le', '-ar', '24000', '-ac', '1', '-i', 'pipe:0'] + ([] if SPD_FLOAT else ['-af', 'atempo=%.2f' % HIZ]) + [
-                        '-c:a', 'libopus', '-b:a', '16k', '-application', 'voip', '-frame_duration', '40', f'clips/{i}.ogg'], input=pcm, check=True)
+                        '-c:a', 'libopus', '-b:a', '24k', '-application', 'audio', '-frame_duration', '40', f'clips/{i}.ogg'], input=pcm, check=True)
     except Exception as e:
         bad.append([i, text, str(e)[:300]])
         if len(bad) <= 3: print('HATA:', repr(text[:60]), str(e)[:300], flush=True)
