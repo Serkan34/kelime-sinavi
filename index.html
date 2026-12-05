@@ -279,6 +279,35 @@ h1, h2, p { margin: 0; }
   .card.leave, .card.enter { animation: none !important; }
 }
 
+/* v90: ana ekran, ayarlar, alt menü */
+.setrow { display: flex; align-items: center; justify-content: space-between; gap: 10px; width: 100%; background: var(--surface); border: 1.5px solid var(--line); border-radius: 14px; padding: 12px 14px; font: inherit; color: var(--ink); text-align: left; cursor: pointer; margin-bottom: 8px; }
+.setrow b { display: block; font-size: 15.5px; } .setrow small { display: block; font-size: 12.5px; color: var(--muted); margin-top: 1px; }
+.setrow .sr-n { color: var(--muted); font-weight: 700; font-size: 13.5px; white-space: nowrap; }
+.gearb { width: 40px; height: 40px; border-radius: 50%; border: 1.5px solid var(--line); background: var(--surface); display: grid; place-items: center; color: var(--ink); cursor: pointer; padding: 0; flex: none; }
+.sstrip { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 8px; margin: 2px 0 0; }
+.sstrip button { background: var(--surface); border: 1.5px solid var(--line); border-radius: 13px; padding: 8px 10px; display: grid; gap: 1px; text-align: left; font: inherit; color: var(--ink); cursor: pointer; min-width: 0; }
+.sstrip b { font-size: 18px; font-family: var(--font-display); line-height: 1.2; white-space: nowrap; }
+.sstrip span { font-size: 11.5px; color: var(--muted); font-weight: 600; line-height: 1.25; }
+.home .wotd .wcard { padding: 11px 14px; gap: 2px; }
+.home .wotd .wtop b { font-size: 23px; }
+.home .wotd .wcard .ipa { margin: 0 0 2px; }
+.home .wotd .wtr { font-size: 16px; }
+.home .wotd .wex { margin: 4px 0 0; font-size: 14px; }
+.home .wotd .wextr { font-size: 13px; margin: 0; }
+.quick { display: grid; grid-template-columns: 1fr 1fr; gap: 8px; margin-top: -4px; }
+.quick button { display: flex; align-items: center; gap: 10px; border: 1.5px solid var(--line); background: var(--surface); border-radius: 14px; padding: 11px 12px; font: inherit; text-align: left; color: var(--ink); cursor: pointer; min-width: 0; }
+.quick button:disabled { opacity: .55; cursor: default; }
+.quick i { font-style: normal; width: 34px; height: 34px; border-radius: 10px; display: grid; place-items: center; font-weight: 800; font-size: 16px; flex: none; }
+.quick .qi-w { background: color-mix(in srgb, #d2552f 14%, var(--surface)); color: #c2410c; }
+.quick .qi-m { background: color-mix(in srgb, var(--accent) 14%, var(--surface)); color: var(--accent); }
+.quick b { display: block; font-size: 14.5px; } .quick small { font-size: 12px; color: var(--muted); }
+.bnav { position: fixed; left: 0; right: 0; bottom: 0; height: calc(62px + env(safe-area-inset-bottom, 0px)); padding-bottom: env(safe-area-inset-bottom, 0px); display: grid; grid-template-columns: repeat(5, 1fr); background: var(--surface); border-top: 1px solid var(--line); z-index: 30; box-shadow: 0 -4px 16px rgba(20, 30, 80, .06); }
+.bnav[hidden] { display: none; }
+.bnav button { border: 0; background: none; font: inherit; font-size: 11.5px; font-weight: 700; color: var(--muted); display: grid; justify-items: center; align-content: center; gap: 3px; cursor: pointer; padding: 0; min-width: 0; }
+.bnav button.on { color: var(--accent); }
+.bnav button.on svg { background: color-mix(in srgb, var(--accent) 14%, transparent); border-radius: 12px; padding: 3px 14px; box-sizing: content-box; }
+body.hasnav #app { padding-bottom: calc(80px + env(safe-area-inset-bottom, 0px)); }
+@media (min-width: 600px) { .bnav { left: 50%; right: auto; width: 560px; transform: translateX(-50%); border-left: 1px solid var(--line); border-right: 1px solid var(--line); border-radius: 16px 16px 0 0; } }
 /* v89: Telaffuz sayfası */
 .hcard.tlc { background: #0f766e; border: 2px solid #0b5a54; color: #fff; }
 .hcard.tlc .hc-d { color: #e2f6f3; }
@@ -813,7 +842,7 @@ div.goal { cursor: default; }
 <script src="data.js?v=ba7627ec3d"></script>
 <script src="topics.js?v=e3316fc5eb"></script>
 <script src="orig.js?v=2ad298141c"></script>
-<script src="extra.js?v=ea328156ad"></script>
+<script src="extra.js?v=15802e0fa9"></script>
 <script src="stories.js?v=93d07444a3"></script>
 <script src="ipa.js"></script>
 <script src="telaffuz.js"></script>
@@ -2655,7 +2684,7 @@ div.goal { cursor: default; }
       if (top === cur) return;
       var i = NAV.lastIndexOf(cur);
       if (i >= 0) { var k = NAV.length - 1 - i; NAV.length = i + 1; navGo(k); return; }
-      if (top && NAV_TR[top] && NAV_TR[cur]) { NAV[NAV.length - 1] = cur; history.replaceState({ wd: NAV.length }, ''); return; }
+      if (top && ((NAV_TR[top] && NAV_TR[cur]) || (NAV_TAB[top] && NAV_TAB[cur]))) { NAV[NAV.length - 1] = cur; history.replaceState({ wd: NAV.length }, ''); return; }
       NAV.push(cur); history.pushState({ wd: NAV.length }, '');
     } catch (e) {}
   }
@@ -3080,8 +3109,8 @@ div.goal { cursor: default; }
     ['Önce seviyeni bulalım', '<b>36 soruluk test</b> ile zayıf olduğun konuları görebilir, nereden başlaman gerektiği konusunda tavsiye alabilirsin.'],
     ['Müfredatla ilerle', '<b>Müfredat</b>ta ünite ünite ilerlersin: önce ders, sonra kelimeler, alıştırma, okuma ve ünite testi. Bitirdiğin ünite 1, 3 ve 7 gün sonra kısa bir tekrarla geri gelir, böylece unutmazsın.'],
     ['Testler', '<b>Seviye sınavları</b> her seviyenin temel kelimelerini sorar. <b>Konu testleri</b> mutfaktan hukuka alan alan kelimeler, <b>Özel testler</b> gramer, deyim ve dilin incelikleri içindir. Şıklı, yazarak, dinleyerek ya da eşleştirerek çözebilirsin.'],
-    ['Okuma ve defter', 'Okurken bilmediğin kelimeye dokun, anlamı çıksın. Yer imiyle kelimeyi <b>Defterim</b>e at, sonra kendi defterinden test ol.'],
-    ['Tekrar ve ilerleme', 'Öğrendiğin kelimeler unutmadan önce yeniden sorulur. <b>Yanlışlarım</b> hatalarını toplar, <b>İlerleme</b> serini gösterir.']
+    ['Okuma ve defter', 'Okurken bilmediğin kelimeye dokun, anlamı çıksın. Yer imiyle kelimeyi <b>Defterim</b>e at, sonra kendi defterinden test ol. Defterin <b>İlerleme</b> sayfasında.'],
+    ['Tekrar ve ilerleme', 'Öğrendiğin kelimeler unutmadan önce yeniden sorulur. <b>Yanlışlarım</b> hatalarını toplar, <b>İlerleme</b> serini gösterir. Alttaki menüyle her yere tek dokunuşla gidersin; ses, tema ve yazı boyutu sağ üstteki <b>⚙️ Ayarlar</b>da.']
   ];
   function tourShow(k) {
     var el = document.getElementById('tour');
@@ -4505,6 +4534,121 @@ div.goal { cursor: default; }
       tabs + body + '</div>';
   };
   XBACK.tlf = 'special';
+
+
+  // ---------- v90: yeni ana ekran, Ayarlar sayfası, Testler sayfası, alt menü ----------
+  var NIC = {
+    home: '<path d="M3 11 12 4l9 7"/><path d="M5 10v10h5v-6h4v6h5V10"/>',
+    curr: '<path d="M4 5h6a2 2 0 0 1 2 2v12a2 2 0 0 0-2-2H4z"/><path d="M20 5h-6a2 2 0 0 0-2 2v12a2 2 0 0 1 2-2h6z"/>',
+    tests: '<rect x="5" y="4" width="14" height="16" rx="2"/><path d="m9 12 2 2 4-4"/>',
+    read: '<path d="M4 19V5a1 1 0 0 1 1-1h10l5 5v10a1 1 0 0 1-1 1H5a1 1 0 0 1-1-1z"/><path d="M8 12h8M8 16h5"/>',
+    stats: '<path d="M4 20V10M10 20V4M16 20v-7M22 20H2"/>',
+    gear: '<circle cx="12" cy="12" r="3"/><path d="M19.4 15a1.7 1.7 0 0 0 .3 1.8l.1.1a2 2 0 1 1-2.8 2.8l-.1-.1a1.7 1.7 0 0 0-1.8-.3 1.7 1.7 0 0 0-1 1.5V21a2 2 0 1 1-4 0v-.1a1.7 1.7 0 0 0-1.1-1.5 1.7 1.7 0 0 0-1.8.3l-.1.1a2 2 0 1 1-2.8-2.8l.1-.1a1.7 1.7 0 0 0 .3-1.8 1.7 1.7 0 0 0-1.5-1H3a2 2 0 1 1 0-4h.1a1.7 1.7 0 0 0 1.5-1.1 1.7 1.7 0 0 0-.3-1.8l-.1-.1a2 2 0 1 1 2.8-2.8l.1.1a1.7 1.7 0 0 0 1.8.3H9a1.7 1.7 0 0 0 1-1.5V3a2 2 0 1 1 4 0v.1a1.7 1.7 0 0 0 1 1.5 1.7 1.7 0 0 0 1.8-.3l.1-.1a2 2 0 1 1 2.8 2.8l-.1.1a1.7 1.7 0 0 0-.3 1.8V9a1.7 1.7 0 0 0 1.5 1H21a2 2 0 1 1 0 4h-.1a1.7 1.7 0 0 0-1.5 1z"/>'
+  };
+  function nIco(k, s) { return '<svg viewBox="0 0 24 24" width="' + (s || 22) + '" height="' + (s || 22) + '" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">' + NIC[k] + '</svg>'; }
+  var NAV_TABS = [['home', 'Ana sayfa'], ['curr', 'Öğren'], ['tests', 'Testler'], ['read', 'Okuma'], ['stats', 'İlerleme']];
+  var NAV_TAB = { curr: 1, tests: 1, read: 1, stats: 1, settings: 1 };
+  var NAV_SHOW = { home: 1, curr: 1, tests: 1, read: 1, stats: 1, settings: 1 };
+  homeTop = function () {
+    var gear = '<button class="gearb" data-go="settings" aria-label="Ayarlar">' + nIco('gear', 20) + '</button>';
+    if (!S.hs) return '<div class="toprow"><p class="kicker">Word Deck</p><span class="topbtns"><button class="srch" data-hs="1" aria-label="Sözlükte ara">' + SEARCH_ICO + '<span>Sözlük</span></button>' + gear + '</span></div>';
+    return '<button class="sdim" data-hsx="1" aria-label="Aramayı kapat"></button>' +
+      '<div class="toprow hsopen"><div class="sbox">' + SEARCH_ICO +
+      '<input id="hq" type="search" lang="en" autocomplete="off" autocorrect="off" autocapitalize="none" spellcheck="false" enterkeyhint="search" placeholder="Kelime ara: apple, elma…" aria-label="Sözlükte ara" value="' + esc(S.hq) + '">' +
+      '<button class="sx" data-hsx="1" aria-label="Aramayı kapat">×</button></div>' +
+      '<div class="sdrop" id="hres" aria-live="polite">' + hsResults() + '</div></div>';
+  };
+  function setRow(go, name, sub, n) {
+    return '<button class="setrow" data-go="' + go + '"><span><b>' + name + '</b><small>' + sub + '</small></span><span class="sr-n">' + (n || '') + ' ›</span></button>';
+  }
+  function statStrip() {
+    var p = placeSaved(), sd = streakDays(), wt = wordTotals();
+    return '<div class="sstrip">' +
+      (p ? '<button data-go="curr"><b>' + p.lv + '</b><span>Seviyen</span></button>'
+         : '<button data-go="place"><b>?</b><span>Seviyeni ölç</span></button>') +
+      '<button data-go="stats"><b>' + (sd ? '🔥 ' + sd : '0') + '</b><span>Günlük seri</span></button>' +
+      '<button data-go="stats"><b>' + wt[0] + '</b><span>Gördüğün kelime</span></button></div>';
+  }
+  function quickRow() {
+    var nw = wrongItems().length, bm = best.mix;
+    return '<div class="quick"><button data-qs="wrong"' + (nw ? '' : ' disabled') + '><i class="qi-w" aria-hidden="true">✗</i><span><b>Yanlışlarım</b><small>' + (nw ? nw + ' kelime' : 'Henüz yok') + '</small></span></button>' +
+      '<button data-qs="mix"><i class="qi-m" aria-hidden="true">⇄</i><span><b>Karışık</b><small>' + (bm != null ? 'En iyi %' + bm : S.count + ' soru') + '</small></span></button></div>';
+  }
+  function readLisHTML() {
+    return toolsHTML().replace('Okuma ve araçlar', 'Okuma ve dinleme').replace(/<div class="tools4">[\s\S]*<\/div><\/section>$/, '</section>');
+  }
+  renderHome = function () {
+    app.innerHTML =
+      '<div class="home">' +
+      '<div>' + homeTop() + '</div>' +
+      statStrip() +
+      wotdHTML() +
+      placeCard() +
+      goalCard(true) + quickRow() +
+      urevCard() +
+      reviewCard() +
+      '<section class="hcards">' + curCard() + bigCards() + '</section>' +
+      readLisHTML() +
+      '</div>';
+  };
+  XS.tests = function () {
+    app.innerHTML = '<div class="home">' +
+      '<div><div class="toprow">' + backBtn('home') + '</div><h1 class="title">Testler</h1>' +
+      '<p class="seen">Seviye, konu ve özel testler. Hızlıca başlamak için yanlışların ya da karışık bir test.</p></div>' +
+      quickRow() +
+      '<section class="hcards">' + bigCards() + '</section></div>';
+  };
+  XBACK.tests = 'home';
+  XS.settings = function () {
+    app.innerHTML = '<div class="home">' +
+      '<div><div class="toprow">' + backBtn('home', 'Ana sayfa') + '</div><h1 class="title">Ayarlar</h1></div>' +
+      '<section><h2 class="label">Ses</h2><div class="dirs" role="radiogroup" aria-label="Ses">' +
+      '<button class="cnt" role="radio" aria-checked="' + !!S.sound + '" data-sndset="1">Açık</button>' +
+      '<button class="cnt" role="radio" aria-checked="' + !S.sound + '" data-sndset="0">Kapalı</button></div></section>' +
+      themeHTML() +
+      '<section><h2 class="label">Diğer</h2>' +
+      setRow('tour', 'Nasıl kullanılır?', 'Kısa tanıtımı yeniden aç', '') +
+      setRow('flags', 'Hata listesi', 'Hatalı bulduğun kartlar', flagKeys().length ? flagKeys().length + ' kart' : '') + '</section></div>';
+  };
+  XBACK.settings = 'home';
+  var _renderStats90 = renderStats;
+  renderStats = function () {
+    _renderStats90();
+    if (S.screen !== 'stats') return;
+    var h = app.querySelector('.home'); if (!h || !h.children[0]) return;
+    var nN = Object.keys(NOTE).length;
+    var nF = flagKeys().length;
+    h.children[0].insertAdjacentHTML('afterend', '<section><h2 class="label">Listelerin</h2>' +
+      setRow('note', 'Kelime defterim', 'Okurken kaydettiğin kelimeler', nN ? nN + ' kelime' : 'Henüz yok') +
+      setRow('flags', 'Hata listesi', 'Hatalı bulduğun kartlar', nF ? nF + ' kart' : 'Henüz yok') + '</section>');
+  };
+  // alt menü: #app dışında, kendi dinleyicisi var
+  var bnav = document.createElement('nav');
+  bnav.className = 'bnav'; bnav.setAttribute('aria-label', 'Ana menü');
+  bnav.innerHTML = NAV_TABS.map(function (x) { return '<button data-tab="' + x[0] + '">' + nIco(x[0]) + '<span>' + x[1] + '</span></button>'; }).join('');
+  document.body.appendChild(bnav);
+  bnav.addEventListener('click', function (e) {
+    var b = e.target.closest('button'); if (!b) return;
+    var to = b.dataset.tab;
+    if (S.sound) unlockAudio();
+    S.hs = false; S.hx = -1;
+    if (to === S.screen) { try { window.scrollTo({ top: 0, behavior: 'smooth' }); } catch (er) { window.scrollTo(0, 0); } return; }
+    if (to === 'home') { goHome(); return; }
+    S.screen = to; render();
+  });
+  function navSync() {
+    var on = !!NAV_SHOW[S.screen] && !S.hs;
+    document.body.classList.toggle('hasnav', on);
+    bnav.hidden = !on;
+    [].forEach.call(bnav.children, function (b) { var a = b.dataset.tab === S.screen; b.classList.toggle('on', a); if (a) b.setAttribute('aria-current', 'page'); else b.removeAttribute('aria-current'); });
+  }
+  var _render90 = render;
+  render = function () { _render90(); navSync(); };
+  var _xClick90 = xClick;
+  xClick = function (t) {
+    if (t.dataset.sndset) { S.sound = t.dataset.sndset === '1'; save('kelime-sound', S.sound); render(); if (S.sound) { unlockAudio(); setTimeout(swish, 150); } return true; }
+    return _xClick90(t);
+  };
 
   // ---------- olaylar ----------
   app.addEventListener('click', function (e) {
