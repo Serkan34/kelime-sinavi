@@ -33,3 +33,5 @@ for pk_ in packs:
     os.rename('audio/' + pk_['f'], 'audio/' + nm); pk_['f'] = nm
 json.dump({'v': 1, 'packs': packs, 'k': index}, open('audio/index.json', 'w', encoding='utf-8'), ensure_ascii=False, separators=(',', ':'))
 print('paket', len(packs), 'parça', len(index), 'eksik', miss, 'toplam MB', round(sum(p['b'] for p in packs) / 1048576, 1))
+if len(index) < len(items) * 0.9:
+    raise SystemExit('Seslerin çoğu eksik, kaydedilmiyor. Önce uret adımlarındaki hatalara bak.')

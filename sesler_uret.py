@@ -28,9 +28,18 @@ so = ort.SessionOptions(); so.intra_op_num_threads = os.cpu_count() or 2
 S = ort.InferenceSession('model/kokoro-v1.0.int8.onnx', so, providers=['CPUExecutionProvider'])
 VO = np.load('model/voices-v1.0.bin')
 def ids(p): return [VOCAB[c] for c in p if c in VOCAB]
+# Modelin giriş adları sürüme göre değişiyor (input_ids / tokens): modelden okunur.
+IN = {x.name: x for x in S.get_inputs()}
+print('model girişleri:', [(x.name, x.type, x.shape) for x in S.get_inputs()], flush=True)
+K_TOK = next(n for n in IN if 'token' in n or 'input' in n)
+K_STY = next(n for n in IN if 'style' in n)
+K_SPD = next((n for n in IN if 'speed' in n), None)
 def run(tk, voice):
-    st = VO[voice][len(tk)]
-    out = S.run(None, {'input_ids': np.array([[0] + tk + [0]], dtype=np.int64), 'style': st.astype(np.float32), 'speed': np.array([1.0], dtype=np.float32)})[0]
+    st = np.asarray(VO[voice][len(tk)], dtype=np.float32).reshape(1, -1)
+    feed = {K_TOK: np.array([[0] + tk + [0]], dtype=np.int64), K_STY: st}
+    if K_SPD:
+        feed[K_SPD] = np.array([1], dtype=np.int32) if 'int' in IN[K_SPD].type else np.array([1.0], dtype=np.float32)
+    out = S.run(None, feed)[0]
     return np.asarray(out, dtype=np.float32).reshape(-1)
 def synth(text, voice):
     p = phon(text)
@@ -60,7 +69,11 @@ for n, i in enumerate(mine):
         subprocess.run(['ffmpeg', '-loglevel', 'error', '-y', '-f', 's16le', '-ar', '24000', '-ac', '1', '-i', 'pipe:0',
                         '-c:a', 'libopus', '-b:a', '16k', '-application', 'voip', '-frame_duration', '40', f'clips/{i}.ogg'], input=pcm, check=True)
     except Exception as e:
-        bad.append([i, text, str(e)[:120]])
+        bad.append([i, text, str(e)[:300]])
+        if len(bad) <= 3: print('HATA:', repr(text[:60]), str(e)[:300], flush=True)
+        if n >= 30 and len(bad) > n * 0.5:
+            print('Parçaların çoğu hata veriyor, durduruluyor. İlk hata:', bad[0][2]); sys.exit(1)
     if n % 100 == 0: print(n, '/', len(mine), round(time.time() - t0), 'sn', flush=True)
 json.dump(bad, open(f'clips/hata_{shard}.json', 'w'), ensure_ascii=False)
 print('bitti', len(mine), 'parça, hata', len(bad), round(time.time() - t0), 'sn')
+if len(bad) > len(mine) * 0.05: sys.exit(1)
