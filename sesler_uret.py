@@ -28,20 +28,28 @@ so = ort.SessionOptions(); so.intra_op_num_threads = os.cpu_count() or 2
 S = ort.InferenceSession('model/kokoro-v1.0.int8.onnx', so, providers=['CPUExecutionProvider'])
 VO = np.load('model/voices-v1.0.bin')
 def ids(p): return [VOCAB[c] for c in p if c in VOCAB]
+# Konuşma hızı: 1.0 modelin normal hızı. Öğrenciler için biraz yavaş.
+HIZ = 0.88
 # Modelin giriş adları sürüme göre değişiyor (input_ids / tokens): modelden okunur.
 IN = {x.name: x for x in S.get_inputs()}
 print('model girişleri:', [(x.name, x.type, x.shape) for x in S.get_inputs()], flush=True)
 K_TOK = next(n for n in IN if 'token' in n or 'input' in n)
 K_STY = next(n for n in IN if 'style' in n)
 K_SPD = next((n for n in IN if 'speed' in n), None)
+# Model kesirli hız almıyorsa yavaşlatma ffmpeg ile yapılır (ses inceltmeden)
+SPD_FLOAT = bool(K_SPD) and 'int' not in IN[K_SPD].type
+print('hız:', HIZ, 'model içinde' if SPD_FLOAT else 'ffmpeg ile', flush=True)
 def run(tk, voice):
     st = np.asarray(VO[voice][len(tk)], dtype=np.float32).reshape(1, -1)
     feed = {K_TOK: np.array([[0] + tk + [0]], dtype=np.int64), K_STY: st}
     if K_SPD:
-        feed[K_SPD] = np.array([1], dtype=np.int32) if 'int' in IN[K_SPD].type else np.array([1.0], dtype=np.float32)
+        feed[K_SPD] = np.array([1], dtype=np.int32) if 'int' in IN[K_SPD].type else np.array([HIZ], dtype=np.float32)
     out = S.run(None, feed)[0]
     return np.asarray(out, dtype=np.float32).reshape(-1)
 def synth(text, voice):
+    # Noktalamasız tek kelimelerin sonunda model fazladan bir ses ("bed" -> "bedi") çıkarıyor;
+    # sonuna nokta koyunca söz düzgün bitiyor. Anahtar (metnin kendisi) değişmez.
+    if not re.search(r'[.!?…]["”’)\]]*$', text.strip()): text = text.strip() + '.'
     p = phon(text)
     tk = ids(p)
     if len(tk) <= 500: return run(tk, voice)
@@ -66,7 +74,7 @@ for n, i in enumerate(mine):
     try:
         w = trim(synth(text, VOICES.get(v, 'af_heart')))
         pcm = (np.clip(w, -1, 1) * 32767).astype('<i2').tobytes()
-        subprocess.run(['ffmpeg', '-loglevel', 'error', '-y', '-f', 's16le', '-ar', '24000', '-ac', '1', '-i', 'pipe:0',
+        subprocess.run(['ffmpeg', '-loglevel', 'error', '-y', '-f', 's16le', '-ar', '24000', '-ac', '1', '-i', 'pipe:0'] + ([] if SPD_FLOAT else ['-af', 'atempo=%.2f' % HIZ]) + [
                         '-c:a', 'libopus', '-b:a', '16k', '-application', 'voip', '-frame_duration', '40', f'clips/{i}.ogg'], input=pcm, check=True)
     except Exception as e:
         bad.append([i, text, str(e)[:300]])
