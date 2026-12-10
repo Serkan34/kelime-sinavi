@@ -279,6 +279,45 @@ h1, h2, p { margin: 0; }
   .card.leave, .card.enter { animation: none !important; }
 }
 
+/* v91: sade tasarım dili */
+.kic { width: 42px; height: 42px; border-radius: 12px; display: grid; place-items: center; flex: none; color: var(--kc); background: color-mix(in srgb, var(--kc) 13%, var(--surface)); }
+.krow { display: flex; align-items: center; gap: 12px; width: 100%; background: var(--surface); border: 1.5px solid var(--line); border-radius: 16px; padding: 12px 14px; font: inherit; color: var(--ink); text-align: left; cursor: pointer; }
+.krow:disabled { opacity: .55; cursor: default; }
+.krow .ktx { flex: 1; min-width: 0; } .krow .ktx b { display: block; font-size: 16px; line-height: 1.25; } .krow .ktx small { display: block; color: var(--muted); font-size: 13px; margin-top: 1px; }
+.kch { color: var(--muted); font-size: 22px; line-height: 1; }
+.kpg { font-size: 12.5px; font-weight: 800; color: var(--muted); white-space: nowrap; } .kpg i { font-style: normal; font-size: 18px; margin-left: 2px; }
+.klist { display: grid; gap: 8px; }
+.ktwo { display: grid; grid-template-columns: 1fr 1fr; gap: 8px; }
+.ktwo .krow { padding: 10px 12px; gap: 10px; } .ktwo .kic { width: 36px; height: 36px; border-radius: 10px; }
+.ktwo .krow .ktx b { font-size: 15px; }
+.ktitle { font-family: var(--font-display); font-size: 30px; font-weight: 800; margin: 4px 0 0; line-height: 1.1; }
+.khero { background: var(--accent); color: var(--accent-ink); border-radius: 20px; padding: 16px; display: grid; gap: 10px; box-shadow: 0 8px 20px color-mix(in srgb, var(--accent) 28%, transparent); }
+.khero > small { opacity: .85; font-weight: 700; font-size: 12px; letter-spacing: .06em; text-transform: uppercase; }
+.khero > b { font-family: var(--font-display); font-size: 22px; line-height: 1.15; }
+.khero > p { margin: 0; font-size: 14px; opacity: .92; }
+.kgoal { border: 0; background: none; padding: 0; font: inherit; color: inherit; text-align: left; display: grid; gap: 6px; cursor: pointer; }
+.kgoal > span:first-child { display: flex; justify-content: space-between; font-size: 13px; font-weight: 700; }
+.kbar { height: 6px; border-radius: 3px; background: rgba(255, 255, 255, .3); overflow: hidden; display: block; } .kbar i { display: block; height: 100%; background: #fff; }
+.kgo { border: 0; background: #fff; color: var(--accent); font: inherit; font-weight: 800; font-size: 16px; border-radius: 14px; padding: 12px; display: flex; align-items: center; justify-content: center; gap: 8px; cursor: pointer; }
+.kpl { display: inline-flex; }
+.khome .wotd .wextr, .khome .wotd .hint2 { display: none; }
+.klab { display: flex; align-items: center; gap: 8px; } .klab .kic { width: 26px; height: 26px; border-radius: 8px; }
+.kgroup { background: var(--surface); border: 1.5px solid var(--line); border-radius: 16px; overflow: hidden; }
+.kit { display: flex; align-items: center; gap: 12px; width: 100%; padding: 11px 14px; border: 0; border-top: 1px solid var(--line); background: none; font: inherit; color: var(--ink); text-align: left; cursor: pointer; }
+.kit:first-child { border-top: 0; }
+.kit .ktx { flex: 1; min-width: 0; } .kit .ktx b { display: block; font-size: 15.5px; } .kit .ktx small { color: var(--muted); font-size: 12.5px; }
+.kdot { font-size: 12px; font-weight: 800; color: #047857; }
+.kdim { position: fixed; inset: 0; background: rgba(10, 15, 40, .38); border: 0; z-index: 40; cursor: pointer; }
+.ksheet { position: fixed; left: 0; right: 0; bottom: 0; background: var(--surface); border-radius: 22px 22px 0 0; padding: 12px 18px calc(20px + env(safe-area-inset-bottom, 0px)); box-shadow: 0 -10px 30px rgba(0, 0, 0, .18); z-index: 50; display: grid; gap: 10px; max-width: 560px; margin: 0 auto; }
+.ksheet .kgr { width: 40px; height: 5px; border-radius: 3px; background: var(--line); justify-self: center; }
+.ksheet .kst { font-family: var(--font-display); font-size: 20px; }
+.ksheet p { margin: 0; color: var(--muted); font-size: 14px; }
+.ksheet .label { margin: 4px 0 0; }
+.ksheet #start { position: static; width: 100%; box-shadow: none; }
+body.sheet-open { overflow: hidden; }
+body[data-scr="curr"] .home > div:first-child > p.seen, body[data-scr="stats"] .home > div:first-child > p.seen { display: none; }
+.meta b.nob { display: none; }
+.home h1.title { font-size: 30px; line-height: 1.1; }
 /* v90: ana ekran, ayarlar, alt menü */
 .setrow { display: flex; align-items: center; justify-content: space-between; gap: 10px; width: 100%; background: var(--surface); border: 1.5px solid var(--line); border-radius: 14px; padding: 12px 14px; font: inherit; color: var(--ink); text-align: left; cursor: pointer; margin-bottom: 8px; }
 .setrow b { display: block; font-size: 15.5px; } .setrow small { display: block; font-size: 12.5px; color: var(--muted); margin-top: 1px; }
@@ -2702,6 +2741,9 @@ div.goal { cursor: default; }
   }
   window.addEventListener('popstate', function () {
     if (skipPop > 0) { skipPop--; return; }
+    // pencere açıkken geri: pencere kapanır, harcanan kayıt geri eklenir (altta Testler'in kaydı durduğu için güvenli)
+    if (S.spSheet && S.screen === 'special') { S.spSheet = false; navPush('special'); render(); return; }
+    if (NAV.length === 1 && S.fromHome && !NAV_TR[S.screen] && S.screen !== 'quiz' && !document.getElementById('ipasheet') && !S.hs) { NAV = []; S.fromHome = false; if (S.screen === 'story' || S.screen === 'readcat') stopPlay(); goHome(); return; }
     if (document.getElementById('ipasheet')) { ipaClose(true); return; }
     if (S.screen === 'home' && S.hs) { hsClose(true); return; }
     if (S.screen === 'home') { NAV = []; return; }
@@ -4619,8 +4661,8 @@ div.goal { cursor: default; }
     var nN = Object.keys(NOTE).length;
     var nF = flagKeys().length;
     h.children[0].insertAdjacentHTML('afterend', '<section><h2 class="label">Listelerin</h2>' +
-      setRow('note', 'Kelime defterim', 'Okurken kaydettiğin kelimeler', nN ? nN + ' kelime' : 'Henüz yok') +
-      setRow('flags', 'Hata listesi', 'Hatalı bulduğun kartlar', nF ? nF + ' kart' : 'Henüz yok') + '</section>');
+      setRow('note', 'Kelime defterim', 'Okurken kaydettiğin kelimeler', nN ? nN + ' kelime' : '') +
+      setRow('flags', 'Hata listesi', 'Hatalı bulduğun kartlar', nF ? nF + ' kart' : '') + '</section>');
   };
   // alt menü: #app dışında, kendi dinleyicisi var
   var bnav = document.createElement('nav');
@@ -4648,6 +4690,150 @@ div.goal { cursor: default; }
   xClick = function (t) {
     if (t.dataset.sndset) { S.sound = t.dataset.sndset === '1'; save('kelime-sound', S.sound); render(); if (S.sound) { unlockAudio(); setTimeout(swish, 150); } return true; }
     return _xClick90(t);
+  };
+
+
+  // ---------- v91: sadeleştirme — sıradaki adım, tek kart dili, tekrarların temizlenmesi ----------
+  var KIC = {
+    lv: '<path d="M4 20h4v-6H4zM10 20h4V9h-4zM16 20h4V4h-4z"/>',
+    topic: '<rect x="4" y="4" width="7" height="7" rx="1.5"/><rect x="13" y="4" width="7" height="7" rx="1.5"/><rect x="4" y="13" width="7" height="7" rx="1.5"/><rect x="13" y="13" width="7" height="7" rx="1.5"/>',
+    spec: '<path d="M12 3l2.6 5.6 6 .7-4.5 4.1 1.2 6L12 16.5 6.7 19.4l1.2-6L3.4 9.3l6-.7z"/>',
+    wrong: '<circle cx="12" cy="12" r="9"/><path d="M9 9l6 6M15 9l-6 6"/>',
+    mix: '<path d="M16 3h5v5M4 20 21 3M21 16v5h-5M15 15l6 6M4 4l5 5"/>',
+    mic: '<rect x="9" y="3" width="6" height="11" rx="3"/><path d="M5 11a7 7 0 0 0 14 0M12 18v3"/>',
+    gram: '<path d="M4 6h16M4 12h10M4 18h7"/>', mean: '<path d="M4 7h10M4 12h16M4 17h7"/><circle cx="18" cy="7" r="2"/>',
+    idiom: '<path d="M5 6h14v9H9l-4 4z"/>', cult: '<circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3a14 14 0 0 1 0 18M12 3a14 14 0 0 0 0 18"/>',
+    kisa: '<path d="M6 3h9l4 4v14H6z"/><path d="M9 11h7M9 15h7M9 7h3"/>',
+    haber: '<rect x="3" y="5" width="15" height="14" rx="2"/><path d="M18 9h3v8a2 2 0 0 1-2 2M7 9h7M7 13h7M7 16h4"/>',
+    turk: '<path d="M20 14A8 8 0 1 1 10 4a6 6 0 0 0 10 10z"/>',
+    dunya: '<circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c3 3.5 3 14.5 0 18M12 3c-3 3.5-3 14.5 0 18"/>',
+    efsane: '<path d="M12 3l7 4v5c0 4.5-3 7.5-7 9-4-1.5-7-4.5-7-9V7z"/>',
+    masal: '<path d="M20 4c-8 0-14 6-14 14v2"/><path d="M20 4c0 8-6 13-12 13M14 10H9"/>',
+    oyku: '<path d="M4 5h6a2 2 0 0 1 2 2v12a2 2 0 0 0-2-2H4z"/><path d="M20 5h-6a2 2 0 0 0-2 2v12a2 2 0 0 1 2-2h6z"/>',
+    sherlock: '<circle cx="10" cy="10" r="6"/><path d="m15 15 6 6"/>',
+    lis: '<path d="M4 15v-3a8 8 0 0 1 16 0v3"/><rect x="3" y="14" width="4" height="6" rx="1.5"/><rect x="17" y="14" width="4" height="6" rx="1.5"/>',
+    gun: '<path d="M3 11 12 4l9 7"/><path d="M5 10v10h14V10"/>', mes: '<rect x="3" y="7" width="18" height="13" rx="2"/><path d="M9 7V4h6v3M3 13h18"/>',
+    kul: '<path d="M3 10 12 4l9 6M5 10v8M9 10v8M15 10v8M19 10v8M3 20h18"/>',
+    play: '<path d="M7 4v16l13-8z"/>', rev: '<path d="M4 12a8 8 0 1 0 3-6.2"/><path d="M4 4v5h5"/>'
+  };
+  var KCOL = { lv: '#047857', topic: '#b45309', spec: '#6d28d9', wrong: '#c2410c', mix: '#3347ff', mic: '#0f766e', read: '#1e40af', lis: '#be185d',
+    gun: '#c2410c', mes: '#1d4ed8', kul: '#0e7490' };
+  function kIco(k, col, s) { return '<span class="kic" style="--kc:' + (col || '#3347ff') + '" aria-hidden="true"><svg viewBox="0 0 24 24" width="' + (s || 22) + '" height="' + (s || 22) + '" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">' + (KIC[k] || '') + '</svg></span>'; }
+  function kRow(attr, ik, col, name, sub, right, dis) {
+    return '<button class="krow" ' + attr + (dis ? ' disabled' : '') + '>' + kIco(ik, col) + '<span class="ktx"><b>' + name + '</b>' + (sub ? '<small>' + sub + '</small>' : '') + '</span>' + (right == null ? '<span class="kch" aria-hidden="true">›</span>' : right) + '</button>';
+  }
+  function kPg(t) { return '<span class="kpg">' + t + ' <i aria-hidden="true">›</i></span>'; }
+  quickRow = function () {
+    var nw = wrongItems().length, bm = best.mix;
+    return '<div class="ktwo">' + kRow('data-qs="wrong"', 'wrong', KCOL.wrong, 'Yanlışlarım', nw ? nw + ' kelime' : 'Boş', '', !nw) +
+      kRow('data-qs="mix"', 'mix', KCOL.mix, 'Karışık', bm != null ? 'En iyi %' + bm : S.count + ' soru', '') + '</div>';
+  };
+  // Sıradaki adım: ünite tekrarı > kelime tekrarı > sıradaki ünite > karışık test
+  function heroCard() {
+    var n = todayN(), pct = Math.min(100, Math.round(n / goal * 100)), done = n >= goal;
+    var t, title, sub, btn, attr;
+    var ud = UNITS.filter(urevDue), rv = revInfo(), nx = curNext();
+    if (ud.length) { var r = urevInfo(ud[0]); t = 'Ünite tekrarı'; title = ud[0].lv + ' · ' + esc(ud[0].title); sub = (r.n + 1) + '. tekrar · 12 soru' + (ud.length > 1 ? ' · +' + (ud.length - 1) + ' ünite daha' : ''); attr = 'data-ustart="' + ud[0].id + '"'; btn = 'Tekrarı başlat'; }
+    else if (rv.due.length) { t = 'Tekrar zamanı'; title = rv.due.length + ' kelimenin tekrarı geldi'; sub = 'Unutmamak için kısa bir tekrar · ' + Math.min(rv.due.length, S.count) + ' soru'; attr = 'data-rev="1"'; btn = 'Tekrar et'; }
+    else if (nx) { var st = uState(nx); t = 'Sıradaki adım'; title = nx.lv + ' · Ünite ' + nx.no + ': ' + esc(nx.title); sub = esc(nx.gram.title) + (st.n ? ' · ' + st.n + '/4 adım' : ' · ~20 dk'); attr = 'data-unit="' + nx.id + '"'; btn = st.n ? 'Devam et' : 'Başla'; }
+    else { t = 'Bugün'; title = 'Karışık bir test çöz'; sub = 'Her konudan ' + S.count + ' soru'; attr = 'data-qs="mix"'; btn = 'Başla'; }
+    return '<div class="khero"><small>' + t + '</small><b>' + title + '</b><p>' + sub + '</p>' +
+      '<button class="kgoal" data-go="stats"><span><span>Bugünkü hedef</span><span>' + (done ? '✓ Tamamlandı' : n + ' / ' + goal + ' soru') + '</span></span>' +
+      '<span class="kbar" role="progressbar" aria-valuemin="0" aria-valuemax="' + goal + '" aria-valuenow="' + Math.min(n, goal) + '" aria-label="Bugünkü hedef"><i style="width:' + pct + '%"></i></span></button>' +
+      '<button class="kgo" ' + attr + '>' + kIco('play', '', 16).replace('class="kic"', 'class="kpl"') + btn + '</button></div>';
+  }
+  renderHome = function () {
+    app.innerHTML = '<div class="home khome">' +
+      '<div>' + homeTop() + '</div>' + statStrip() + wotdHTML() + heroCard() + quickRow() + '</div>';
+  };
+  function lvPct() { var t = 0, s = 0; LEVELS.forEach(function (l) { t += POOL[l.id].length; s += seenCount(l.id); }); return t ? Math.round(s / t * 100) : 0; }
+  XS.tests = function () {
+    var ts = TOPICS.filter(topicStarted).length, lp = lvPct(), tot = LEVELS.reduce(function (s, l) { return s + POOL[l.id].length; }, 0);
+    app.innerHTML = '<div class="home"><h1 class="ktitle">Testler</h1>' + quickRow() +
+      '<div class="klist">' +
+      kRow('data-go="levels"', 'lv', KCOL.lv, 'Seviye sınavları', 'A1–C1 · ' + tot + ' kelime', lp ? kPg('%' + lp) : null) +
+      kRow('data-go="topics"', 'topic', KCOL.topic, 'Konu testleri', TOPICS.length + ' konu · ' + TFAM.length + ' aile', ts ? kPg(ts + '/' + TOPICS.length) : null) +
+      kRow('data-go="special"', 'spec', KCOL.spec, 'Özel testler', 'Gramer, anlam, deyim, kültür', null) +
+      kRow('data-go="tlf"', 'mic', KCOL.mic, 'Telaffuz', 'Ses alfabesi ve 5 test', null) + '</div></div>';
+  };
+  // Okuma sekmesi: okuma kategorileri + dinleme
+  renderRead = function () {
+    var rows = READ_CATS.map(function (cat) {
+      var list = catStories(cat[0]); if (!list.length) return '';
+      var done = list.filter(function (st) { return (readP[st.id] || {}).done; }).length;
+      return kRow('data-rcat="' + cat[0] + '"', cat[0], KCOL.read, cat[1], list.length + ' metin · ' + lvRange(list), done ? kPg(done + '/' + list.length) : null);
+    }).join('');
+    app.innerHTML = '<div class="home"><h1 class="ktitle">Okuma</h1><div class="klist">' + rows + '</div>' +
+      '<section><h2 class="label">Dinleme</h2><div class="klist">' + kRow('data-go="lis"', 'lis', KCOL.lis, 'Dinleme', lisCount() + ' diyalog ve metin', null) + '</div></section></div>';
+  };
+  XBACK.lis = 'read';
+  // Konu aileleri: satır kartları
+  var _renderTopics91 = renderTopics;
+  renderTopics = function () {
+    var f = null; TFAM.forEach(function (g) { if (g.id === S.tfam) f = g; });
+    if (f) return _renderTopics91();
+    var rows = TFAM.map(function (g) {
+      var ts = tfamTopics(g), st = ts.filter(topicStarted).length;
+      return kRow('data-tfam="' + g.id + '"', g.id, KCOL[g.id], g.name, ts.length + ' konu · ' + g.desc.replace(/[.:].*$/, ''), st ? kPg(st + '/' + ts.length) : null);
+    }).join('');
+    app.innerHTML = '<div class="home"><div><div class="toprow"><button class="exit" data-go="tests">‹ Testler</button></div><h1 class="ktitle">Konu testleri</h1></div><div class="klist">' + rows + '</div></div>';
+  };
+  XBACK.topics = 'tests';
+  // Özel testler: gruplu liste, soru sayısı alttan açılan pencerede
+  var SP_ICO = ['gram', 'mean', 'idiom', 'cult'];
+  function spItem(id) {
+    if (id === '@grammar') { var gt = GRAMS.reduce(function (s, g) { return s + POOL[g.id].length; }, 0); return '<button class="kit" data-go="grammar"><span class="ktx"><b>Gramer testleri</b><small>' + GRAMS.length + ' test · ' + gt + ' soru</small></span><span class="kch">›</span></button>'; }
+    if (id === '@cb') return '<button class="kit" data-go="cb"><span class="ktx"><b>Cümle kur</b><small>Kelimeleri diz ya da yaz</small></span><span class="kch">›</span></button>';
+    var m = MODES.filter(function (x) { return x.id === id; })[0]; if (!m) return '';
+    var b = best[bkey(id, styleFor(id))];
+    return '<button class="kit" data-spo="' + id + '" data-level="' + id + '"><span class="ktx"><b>' + (SP_NAME[id] || m.name) + '</b><small>' + (SP_DESC[id] || m.note || '') + '</small></span>' + (b != null ? '<span class="kdot">%' + b + '</span>' : '') + '<span class="kch">›</span></button>';
+  }
+  S.spSheet = false;
+  XS.special = function () {
+    var secs = SP_GROUPS.map(function (g, i) {
+      return '<section><h2 class="label klab">' + kIco(SP_ICO[i], KCOL.spec, 16) + g[0] + '</h2><div class="kgroup">' + g[1].map(spItem).join('') + '</div></section>';
+    }).join('');
+    var sheet = '';
+    if (S.spSheet && S.level) {
+      var m = MODES.filter(function (x) { return x.id === S.level; })[0] || {}, n = poolFor(S.level, styleFor(S.level)).length;
+      sheet = '<button class="kdim" data-spx="1" aria-label="Kapat"></button><div class="ksheet" role="dialog" aria-label="' + esc(SP_NAME[S.level] || m.name || '') + '"><span class="kgr" aria-hidden="true"></span>' +
+        '<b class="kst">' + esc(SP_NAME[S.level] || m.name || '') + '</b><p>' + esc(SP_DESC[S.level] || m.note || '') + ' · ' + n + ' soru</p>' +
+        '<h2 class="label">Kaç soru?</h2><div class="counts" role="radiogroup" aria-label="Soru sayısı">' + chipsHTML() + '</div>' +
+        '<button class="primary" id="start">Başla · ' + Math.min(S.count, n) + ' soru</button></div>';
+    }
+    app.innerHTML = '<div class="home"><div><div class="toprow"><button class="exit" data-go="tests">‹ Testler</button></div><h1 class="ktitle">Özel testler</h1></div>' + secs + '</div>' + sheet;
+  };
+  XBACK.special = 'tests';
+  // İlerleme: hedef kartı ana ekranda, burada tekrar etmesin
+  var _renderStats91 = renderStats;
+  renderStats = function () {
+    _renderStats91();
+    if (S.screen !== 'stats') return;
+    var g = app.querySelector('.home > .goal'); if (g) g.remove();
+  };
+  // sekme sayfalarında "Geri" ve açıklama yok
+  var TABS91 = { curr: 1, tests: 1, read: 1, stats: 1 };
+  var _render91 = render;
+  var lastScr91 = 'home';
+  render = function () {
+    if (S.screen !== 'special') S.spSheet = false;
+    if (S.screen === 'home') S.fromHome = false;
+    else if (lastScr91 === 'home') S.fromHome = true;
+    lastScr91 = S.screen;
+    _render91();
+    document.body.setAttribute('data-scr', S.screen);
+    if (TABS91[S.screen]) {
+      var h = app.querySelector('.home'), x = h && h.querySelector(':scope > div:first-child .toprow .exit');
+      if (x) x.remove();
+    }
+    document.body.classList.toggle('sheet-open', !!(S.spSheet && S.screen === 'special'));
+  };
+  var _xClick91 = xClick;
+  xClick = function (t) {
+    var d = t.dataset;
+    if (d.spo) { S.level = d.spo; S.spSheet = true; render(); return true; }
+    if (d.spx) { S.spSheet = false; render(); return true; }
+    return _xClick91(t);
   };
 
   // ---------- olaylar ----------

@@ -1,4 +1,4 @@
-WORD DECK - GÜNCELLEME (v90)
+WORD DECK - GÜNCELLEME (v91)
 
 Bu paket uygulamanın TAMAMIDIR. Her seferinde hepsini yüklersen hiçbir şey eksik kalmaz.
 
