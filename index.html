@@ -279,6 +279,8 @@ h1, h2, p { margin: 0; }
   .card.leave, .card.enter { animation: none !important; }
 }
 
+/* v92: şık rengi tek seferde değişsin (önce gri/koyu ara hâl görünmesin) */
+.opt, .opt .k { transition: none !important; }
 /* v91: sade tasarım dili */
 .kic { width: 42px; height: 42px; border-radius: 12px; display: grid; place-items: center; flex: none; color: var(--kc); background: color-mix(in srgb, var(--kc) 13%, var(--surface)); }
 .krow { display: flex; align-items: center; gap: 12px; width: 100%; background: var(--surface); border: 1.5px solid var(--line); border-radius: 16px; padding: 12px 14px; font: inherit; color: var(--ink); text-align: left; cursor: pointer; }
@@ -1923,7 +1925,7 @@ div.goal { cursor: default; }
     var sheet = S.confirm
       ? '<div class="sheet"><p>Testten çıkmak istiyor musun?</p>' +
         '<button class="primary" id="finish">Bitir, sonucu gör</button>' +
-        '<button class="ghost" id="tohome">Ana ekrana dön</button>' +
+        origBtn('Ana ekrana dön') +
         '<button class="ghost" id="resume">Devam et</button></div>'
       : '';
     var left = n - S.i - 1;
@@ -2676,7 +2678,7 @@ div.goal { cursor: default; }
       (S.goalBefore < goal && todayN() >= goal ? '<p class="goaldone">Bugünkü hedefini tamamladın! ' + (streakDays() > 1 ? streakDays() + ' günlük seri.' : '') + '</p>' : '') +
       '<p class="hint">Kartlara dokunarak ayrıntıları ve örnek cümleleri gör.</p>' +
       '<ul class="list">' + list + '</ul>' +
-      '<div class="actions">' + curResultHTML() + redo + '<button class="ghost" id="again">Aynı testte yeni sorular</button><button class="ghost" id="tohome">Ana ekran</button></div>' +
+      '<div class="actions">' + curResultHTML() + redo + '<button class="ghost" id="again">Aynı testte yeni sorular</button>' + origBtn('Ana ekran') + '</div>' +
       '</div>';
   }
 
@@ -2852,7 +2854,7 @@ div.goal { cursor: default; }
     var sheet = S.confirm
       ? '<div class="sheet"><p>Testten çıkmak istiyor musun?</p>' +
         '<button class="primary" id="finish">Bitir, sonucu gör</button>' +
-        '<button class="ghost" id="tohome">Ana ekrana dön</button>' +
+        origBtn('Ana ekrana dön') +
         '<button class="ghost" id="resume">Devam et</button></div>'
       : '';
     var w = S.mwrong || {};
@@ -3094,7 +3096,7 @@ div.goal { cursor: default; }
       }).join('') + '</ul></section>' : '') +
       '<div class="actions">' + (bad.length ? '<button class="primary" id="cbredo">' + (c.mode === 'dik' ? 'Yanlışları tekrar dinle' : 'Yanlışları tekrar kur') + ' (' + bad.length + ')</button>' : '') +
       (c.mode === 'dik' ? '<button class="ghost" data-diklv="' + c.lv + '">Yeni 10 cümle</button><button class="ghost" data-go="dik">Başka seviye</button>'
-        : '<button class="ghost" data-cblv="' + c.lv + '">Yeni 10 cümle</button><button class="ghost" data-go="cb">Başka seviye</button>') + '<button class="ghost" id="tohome">Ana ekran</button></div></div>';
+        : '<button class="ghost" data-cblv="' + c.lv + '">Yeni 10 cümle</button><button class="ghost" data-go="cb">Başka seviye</button>') + origBtn('Ana ekran') + '</div></div>';
   };
   XBACK.cbres = 'cb';
 
@@ -4834,6 +4836,37 @@ div.goal { cursor: default; }
     if (d.spo) { S.level = d.spo; S.spSheet = true; render(); return true; }
     if (d.spx) { S.spSheet = false; render(); return true; }
     return _xClick91(t);
+  };
+
+
+  // ---------- v92: testten çıkınca geldiğin sayfaya dön ----------
+  var ORIG_NAME = { special: 'Özel testler', topics: 'Konu testleri', levels: 'Seviye sınavları', unit: 'Ünite', curr: 'Müfredat', tests: 'Testler',
+    grammar: 'Gramer testleri', tlf: 'Telaffuz', sndc: 'Ses dersi', read: 'Okuma', readcat: 'Okuma', story: 'Okuma', lis: 'Dinleme', stats: 'İlerleme', note: 'Kelime defterim', cb: 'Cümle kur', settings: 'Ayarlar' };
+  function origKey() {
+    for (var i = NAV.length - 1; i >= 0; i--) if (!NAV_TR[NAV[i]] && NAV[i] !== 'quiz') return NAV[i];
+    return null;
+  }
+  function origName(k) {
+    if (!k) return '';
+    var p = k.split(':');
+    if (p[0] === 'topics' && p[1]) { var n = ''; TFAM.forEach(function (g) { if (g.id === p[1]) n = g.name; }); return n || ORIG_NAME.topics; }
+    return ORIG_NAME[p[0]] || '';
+  }
+  function origBtn(def) {
+    var k = origKey(), n = origName(k);
+    return n ? '<button class="ghost" id="tohome" data-orig="1">‹ ' + esc(n) + '</button>' : '<button class="ghost" id="tohome">' + def + '</button>';
+  }
+  function backToOrigin() {
+    var k = origKey();
+    if (!k) { goHome(); return; }
+    clearTimeout(timer); S.confirm = false; S.locked = false; S.mbusy = false;
+    navOpenScreen(k); render();
+  }
+  NAV_SHOW.result = 1; NAV_SHOW.cbres = 1;
+  var _xClick92 = xClick;
+  xClick = function (t) {
+    if (t.id === 'tohome' && t.dataset.orig) { backToOrigin(); return true; }
+    return _xClick92(t);
   };
 
   // ---------- olaylar ----------
